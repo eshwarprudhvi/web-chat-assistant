@@ -1,0 +1,619 @@
+[
+  {
+    "chunk_id": "features__built_for_velocity_engineered_for_s__01",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Built for velocity, engineered for scale",
+    "parent_section": null,
+    "content": "COMPREHENSIVE PLATFORM CAPABILITIES\n\nBuilt for velocity, engineered for scale\n\nExplore how WorkFlowHub provides end-to-end tooling across sprint management, asset repositories, executive analytics, and compliance.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "COMPREHENSIVE PLATFORM CAPABILITIES",
+        "selector": "#features-page-root header > span"
+      },
+      {
+        "type": "heading",
+        "text": "Built for velocity, engineered for scale",
+        "level": 1,
+        "selector": "#features-page-root header > h1"
+      },
+      {
+        "type": "paragraph",
+        "text": "Explore how WorkFlowHub provides end-to-end tooling across sprint management, asset repositories, executive analytics, and compliance.",
+        "selector": "#features-page-root header > p"
+      }
+    ],
+    "selectors": [
+      "#features-page-root header > span",
+      "#features-page-root header > h1",
+      "#features-page-root header > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "features__dynamic_kanban_sprint_planning__02",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Dynamic Kanban & Sprint Planning",
+    "parent_section": "Built for velocity, engineered for scale",
+    "content": "Dynamic Kanban & Sprint Planning\n\nStructure multi-week sprints, balance workloads with real-time WIP limits, and prioritize tasks with custom tags and priority indicators.\n\n• Custom status stages: Backlog, Todo, In Progress, In Review, Done\n\n• Drag-and-drop task ordering with instant assigner updates\n\n• Estimated vs completed hours tracking per deliverable\n\nExplore Live Tasks Board → (http://localhost:3000/app/tasks)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Dynamic Kanban & Sprint Planning",
+        "level": 2,
+        "selector": "#kanban-workflows div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Structure multi-week sprints, balance workloads with real-time WIP limits, and prioritize tasks with custom tags and priority indicators.",
+        "selector": "#kanban-workflows div > p"
+      },
+      {
+        "type": "list_item",
+        "text": "Custom status stages: Backlog, Todo, In Progress, In Review, Done",
+        "selector": "#kanban-workflows ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Drag-and-drop task ordering with instant assigner updates",
+        "selector": "#kanban-workflows ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Estimated vs completed hours tracking per deliverable",
+        "selector": "#kanban-workflows ul > li"
+      },
+      {
+        "type": "link",
+        "text": "Explore Live Tasks Board →",
+        "url": "http://localhost:3000/app/tasks",
+        "selector": "#kanban-workflows div > a"
+      }
+    ],
+    "selectors": [
+      "#kanban-workflows div > h2",
+      "#kanban-workflows div > p",
+      "#kanban-workflows ul > li",
+      "#kanban-workflows div > a"
+    ],
+    "links": [
+      {
+        "text": "Explore Live Tasks Board →",
+        "url": "http://localhost:3000/app/tasks"
+      }
+    ]
+  },
+  {
+    "chunk_id": "features__interactive_stage_breakdown__03",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Interactive Stage Breakdown",
+    "parent_section": "Dynamic Kanban & Sprint Planning",
+    "content": "Interactive Stage Breakdown",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Interactive Stage Breakdown",
+        "level": 4,
+        "selector": "#kanban-workflows div > h4"
+      }
+    ],
+    "selectors": [
+      "#kanban-workflows div > h4"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "features__team_channels_unified_communication__04",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Team Channels & Unified Communication",
+    "parent_section": "Built for velocity, engineered for scale",
+    "content": "Team Channels & Unified Communication\n\nEliminate context switching between Slack and Jira. Discuss project tasks directly within dedicated project channels and threads.\n\n• Project-specific chat channels with automated deployment alerts\n\n• Centralized team directory with roles, emails, and active projects\n\n• Deep link notifications that take you straight to relevant comments\n\nView Team Messages → (http://localhost:3000/app/messages)\n\n09:15 AM\n\nJust deployed the preview build of the new mega-menu navigation!",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Team Channels & Unified Communication",
+        "level": 2,
+        "selector": "#team-collaboration div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eliminate context switching between Slack and Jira. Discuss project tasks directly within dedicated project channels and threads.",
+        "selector": "#team-collaboration div > p"
+      },
+      {
+        "type": "list_item",
+        "text": "Project-specific chat channels with automated deployment alerts",
+        "selector": "#team-collaboration ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Centralized team directory with roles, emails, and active projects",
+        "selector": "#team-collaboration ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Deep link notifications that take you straight to relevant comments",
+        "selector": "#team-collaboration ul > li"
+      },
+      {
+        "type": "link",
+        "text": "View Team Messages →",
+        "url": "http://localhost:3000/app/messages",
+        "selector": "#team-collaboration div > a"
+      },
+      {
+        "type": "span",
+        "text": "09:15 AM",
+        "selector": "#team-collaboration div > span"
+      },
+      {
+        "type": "paragraph",
+        "text": "Just deployed the preview build of the new mega-menu navigation!",
+        "selector": "#team-collaboration div > p"
+      },
+      {
+        "type": "span",
+        "text": "10:04 AM",
+        "selector": "#team-collaboration div > span"
+      },
+      {
+        "type": "paragraph",
+        "text": "Great progress! Staging rollout target is next Friday.",
+        "selector": "#team-collaboration div > p"
+      }
+    ],
+    "selectors": [
+      "#team-collaboration div > h2",
+      "#team-collaboration div > p",
+      "#team-collaboration ul > li",
+      "#team-collaboration div > a",
+      "#team-collaboration div > span"
+    ],
+    "links": [
+      {
+        "text": "View Team Messages →",
+        "url": "http://localhost:3000/app/messages"
+      }
+    ]
+  },
+  {
+    "chunk_id": "features__team_channels_unified_communication__05",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Team Channels & Unified Communication",
+    "parent_section": "Built for velocity, engineered for scale",
+    "content": "10:04 AM\n\nGreat progress! Staging rollout target is next Friday.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Team Channels & Unified Communication",
+        "level": 2,
+        "selector": "#team-collaboration div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eliminate context switching between Slack and Jira. Discuss project tasks directly within dedicated project channels and threads.",
+        "selector": "#team-collaboration div > p"
+      },
+      {
+        "type": "list_item",
+        "text": "Project-specific chat channels with automated deployment alerts",
+        "selector": "#team-collaboration ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Centralized team directory with roles, emails, and active projects",
+        "selector": "#team-collaboration ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Deep link notifications that take you straight to relevant comments",
+        "selector": "#team-collaboration ul > li"
+      },
+      {
+        "type": "link",
+        "text": "View Team Messages →",
+        "url": "http://localhost:3000/app/messages",
+        "selector": "#team-collaboration div > a"
+      },
+      {
+        "type": "span",
+        "text": "09:15 AM",
+        "selector": "#team-collaboration div > span"
+      },
+      {
+        "type": "paragraph",
+        "text": "Just deployed the preview build of the new mega-menu navigation!",
+        "selector": "#team-collaboration div > p"
+      },
+      {
+        "type": "span",
+        "text": "10:04 AM",
+        "selector": "#team-collaboration div > span"
+      },
+      {
+        "type": "paragraph",
+        "text": "Great progress! Staging rollout target is next Friday.",
+        "selector": "#team-collaboration div > p"
+      }
+    ],
+    "selectors": [
+      "#team-collaboration div > h2",
+      "#team-collaboration div > p",
+      "#team-collaboration ul > li",
+      "#team-collaboration div > a",
+      "#team-collaboration div > span"
+    ],
+    "links": [
+      {
+        "text": "View Team Messages →",
+        "url": "http://localhost:3000/app/messages"
+      }
+    ]
+  },
+  {
+    "chunk_id": "features__actionable_productivity_health_anal__06",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Actionable Productivity & Health Analytics",
+    "parent_section": "Built for velocity, engineered for scale",
+    "content": "Actionable Productivity & Health Analytics\n\nReal-time telemetry gives engineering directors and scrum masters clear visibility into sprint burndown, cycle times, and resource allocation.\n\n• Sprint velocity comparisons across consecutive 2-week sprints\n\n• Individual throughput metrics and logged hour breakdowns\n\n• Project health scores: budget, deadline risk, and active blockers\n\nView Productivity Report (http://localhost:3000/app/reports/productivity)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Actionable Productivity & Health Analytics",
+        "level": 2,
+        "selector": "#productivity-analytics div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Real-time telemetry gives engineering directors and scrum masters clear visibility into sprint burndown, cycle times, and resource allocation.",
+        "selector": "#productivity-analytics div > p"
+      },
+      {
+        "type": "list_item",
+        "text": "Sprint velocity comparisons across consecutive 2-week sprints",
+        "selector": "#productivity-analytics ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Individual throughput metrics and logged hour breakdowns",
+        "selector": "#productivity-analytics ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Project health scores: budget, deadline risk, and active blockers",
+        "selector": "#productivity-analytics ul > li"
+      },
+      {
+        "type": "link",
+        "text": "View Productivity Report",
+        "url": "http://localhost:3000/app/reports/productivity",
+        "selector": "#productivity-analytics div > a"
+      },
+      {
+        "type": "link",
+        "text": "View Project Health Report",
+        "url": "http://localhost:3000/app/reports/project",
+        "selector": "#productivity-analytics div > a"
+      }
+    ],
+    "selectors": [
+      "#productivity-analytics div > h2",
+      "#productivity-analytics div > p",
+      "#productivity-analytics ul > li",
+      "#productivity-analytics div > a"
+    ],
+    "links": [
+      {
+        "text": "View Productivity Report",
+        "url": "http://localhost:3000/app/reports/productivity"
+      },
+      {
+        "text": "View Project Health Report",
+        "url": "http://localhost:3000/app/reports/project"
+      }
+    ]
+  },
+  {
+    "chunk_id": "features__actionable_productivity_health_anal__07",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Actionable Productivity & Health Analytics",
+    "parent_section": "Built for velocity, engineered for scale",
+    "content": "View Project Health Report (http://localhost:3000/app/reports/project)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Actionable Productivity & Health Analytics",
+        "level": 2,
+        "selector": "#productivity-analytics div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Real-time telemetry gives engineering directors and scrum masters clear visibility into sprint burndown, cycle times, and resource allocation.",
+        "selector": "#productivity-analytics div > p"
+      },
+      {
+        "type": "list_item",
+        "text": "Sprint velocity comparisons across consecutive 2-week sprints",
+        "selector": "#productivity-analytics ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Individual throughput metrics and logged hour breakdowns",
+        "selector": "#productivity-analytics ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Project health scores: budget, deadline risk, and active blockers",
+        "selector": "#productivity-analytics ul > li"
+      },
+      {
+        "type": "link",
+        "text": "View Productivity Report",
+        "url": "http://localhost:3000/app/reports/productivity",
+        "selector": "#productivity-analytics div > a"
+      },
+      {
+        "type": "link",
+        "text": "View Project Health Report",
+        "url": "http://localhost:3000/app/reports/project",
+        "selector": "#productivity-analytics div > a"
+      }
+    ],
+    "selectors": [
+      "#productivity-analytics div > h2",
+      "#productivity-analytics div > p",
+      "#productivity-analytics ul > li",
+      "#productivity-analytics div > a"
+    ],
+    "links": [
+      {
+        "text": "View Productivity Report",
+        "url": "http://localhost:3000/app/reports/productivity"
+      },
+      {
+        "text": "View Project Health Report",
+        "url": "http://localhost:3000/app/reports/project"
+      }
+    ]
+  },
+  {
+    "chunk_id": "features__sprint_4_velocity_snapshot__08",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Sprint 4 Velocity Snapshot",
+    "parent_section": "Actionable Productivity & Health Analytics",
+    "content": "Sprint 4 Velocity Snapshot",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Sprint 4 Velocity Snapshot",
+        "level": 4,
+        "selector": "#productivity-analytics div > h4"
+      }
+    ],
+    "selectors": [
+      "#productivity-analytics div > h4"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "features__centralized_project_files_assets__09",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Centralized Project Files & Assets",
+    "parent_section": "Built for velocity, engineered for scale",
+    "content": "Total Story Points Shipped\n\n48 / 52 pts\n\nCentralized Project Files & Assets\n\nNever dig through lost email threads or expired Dropbox links again. Store Figma canvases, specification PDFs, spreadsheet audits, and archives in context.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "Total Story Points Shipped",
+        "selector": "#productivity-analytics div > span"
+      },
+      {
+        "type": "span",
+        "text": "48 / 52 pts",
+        "selector": "#productivity-analytics div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Centralized Project Files & Assets",
+        "level": 2,
+        "selector": "#project-files-assets div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Never dig through lost email threads or expired Dropbox links again. Store Figma canvases, specification PDFs, spreadsheet audits, and archives in context.",
+        "selector": "#project-files-assets div > p"
+      }
+    ],
+    "selectors": [
+      "#productivity-analytics div > span",
+      "#project-files-assets div > h2",
+      "#project-files-assets div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "features__native_document_previews__10",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Native Document Previews",
+    "parent_section": "Centralized Project Files & Assets",
+    "content": "Native Document Previews\n\nDirectly preview design assets and PRD documentation inside the workspace without downloading large files.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Native Document Previews",
+        "level": 3,
+        "selector": "#project-files-assets div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Directly preview design assets and PRD documentation inside the workspace without downloading large files.",
+        "selector": "#project-files-assets div > p"
+      }
+    ],
+    "selectors": [
+      "#project-files-assets div > h3",
+      "#project-files-assets div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "features__project_linked_scoping__11",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Project-Linked Scoping",
+    "parent_section": "Centralized Project Files & Assets",
+    "content": "Project-Linked Scoping\n\nFiles are strictly scoped per project, e.g. /app/projects/website-redesign/files.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Project-Linked Scoping",
+        "level": 3,
+        "selector": "#project-files-assets div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Files are strictly scoped per project, e.g. /app/projects/website-redesign/files.",
+        "selector": "#project-files-assets div > p"
+      }
+    ],
+    "selectors": [
+      "#project-files-assets div > h3",
+      "#project-files-assets div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "features__audit_log_versioning__12",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Audit Log & Versioning",
+    "parent_section": "Centralized Project Files & Assets",
+    "content": "Audit Log & Versioning\n\nTrack who uploaded, updated, or removed sensitive specification files with immutable audit stamps.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Audit Log & Versioning",
+        "level": 3,
+        "selector": "#project-files-assets div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Track who uploaded, updated, or removed sensitive specification files with immutable audit stamps.",
+        "selector": "#project-files-assets div > p"
+      }
+    ],
+    "selectors": [
+      "#project-files-assets div > h3",
+      "#project-files-assets div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "features__integrates_seamlessly_with_your_exi__13",
+    "route": "/features",
+    "url": "http://localhost:3000/features",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Integrates seamlessly with your existing tech stack",
+    "parent_section": "Built for velocity, engineered for scale",
+    "content": "ECOSYSTEM CONNECTIVITY\n\nIntegrates seamlessly with your existing tech stack\n\nConnect GitHub pull requests, Figma design files, Slack notifications, and Datadog alerts directly to WorkFlowHub tasks.\n\nGitHub\n\nGitLab\n\nFigma\n\nSlack\n\nDatadog\n\nGoogle Drive\n\nJira Sync\n\nClickUp Import\n\nStart Free Trial Today (http://localhost:3000/signup)",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "ECOSYSTEM CONNECTIVITY",
+        "selector": "#integrations section > span"
+      },
+      {
+        "type": "heading",
+        "text": "Integrates seamlessly with your existing tech stack",
+        "level": 2,
+        "selector": "#integrations section > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Connect GitHub pull requests, Figma design files, Slack notifications, and Datadog alerts directly to WorkFlowHub tasks.",
+        "selector": "#integrations section > p"
+      },
+      {
+        "type": "span",
+        "text": "GitHub",
+        "selector": "#integrations div > span"
+      },
+      {
+        "type": "span",
+        "text": "GitLab",
+        "selector": "#integrations div > span"
+      },
+      {
+        "type": "span",
+        "text": "Figma",
+        "selector": "#integrations div > span"
+      },
+      {
+        "type": "span",
+        "text": "Slack",
+        "selector": "#integrations div > span"
+      },
+      {
+        "type": "span",
+        "text": "Datadog",
+        "selector": "#integrations div > span"
+      },
+      {
+        "type": "span",
+        "text": "Google Drive",
+        "selector": "#integrations div > span"
+      },
+      {
+        "type": "span",
+        "text": "Jira Sync",
+        "selector": "#integrations div > span"
+      },
+      {
+        "type": "span",
+        "text": "ClickUp Import",
+        "selector": "#integrations div > span"
+      },
+      {
+        "type": "link",
+        "text": "Start Free Trial Today",
+        "url": "http://localhost:3000/signup",
+        "selector": "#enterprise div > a"
+      }
+    ],
+    "selectors": [
+      "#integrations section > span",
+      "#integrations section > h2",
+      "#integrations section > p",
+      "#integrations div > span",
+      "#enterprise div > a"
+    ],
+    "links": [
+      {
+        "text": "Start Free Trial Today",
+        "url": "http://localhost:3000/signup"
+      }
+    ]
+  }
+]

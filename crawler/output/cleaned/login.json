@@ -1,0 +1,59 @@
+{
+  "url": "http://localhost:3000/login",
+  "route": "/login",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "content": [
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#login-container div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Welcome back",
+      "level": 1,
+      "selector": "#login-container div > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sign in to access your projects, tasks, and team workspace.",
+      "selector": "#login-container div > p"
+    },
+    {
+      "type": "span",
+      "text": "Pre-Configured Demo Account",
+      "selector": "#demo-account-info div > span"
+    },
+    {
+      "type": "paragraph",
+      "text": "Click below for instant 1-click access as Alex Morgan (Lead Project Manager) with active sprint projects.",
+      "selector": "#demo-account-info div > p"
+    },
+    {
+      "type": "button",
+      "text": "1-Click Demo Sign In",
+      "selector": "#demo-login-btn",
+      "element_id": "demo-login-btn"
+    },
+    {
+      "type": "link",
+      "text": "Forgot password?",
+      "url": "http://localhost:3000/resources/help#change-password",
+      "selector": "#login-form div > a"
+    },
+    {
+      "type": "button",
+      "text": "Sign In with Credentials",
+      "selector": "#submit-login-btn",
+      "element_id": "submit-login-btn"
+    },
+    {
+      "type": "link",
+      "text": "Sign up for free",
+      "url": "http://localhost:3000/signup",
+      "selector": "#login-container div > a"
+    }
+  ],
+  "navigation": []
+}

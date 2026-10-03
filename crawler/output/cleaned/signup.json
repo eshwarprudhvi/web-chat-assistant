@@ -1,0 +1,37 @@
+{
+  "url": "http://localhost:3000/signup",
+  "route": "/signup",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "content": [
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#signup-container div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Create your workspace",
+      "level": 1,
+      "selector": "#signup-container div > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Join over 12,000 teams building faster with WorkFlowHub.",
+      "selector": "#signup-container div > p"
+    },
+    {
+      "type": "button",
+      "text": "Create Account & Launch",
+      "selector": "#submit-signup-btn",
+      "element_id": "submit-signup-btn"
+    },
+    {
+      "type": "link",
+      "text": "Sign in",
+      "url": "http://localhost:3000/login",
+      "selector": "#signup-container div > a"
+    }
+  ],
+  "navigation": []
+}

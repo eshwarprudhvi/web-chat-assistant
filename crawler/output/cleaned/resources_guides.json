@@ -1,0 +1,395 @@
+{
+  "url": "http://localhost:3000/resources/guides",
+  "route": "/resources/guides",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "content": [
+    {
+      "type": "heading",
+      "text": "WorkFlowHub Implementation Guides",
+      "level": 1,
+      "selector": "#guides-page-root header > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Practical step-by-step playbooks for setting up sprint boards, managing project assets, and enforcing SOC2 security.",
+      "selector": "#guides-page-root header > p"
+    },
+    {
+      "type": "span",
+      "text": "Beginner Level",
+      "selector": "#getting-started-with-workflowhub div > span"
+    },
+    {
+      "type": "span",
+      "text": "10 min read",
+      "selector": "#getting-started-with-workflowhub div > span"
+    },
+    {
+      "type": "heading",
+      "text": "WorkFlowHub Quickstart: From Signup to First Sprint in 10 Minutes",
+      "level": 2,
+      "selector": "#getting-started-with-workflowhub article > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Learn how to set up your team workspace, invite collaborators, create your first project, and configure automated task boards.",
+      "selector": "#getting-started-with-workflowhub article > p"
+    },
+    {
+      "type": "heading",
+      "text": "1. Setting up your Workspace & Organization",
+      "level": 3,
+      "selector": "#getting-started-with-workflowhub div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Navigate to Workspace Settings to choose your company URL, configure default timezone, and upload brand logos for white-labeled client portals.",
+      "selector": "#getting-started-with-workflowhub div > p"
+    },
+    {
+      "type": "heading",
+      "text": "2. Creating Projects and Sprints",
+      "level": 3,
+      "selector": "#getting-started-with-workflowhub div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Create projects under /app/projects. Assign a designated Project Manager, set target budget and due dates, and configure Kanban stages.",
+      "selector": "#getting-started-with-workflowhub div > p"
+    },
+    {
+      "type": "heading",
+      "text": "3. Inviting Members & Role-Based Permissions",
+      "level": 3,
+      "selector": "#getting-started-with-workflowhub div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Head to the Team Directory to invite coworkers via email. Assign roles such as Admin, Member, or Guest with granular project access controls.",
+      "selector": "#getting-started-with-workflowhub div > p"
+    },
+    {
+      "type": "heading",
+      "text": "4. Tracking Tasks and Submitting Reviews",
+      "level": 3,
+      "selector": "#getting-started-with-workflowhub div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tasks support markdown descriptions, sub-checklists, priority tags (Urgent, High, Medium, Low), and direct file attachments up to 100MB.",
+      "selector": "#getting-started-with-workflowhub div > p"
+    },
+    {
+      "type": "link",
+      "text": "Apply in Workspace →",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#getting-started-with-workflowhub div > a"
+    },
+    {
+      "type": "span",
+      "text": "Intermediate Level",
+      "selector": "#agile-sprint-planning-masterclass div > span"
+    },
+    {
+      "type": "span",
+      "text": "15 min read",
+      "selector": "#agile-sprint-planning-masterclass div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Agile Sprint Planning & Backlog Grooming with WorkFlowHub",
+      "level": 2,
+      "selector": "#agile-sprint-planning-masterclass article > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Structure two-week sprints, run asynchronous standups, estimate story points, and monitor real-time burndown charts.",
+      "selector": "#agile-sprint-planning-masterclass article > p"
+    },
+    {
+      "type": "heading",
+      "text": "1. Backlog Grooming and Priority Matrix",
+      "level": 3,
+      "selector": "#agile-sprint-planning-masterclass div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Organize backlog items into Epics. Filter tasks by priority and tag backlog issues ready for sprint refinement.",
+      "selector": "#agile-sprint-planning-masterclass div > p"
+    },
+    {
+      "type": "heading",
+      "text": "2. Setting Capacity and WIP Limits",
+      "level": 3,
+      "selector": "#agile-sprint-planning-masterclass div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Prevent developer burnout by establishing hard WIP (Work in Progress) limits per column on your Kanban board.",
+      "selector": "#agile-sprint-planning-masterclass div > p"
+    },
+    {
+      "type": "heading",
+      "text": "3. Monitoring Burndown and Productivity Reports",
+      "level": 3,
+      "selector": "#agile-sprint-planning-masterclass div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Visit the Productivity Report page under /app/reports/productivity to inspect daily burn-rate, completed hours, and blocked task alerts.",
+      "selector": "#agile-sprint-planning-masterclass div > p"
+    },
+    {
+      "type": "link",
+      "text": "Apply in Workspace →",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#agile-sprint-planning-masterclass div > a"
+    },
+    {
+      "type": "span",
+      "text": "Beginner Level",
+      "selector": "#managing-project-files-and-assets div > span"
+    },
+    {
+      "type": "span",
+      "text": "8 min read",
+      "selector": "#managing-project-files-and-assets div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Centralized Asset Management: Storing and Versioning Project Files",
+      "level": 2,
+      "selector": "#managing-project-files-and-assets article > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Learn how to attach design mockups, specification documents, and spreadsheets directly to project workspaces.",
+      "selector": "#managing-project-files-and-assets article > p"
+    },
+    {
+      "type": "heading",
+      "text": "1. Navigating Project Files",
+      "level": 3,
+      "selector": "#managing-project-files-and-assets div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each project contains a dedicated Files repository accessible at /app/projects/:projectId/files. All project assets are indexed and searchable.",
+      "selector": "#managing-project-files-and-assets div > p"
+    },
+    {
+      "type": "heading",
+      "text": "2. File Previews and Version History",
+      "level": 3,
+      "selector": "#managing-project-files-and-assets div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Preview Figma designs, PDF documents, and spreadsheets natively inside the browser without downloading third-party software.",
+      "selector": "#managing-project-files-and-assets div > p"
+    },
+    {
+      "type": "link",
+      "text": "Apply in Workspace →",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#managing-project-files-and-assets div > a"
+    },
+    {
+      "type": "span",
+      "text": "Advanced Level",
+      "selector": "#enterprise-security-and-compliance div > span"
+    },
+    {
+      "type": "span",
+      "text": "12 min read",
+      "selector": "#enterprise-security-and-compliance div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Enterprise Security, 2FA, and Audit Log Compliance",
+      "level": 2,
+      "selector": "#enterprise-security-and-compliance article > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Configure mandatory Two-Factor Authentication, manage active employee sessions, and download compliance audit trails.",
+      "selector": "#enterprise-security-and-compliance article > p"
+    },
+    {
+      "type": "heading",
+      "text": "1. Two-Factor Authentication (2FA) Setup",
+      "level": 3,
+      "selector": "#enterprise-security-and-compliance div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Users can enforce TOTP authenticator app verification from /app/settings/security to protect against compromised credentials.",
+      "selector": "#enterprise-security-and-compliance div > p"
+    },
+    {
+      "type": "heading",
+      "text": "2. Managing Active Login Sessions",
+      "level": 3,
+      "selector": "#enterprise-security-and-compliance div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Inspect current logged-in browser sessions, geographic IP locations, and terminate unauthorized active sessions instantly.",
+      "selector": "#enterprise-security-and-compliance div > p"
+    },
+    {
+      "type": "link",
+      "text": "Apply in Workspace →",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#enterprise-security-and-compliance div > a"
+    }
+  ],
+  "navigation": [
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "text": "App",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#guides-page-root nav > a"
+    },
+    {
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#guides-page-root nav > a"
+    },
+    {
+      "text": "Guides",
+      "selector": "#guides-page-root nav > span"
+    },
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "url": "http://localhost:3000/",
+  "route": "/",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "content": [
+    {
+      "type": "span",
+      "text": "Introducing WorkFlowHub 3.0 • Built for High-Velocity Teams",
+      "selector": "#hero div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Orchestrate complex projects with effortless velocity.",
+      "level": 1,
+      "selector": "#hero div > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "The modern project management and team collaboration platform. Replace fragmented tools with one fast, unified workspace for tasks, roadmaps, documentation, and real-time reports.",
+      "selector": "#hero div > p"
+    },
+    {
+      "type": "link",
+      "text": "Start Free Trial",
+      "url": "http://localhost:3000/signup",
+      "selector": "#hero-get-started-btn",
+      "element_id": "hero-get-started-btn"
+    },
+    {
+      "type": "link",
+      "text": "Explore Live Demo",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#hero-live-demo-btn",
+      "element_id": "hero-live-demo-btn"
+    },
+    {
+      "type": "span",
+      "text": "https://workflowhub.io/app/projects/website-redesign",
+      "selector": "#product-overview div > span"
+    },
+    {
+      "type": "span",
+      "text": "Website Redesign",
+      "selector": "#product-overview div > span"
+    },
+    {
+      "type": "span",
+      "text": "Mobile Application v2.0",
+      "selector": "#product-overview div > span"
+    },
+    {
+      "type": "span",
+      "text": "Brand Identity & Design System",
+      "selector": "#product-overview div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Website Redesign Sprint 4",
+      "level": 3,
+      "selector": "#product-overview div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Project Manager: Alex Morgan • Due Nov 15, 2026",
+      "selector": "#product-overview div > p"
+    },
+    {
+      "type": "span",
+      "text": "68% Completed",
+      "selector": "#product-overview div > span"
+    },
+    {
+      "type": "span",
+      "text": "ENTERPRISE GRADE ENGINE",
+      "selector": "#features-overview div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Built for how modern teams actually work",
+      "level": 2,
+      "selector": "#features-overview div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Everything your team needs to plan, track, and ship high-impact deliverables without context-switching.",
+      "selector": "#features-overview div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Dynamic Kanban & Timeline Boards",
+      "level": 3,
+      "selector": "#feature-kanban article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Visualize task workflows with customizable sprint columns, work-in-progress (WIP) caps, and drag-and-drop prioritization.",
+      "selector": "#feature-kanban article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Cross-Functional Team Collaboration",
+      "level": 3,
+      "selector": "#feature-collaboration article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Real-time messaging channels, threaded task discussions, team directories, and role-based access control.",
+      "selector": "#feature-collaboration article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Real-Time Productivity Telemetry",
+      "level": 3,
+      "selector": "#feature-analytics article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Automated sprint velocity tracking, burndown projections, completed hours breakdown, and project health indicators.",
+      "selector": "#feature-analytics article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Workflow Automation Triggers",
+      "level": 3,
+      "selector": "#feature-automation article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Automate routine status transitions, SLA breach alerts, reviewer assignments, and GitHub pull request synchronization.",
+      "selector": "#feature-automation article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Centralized Project File Repositories",
+      "level": 3,
+      "selector": "#feature-assets article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Store design mockups, specification PDFs, and data spreadsheets directly inside each project space with instant previewing.",
+      "selector": "#feature-assets article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Enterprise Security & SOC-2 Compliance",
+      "level": 3,
+      "selector": "#feature-security article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Enforce two-factor authentication (2FA), active session auditing, granular workspace roles, and SAML 2.0 single sign-on.",
+      "selector": "#feature-security article > p"
+    },
+    {
+      "type": "span",
+      "text": "SEAMLESS ONBOARDING",
+      "selector": "#how-it-works div > span"
+    },
+    {
+      "type": "heading",
+      "text": "How WorkFlowHub powers team alignment",
+      "level": 2,
+      "selector": "#how-it-works div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Three straightforward steps to streamline execution across your organization.",
+      "selector": "#how-it-works div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Create Workspace & Projects",
+      "level": 3,
+      "selector": "#step-1 div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Set up dedicated project spaces, assign project managers, define budgets, and configure sprint milestones.",
+      "selector": "#step-1 div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Assign Tasks & Collaborate",
+      "level": 3,
+      "selector": "#step-2 div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Break deliverables down into actionable tasks, assign owners, set deadlines, and attach design files.",
+      "selector": "#step-2 div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Track Velocity & Deliver",
+      "level": 3,
+      "selector": "#step-3 div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Monitor sprint burndown and real-time team productivity reports to eliminate bottlenecks and hit deadlines.",
+      "selector": "#step-3 div > p"
+    },
+    {
+      "type": "span",
+      "text": "CUSTOMER STORIES",
+      "selector": "#testimonials div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Trusted by engineering leaders worldwide",
+      "level": 2,
+      "selector": "#testimonials div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "\"WorkFlowHub replaced four disjointed tools for our 85-person engineering department. The deep linking to specific project tasks and files alone saved us hours of hunting every week.\"",
+      "selector": "#testimonials article > p"
+    },
+    {
+      "type": "paragraph",
+      "text": "\"The productivity and sprint burndown reporting gives our executive board complete visibility without micromanaging developers. It's the cleanest UI we've ever used.\"",
+      "selector": "#testimonials article > p"
+    },
+    {
+      "type": "paragraph",
+      "text": "\"Design ops and frontend alignment has never been this smooth. Centralizing our Figma specs right next to task boards cut our rework by over 35% in our first two quarters.\"",
+      "selector": "#testimonials article > p"
+    },
+    {
+      "type": "span",
+      "text": "TRANSPARENT PRICING",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Plans that scale with your team",
+      "level": 2,
+      "selector": "#pricing-preview div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Start free for up to 5 members, then upgrade when your team grows.",
+      "selector": "#pricing-preview div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Starter",
+      "level": 3,
+      "selector": "#pricing-preview div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "For small teams and side projects",
+      "selector": "#pricing-preview div > p"
+    },
+    {
+      "type": "span",
+      "text": "$",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "span",
+      "text": "0",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "span",
+      "text": "/ forever",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "list_item",
+      "text": "Up to 5 team members",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "3 active projects",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Standard Kanban boards",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Community support",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "link",
+      "text": "Get Started Free",
+      "url": "http://localhost:3000/signup",
+      "selector": "#pricing-preview div > a"
+    },
+    {
+      "type": "span",
+      "text": "MOST POPULAR",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Pro Team",
+      "level": 3,
+      "selector": "#pricing-preview div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "For growing businesses and fast delivery",
+      "selector": "#pricing-preview div > p"
+    },
+    {
+      "type": "span",
+      "text": "$",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "span",
+      "text": "19",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "span",
+      "text": "/ user / mo",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "list_item",
+      "text": "Unlimited team members & projects",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Advanced Gantt & Sprint Planning",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Real-time productivity analytics",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Centralized project file storage (100GB)",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Priority email & chat support",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "link",
+      "text": "Start 14-Day Free Trial",
+      "url": "http://localhost:3000/signup",
+      "selector": "#pricing-preview div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Enterprise",
+      "level": 3,
+      "selector": "#pricing-preview div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "For large scale organizations requiring compliance",
+      "selector": "#pricing-preview div > p"
+    },
+    {
+      "type": "span",
+      "text": "$",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "span",
+      "text": "39",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "span",
+      "text": "/ user / mo",
+      "selector": "#pricing-preview div > span"
+    },
+    {
+      "type": "list_item",
+      "text": "Everything in Pro",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "SAML 2.0 SSO (Okta, Azure, Ping)",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Custom SLA & dedicated account manager",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Immutable audit logs & SOC-2 compliance",
+      "selector": "#pricing-preview ul > li"
+    },
+    {
+      "type": "link",
+      "text": "Contact Sales",
+      "url": "http://localhost:3000/contact",
+      "selector": "#pricing-preview div > a"
+    },
+    {
+      "type": "link",
+      "text": "View Full Feature Comparison Matrix →",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#pricing-preview div > a"
+    },
+    {
+      "type": "span",
+      "text": "GOT QUESTIONS?",
+      "selector": "#faq div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Frequently Asked Questions",
+      "level": 2,
+      "selector": "#faq div > h2"
+    },
+    {
+      "type": "button",
+      "text": "What is WorkFlowHub and who is it designed for?",
+      "selector": "#faq div > button"
+    },
+    {
+      "type": "button",
+      "text": "Can I test WorkFlowHub without setting up a backend server?",
+      "selector": "#faq div > button"
+    },
+    {
+      "type": "button",
+      "text": "How does WorkFlowHub handle deep project navigation?",
+      "selector": "#faq div > button"
+    },
+    {
+      "type": "button",
+      "text": "Does WorkFlowHub support enterprise single sign-on (SSO)?",
+      "selector": "#faq div > button"
+    },
+    {
+      "type": "button",
+      "text": "Can we migrate existing data from Jira, Asana, or Trello?",
+      "selector": "#faq div > button"
+    },
+    {
+      "type": "heading",
+      "text": "Ready to elevate your team's velocity?",
+      "level": 2,
+      "selector": "#cta div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Join thousands of product and engineering teams delivering high-impact projects on time with WorkFlowHub.",
+      "selector": "#cta div > p"
+    },
+    {
+      "type": "link",
+      "text": "Create Free Workspace",
+      "url": "http://localhost:3000/signup",
+      "selector": "#cta div > a"
+    },
+    {
+      "type": "link",
+      "text": "Launch Interactive Demo",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#cta div > a"
+    }
+  ],
+  "navigation": [
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    }
+  ]
+}

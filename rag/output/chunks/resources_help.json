@@ -1,0 +1,902 @@
+[
+  {
+    "chunk_id": "resources_help__workflowhub_documentation_help_cent__01",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "WorkFlowHub Documentation & Help Center",
+    "parent_section": null,
+    "content": "WorkFlowHub Documentation & Help Center\n\nFind answers to common navigation, sprint tracking, credential management, and billing questions.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "WorkFlowHub Documentation & Help Center",
+        "level": 1,
+        "selector": "#help-center-root header > h1"
+      },
+      {
+        "type": "paragraph",
+        "text": "Find answers to common navigation, sprint tracking, credential management, and billing questions.",
+        "selector": "#help-center-root header > p"
+      }
+    ],
+    "selectors": [
+      "#help-center-root header > h1",
+      "#help-center-root header > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__instant_navigation_directory__02",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Instant Navigation Directory",
+    "parent_section": "WorkFlowHub Documentation & Help Center",
+    "content": "Instant Navigation Directory\n\nDirect deep-links to frequently visited destination pages across the application.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Instant Navigation Directory",
+        "level": 2,
+        "selector": "#instant-navigation-guide div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Direct deep-links to frequently visited destination pages across the application.",
+        "selector": "#instant-navigation-guide div > p"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h2",
+      "#instant-navigation-guide div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_see_all_my_projects__03",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I see all my projects?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "Where can I see all my projects?\n\nGo to the Projects catalog at /app/projects.\n\nView All Projects (http://localhost:3000/app/projects)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I see all my projects?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Go to the Projects catalog at /app/projects.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "View All Projects",
+        "url": "http://localhost:3000/app/projects",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "View All Projects",
+        "url": "http://localhost:3000/app/projects"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_change_my_password__04",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I change my password?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "Where can I change my password?\n\nOpen Security Settings at /app/settings/security.\n\nChange Password (http://localhost:3000/app/settings/security#change-password)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I change my password?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open Security Settings at /app/settings/security.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Change Password",
+        "url": "http://localhost:3000/app/settings/security#change-password",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Change Password",
+        "url": "http://localhost:3000/app/settings/security#change-password"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__how_do_i_update_my_notification_pre__05",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "How do I update my notification preferences?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "How do I update my notification preferences?\n\nManage email and in-app alerts at /app/settings/notifications.\n\nNotification Settings (http://localhost:3000/app/settings/notifications)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "How do I update my notification preferences?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Manage email and in-app alerts at /app/settings/notifications.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Notification Settings",
+        "url": "http://localhost:3000/app/settings/notifications",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Notification Settings",
+        "url": "http://localhost:3000/app/settings/notifications"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_see_my_team_members__06",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I see my team members?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "Where can I see my team members?\n\nBrowse all company colleagues at /app/team.\n\nTeam Directory (http://localhost:3000/app/team)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I see my team members?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Browse all company colleagues at /app/team.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Team Directory",
+        "url": "http://localhost:3000/app/team",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Team Directory",
+        "url": "http://localhost:3000/app/team"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_find_the_productivity_r__07",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I find the productivity report?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "Where can I find the productivity report?\n\nInspect sprint burndown and member velocity at /app/reports/productivity.\n\nProductivity Report (http://localhost:3000/app/reports/productivity)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I find the productivity report?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inspect sprint burndown and member velocity at /app/reports/productivity.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Productivity Report",
+        "url": "http://localhost:3000/app/reports/productivity",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Productivity Report",
+        "url": "http://localhost:3000/app/reports/productivity"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__how_do_i_see_tasks_for_the_website__08",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "How do I see tasks for the Website Redesign project?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "How do I see tasks for the Website Redesign project?\n\nNavigate to the dedicated task board at /app/projects/website-redesign/tasks.\n\nWebsite Redesign Tasks (http://localhost:3000/app/projects/website-redesign/tasks)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "How do I see tasks for the Website Redesign project?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Navigate to the dedicated task board at /app/projects/website-redesign/tasks.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Website Redesign Tasks",
+        "url": "http://localhost:3000/app/projects/website-redesign/tasks",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Website Redesign Tasks",
+        "url": "http://localhost:3000/app/projects/website-redesign/tasks"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__where_are_project_files_stored__09",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where are project files stored?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "Where are project files stored?\n\nAccess all design mockups and documentation at /app/projects/website-redesign/files.\n\nWebsite Redesign Files (http://localhost:3000/app/projects/website-redesign/files)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where are project files stored?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Access all design mockups and documentation at /app/projects/website-redesign/files.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Website Redesign Files",
+        "url": "http://localhost:3000/app/projects/website-redesign/files",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Website Redesign Files",
+        "url": "http://localhost:3000/app/projects/website-redesign/files"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_check_my_billing_inform__10",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I check my billing information?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "Where can I check my billing information?\n\nReview subscription tier, invoices, and payment methods at /app/billing.\n\nBilling & Invoices (http://localhost:3000/app/billing)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I check my billing information?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Review subscription tier, invoices, and payment methods at /app/billing.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Billing & Invoices",
+        "url": "http://localhost:3000/app/billing",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Billing & Invoices",
+        "url": "http://localhost:3000/app/billing"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__how_do_i_update_my_profile__11",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "How do I update my profile?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "How do I update my profile?\n\nUpdate your avatar, role, title, and contact details at /app/settings/profile.\n\nEdit Profile (http://localhost:3000/app/settings/profile)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "How do I update my profile?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Update your avatar, role, title, and contact details at /app/settings/profile.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Edit Profile",
+        "url": "http://localhost:3000/app/settings/profile",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Edit Profile",
+        "url": "http://localhost:3000/app/settings/profile"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_see_upcoming_deadlines__12",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I see upcoming deadlines?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "Where can I see upcoming deadlines?\n\nView the interactive sprint calendar at /app/calendar.\n\nDeadlines Calendar (http://localhost:3000/app/calendar)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I see upcoming deadlines?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "View the interactive sprint calendar at /app/calendar.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Deadlines Calendar",
+        "url": "http://localhost:3000/app/calendar",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Deadlines Calendar",
+        "url": "http://localhost:3000/app/calendar"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_find_the_project_manage__13",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I find the project manager?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "Where can I find the project manager?\n\nThe project manager is highlighted on the project overview page at /app/projects/website-redesign.\n\nProject Manager Section (http://localhost:3000/app/projects/website-redesign#project-manager)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I find the project manager?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "The project manager is highlighted on the project overview page at /app/projects/website-redesign.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Project Manager Section",
+        "url": "http://localhost:3000/app/projects/website-redesign#project-manager",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Project Manager Section",
+        "url": "http://localhost:3000/app/projects/website-redesign#project-manager"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_view_completed_tasks__14",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I view completed tasks?",
+    "parent_section": "Instant Navigation Directory",
+    "content": "Where can I view completed tasks?\n\nView completed deliverables on the task center at /app/tasks.\n\nCompleted Tasks (http://localhost:3000/app/tasks)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I view completed tasks?",
+        "level": 3,
+        "selector": "#instant-navigation-guide div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "View completed deliverables on the task center at /app/tasks.",
+        "selector": "#instant-navigation-guide div > p"
+      },
+      {
+        "type": "link",
+        "text": "Completed Tasks",
+        "url": "http://localhost:3000/app/tasks",
+        "selector": "#instant-navigation-guide div > a"
+      }
+    ],
+    "selectors": [
+      "#instant-navigation-guide div > h3",
+      "#instant-navigation-guide div > p",
+      "#instant-navigation-guide div > a"
+    ],
+    "links": [
+      {
+        "text": "Completed Tasks",
+        "url": "http://localhost:3000/app/tasks"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_help__projects_tasks_management__15",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Projects & Tasks Management",
+    "parent_section": "WorkFlowHub Documentation & Help Center",
+    "content": "Projects & Tasks Management\n\nEverything you need to know about creating, editing, and archiving projects and sprint boards.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Projects & Tasks Management",
+        "level": 2,
+        "selector": "#cat-projects div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Everything you need to know about creating, editing, and archiving projects and sprint boards.",
+        "selector": "#cat-projects div > p"
+      }
+    ],
+    "selectors": [
+      "#cat-projects div > h2",
+      "#cat-projects div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_see_all_my_projects__16",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I see all my projects?",
+    "parent_section": "Projects & Tasks Management",
+    "content": "Where can I see all my projects?\n\nAll active and completed projects are listed on the main Projects dashboard at /app/projects with status filters and search.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I see all my projects?",
+        "level": 3,
+        "selector": "#projects-list article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "All active and completed projects are listed on the main Projects dashboard at /app/projects with status filters and search.",
+        "selector": "#projects-list article > p"
+      }
+    ],
+    "selectors": [
+      "#projects-list article > h3",
+      "#projects-list article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__how_do_i_view_tasks_for_a_specific__17",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "How do I view tasks for a specific project?",
+    "parent_section": "Projects & Tasks Management",
+    "content": "How do I view tasks for a specific project?\n\nNavigate to any project overview and click the Tasks tab, or directly access /app/projects/:projectId/tasks.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "How do I view tasks for a specific project?",
+        "level": 3,
+        "selector": "#project-tasks article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Navigate to any project overview and click the Tasks tab, or directly access /app/projects/:projectId/tasks.",
+        "selector": "#project-tasks article > p"
+      }
+    ],
+    "selectors": [
+      "#project-tasks article > h3",
+      "#project-tasks article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_find_the_project_manage__18",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I find the project manager?",
+    "parent_section": "Projects & Tasks Management",
+    "content": "Where can I find the project manager?\n\nThe project manager is highlighted at the top of every project overview page and under the project team tab.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I find the project manager?",
+        "level": 3,
+        "selector": "#project-manager article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "The project manager is highlighted at the top of every project overview page and under the project team tab.",
+        "selector": "#project-manager article > p"
+      }
+    ],
+    "selectors": [
+      "#project-manager article > h3",
+      "#project-manager article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__where_are_project_files_and_attachm__19",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where are project files and attachments stored?",
+    "parent_section": "Projects & Tasks Management",
+    "content": "Where are project files and attachments stored?\n\nEach project has a dedicated files tab at /app/projects/:projectId/files where team members can upload, search, and download assets.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where are project files and attachments stored?",
+        "level": 3,
+        "selector": "#project-files article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Each project has a dedicated files tab at /app/projects/:projectId/files where team members can upload, search, and download assets.",
+        "selector": "#project-files article > p"
+      }
+    ],
+    "selectors": [
+      "#project-files article > h3",
+      "#project-files article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__account_profile_settings__20",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Account & Profile Settings",
+    "parent_section": "WorkFlowHub Documentation & Help Center",
+    "content": "Account & Profile Settings\n\nManaging your personal profile, credentials, password reset, and organization preferences.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Account & Profile Settings",
+        "level": 2,
+        "selector": "#cat-account div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Managing your personal profile, credentials, password reset, and organization preferences.",
+        "selector": "#cat-account div > p"
+      }
+    ],
+    "selectors": [
+      "#cat-account div > h2",
+      "#cat-account div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__how_do_i_update_my_profile_informat__21",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "How do I update my profile information?",
+    "parent_section": "Account & Profile Settings",
+    "content": "How do I update my profile information?\n\nEdit your full name, avatar, job title, bio, and contact phone number at /app/settings/profile.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "How do I update my profile information?",
+        "level": 3,
+        "selector": "#update-profile article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Edit your full name, avatar, job title, bio, and contact phone number at /app/settings/profile.",
+        "selector": "#update-profile article > p"
+      }
+    ],
+    "selectors": [
+      "#update-profile article > h3",
+      "#update-profile article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_change_my_password__22",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I change my password?",
+    "parent_section": "Account & Profile Settings",
+    "content": "Where can I change my password?\n\nPassword change and credential updates are located under the Security settings page at /app/settings/security.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I change my password?",
+        "level": 3,
+        "selector": "#change-password article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Password change and credential updates are located under the Security settings page at /app/settings/security.",
+        "selector": "#change-password article > p"
+      }
+    ],
+    "selectors": [
+      "#change-password article > h3",
+      "#change-password article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__how_do_i_update_my_notification_pre__23",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "How do I update my notification preferences?",
+    "parent_section": "Account & Profile Settings",
+    "content": "How do I update my notification preferences?\n\nCustomize email digests, desktop alerts, and event triggers at /app/settings/notifications.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "How do I update my notification preferences?",
+        "level": 3,
+        "selector": "#notifications article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Customize email digests, desktop alerts, and event triggers at /app/settings/notifications.",
+        "selector": "#notifications article > p"
+      }
+    ],
+    "selectors": [
+      "#notifications article > h3",
+      "#notifications article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__reports_analytics__24",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Reports & Analytics",
+    "parent_section": "WorkFlowHub Documentation & Help Center",
+    "content": "Reports & Analytics\n\nAnalyzing team velocity, task completion timelines, budget utilization, and productivity insights.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Reports & Analytics",
+        "level": 2,
+        "selector": "#cat-reports div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Analyzing team velocity, task completion timelines, budget utilization, and productivity insights.",
+        "selector": "#cat-reports div > p"
+      }
+    ],
+    "selectors": [
+      "#cat-reports div > h2",
+      "#cat-reports div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_find_the_productivity_r__25",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I find the productivity report?",
+    "parent_section": "Reports & Analytics",
+    "content": "Where can I find the productivity report?\n\nExecutive team productivity metrics, completed hours, and member throughput can be found at /app/reports/productivity.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I find the productivity report?",
+        "level": 3,
+        "selector": "#productivity-report article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Executive team productivity metrics, completed hours, and member throughput can be found at /app/reports/productivity.",
+        "selector": "#productivity-report article > p"
+      }
+    ],
+    "selectors": [
+      "#productivity-report article > h3",
+      "#productivity-report article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_check_project_health_an__26",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I check project health and delivery status?",
+    "parent_section": "Reports & Analytics",
+    "content": "Where can I check project health and delivery status?\n\nComprehensive project health indicators, budgets, and milestone delivery rates are at /app/reports/project.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I check project health and delivery status?",
+        "level": 3,
+        "selector": "#project-health article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Comprehensive project health indicators, budgets, and milestone delivery rates are at /app/reports/project.",
+        "selector": "#project-health article > p"
+      }
+    ],
+    "selectors": [
+      "#project-health article > h3",
+      "#project-health article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__billing_subscriptions__27",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Billing & Subscriptions",
+    "parent_section": "WorkFlowHub Documentation & Help Center",
+    "content": "Billing & Subscriptions\n\nManaging company invoices, updating credit cards, seat expansion, and plan upgrades.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Billing & Subscriptions",
+        "level": 2,
+        "selector": "#cat-billing div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Managing company invoices, updating credit cards, seat expansion, and plan upgrades.",
+        "selector": "#cat-billing div > p"
+      }
+    ],
+    "selectors": [
+      "#cat-billing div > h2",
+      "#cat-billing div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_help__where_can_i_check_my_billing_inform__28",
+    "route": "/resources/help",
+    "url": "http://localhost:3000/resources/help",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Where can I check my billing information and invoices?",
+    "parent_section": "Billing & Subscriptions",
+    "content": "Where can I check my billing information and invoices?\n\nSubscription tier, payment method, renewal date, and downloadable invoice receipts are located at /app/billing.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Where can I check my billing information and invoices?",
+        "level": 3,
+        "selector": "#billing-info article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Subscription tier, payment method, renewal date, and downloadable invoice receipts are located at /app/billing.",
+        "selector": "#billing-info article > p"
+      }
+    ],
+    "selectors": [
+      "#billing-info article > h3",
+      "#billing-info article > p"
+    ],
+    "links": []
+  }
+]

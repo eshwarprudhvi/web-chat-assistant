@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Environment
+.env
+.env.local
+
+# SQLite Databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/*.db
+data/*.db-wal
+data/*.db-shm
+!data/.gitkeep
+
+# Logs and Artifacts
+*.log
+.pytest_cache/
+
+# Frontend
+website/node_modules/
+website/dist/
+website/.env

@@ -1,0 +1,33 @@
+{
+  "total_chunks": 129,
+  "routes": [
+    "/",
+    "/about",
+    "/contact",
+    "/features",
+    "/login",
+    "/pricing",
+    "/resources",
+    "/resources/blog",
+    "/resources/guides",
+    "/resources/help",
+    "/signup"
+  ],
+  "created_at": "2026-10-03T09:52:07.323092+00:00",
+  "dense_index": {
+    "framework": "langchain_qdrant",
+    "vector_store": "qdrant",
+    "storage_path": "rag/output/indexes/dense/qdrant",
+    "collection_name": "chat_assitant",
+    "embedding_provider": "google-genai",
+    "embedding_model": "models/gemini-embedding-001",
+    "embedding_dim": 3072,
+    "chunks_indexed": 129
+  },
+  "sparse_index": {
+    "framework": "rank_bm25",
+    "algorithm": "BM25Okapi",
+    "storage_path": "rag/output/indexes/bm25",
+    "chunks_indexed": 129
+  }
+}

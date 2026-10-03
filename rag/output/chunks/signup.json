@@ -1,0 +1,74 @@
+[
+  {
+    "chunk_id": "signup__overview__01",
+    "route": "/signup",
+    "url": "http://localhost:3000/signup",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Overview",
+    "parent_section": null,
+    "content": "WorkFlowHub (http://localhost:3000/)",
+    "source_elements": [
+      {
+        "type": "link",
+        "text": "WorkFlowHub",
+        "url": "http://localhost:3000/",
+        "selector": "#signup-container div > a"
+      }
+    ],
+    "selectors": [
+      "#signup-container div > a"
+    ],
+    "links": [
+      {
+        "text": "WorkFlowHub",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "chunk_id": "signup__create_your_workspace__02",
+    "route": "/signup",
+    "url": "http://localhost:3000/signup",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Create your workspace",
+    "parent_section": null,
+    "content": "Create your workspace\n\nJoin over 12,000 teams building faster with WorkFlowHub.\n\nCreate Account & Launch\n\nSign in (http://localhost:3000/login)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Create your workspace",
+        "level": 1,
+        "selector": "#signup-container div > h1"
+      },
+      {
+        "type": "paragraph",
+        "text": "Join over 12,000 teams building faster with WorkFlowHub.",
+        "selector": "#signup-container div > p"
+      },
+      {
+        "type": "button",
+        "text": "Create Account & Launch",
+        "selector": "#submit-signup-btn",
+        "element_id": "submit-signup-btn"
+      },
+      {
+        "type": "link",
+        "text": "Sign in",
+        "url": "http://localhost:3000/login",
+        "selector": "#signup-container div > a"
+      }
+    ],
+    "selectors": [
+      "#signup-container div > h1",
+      "#signup-container div > p",
+      "#submit-signup-btn",
+      "#signup-container div > a"
+    ],
+    "links": [
+      {
+        "text": "Sign in",
+        "url": "http://localhost:3000/login"
+      }
+    ]
+  }
+]

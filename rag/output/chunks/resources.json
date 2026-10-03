@@ -1,0 +1,344 @@
+[
+  {
+    "chunk_id": "resources__workflowhub_resource_hub__01",
+    "route": "/resources",
+    "url": "http://localhost:3000/resources",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "WorkFlowHub Resource Hub",
+    "parent_section": null,
+    "content": "KNOWLEDGE CENTER\n\nWorkFlowHub Resource Hub\n\nExplore guides, technical deep-dives, video tutorials, and API documentation to help your team succeed.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "KNOWLEDGE CENTER",
+        "selector": "#resources-hub-root header > span"
+      },
+      {
+        "type": "heading",
+        "text": "WorkFlowHub Resource Hub",
+        "level": 1,
+        "selector": "#resources-hub-root header > h1"
+      },
+      {
+        "type": "paragraph",
+        "text": "Explore guides, technical deep-dives, video tutorials, and API documentation to help your team succeed.",
+        "selector": "#resources-hub-root header > p"
+      }
+    ],
+    "selectors": [
+      "#resources-hub-root header > span",
+      "#resources-hub-root header > h1",
+      "#resources-hub-root header > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources__engineering_agile_blog__02",
+    "route": "/resources",
+    "url": "http://localhost:3000/resources",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Engineering & Agile Blog",
+    "parent_section": "WorkFlowHub Resource Hub",
+    "content": "Engineering & Agile Blog\n\nArticles on agile sprint planning, design tokens, async engineering workflows, and multi-cloud scaling.\n\nBrowse Blog Posts (4) (http://localhost:3000/resources/blog)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Engineering & Agile Blog",
+        "level": 2,
+        "selector": "#resource-categories div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Articles on agile sprint planning, design tokens, async engineering workflows, and multi-cloud scaling.",
+        "selector": "#resource-categories div > p"
+      },
+      {
+        "type": "link",
+        "text": "Browse Blog Posts (4)",
+        "url": "http://localhost:3000/resources/blog",
+        "selector": "#link-resource-blog",
+        "element_id": "link-resource-blog"
+      }
+    ],
+    "selectors": [
+      "#resource-categories div > h2",
+      "#resource-categories div > p",
+      "#link-resource-blog"
+    ],
+    "links": [
+      {
+        "text": "Browse Blog Posts (4)",
+        "url": "http://localhost:3000/resources/blog"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources__implementation_guides__03",
+    "route": "/resources",
+    "url": "http://localhost:3000/resources",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Implementation Guides",
+    "parent_section": "WorkFlowHub Resource Hub",
+    "content": "Implementation Guides\n\nStep-by-step masterclasses on sprint rituals, asset versioning, and enterprise 2FA compliance.\n\nView All Guides (4) (http://localhost:3000/resources/guides)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Implementation Guides",
+        "level": 2,
+        "selector": "#resource-categories div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Step-by-step masterclasses on sprint rituals, asset versioning, and enterprise 2FA compliance.",
+        "selector": "#resource-categories div > p"
+      },
+      {
+        "type": "link",
+        "text": "View All Guides (4)",
+        "url": "http://localhost:3000/resources/guides",
+        "selector": "#link-resource-guides",
+        "element_id": "link-resource-guides"
+      }
+    ],
+    "selectors": [
+      "#resource-categories div > h2",
+      "#resource-categories div > p",
+      "#link-resource-guides"
+    ],
+    "links": [
+      {
+        "text": "View All Guides (4)",
+        "url": "http://localhost:3000/resources/guides"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources__help_center_knowledge_base__04",
+    "route": "/resources",
+    "url": "http://localhost:3000/resources",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Help Center & Knowledge Base",
+    "parent_section": "WorkFlowHub Resource Hub",
+    "content": "Help Center & Knowledge Base\n\nFrequently asked questions, troubleshooting tips, navigation assistance, and account settings guides.\n\nSearch Knowledge Base (http://localhost:3000/resources/help)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Help Center & Knowledge Base",
+        "level": 2,
+        "selector": "#resource-categories div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Frequently asked questions, troubleshooting tips, navigation assistance, and account settings guides.",
+        "selector": "#resource-categories div > p"
+      },
+      {
+        "type": "link",
+        "text": "Search Knowledge Base",
+        "url": "http://localhost:3000/resources/help",
+        "selector": "#link-resource-help",
+        "element_id": "link-resource-help"
+      }
+    ],
+    "selectors": [
+      "#resource-categories div > h2",
+      "#resource-categories div > p",
+      "#link-resource-help"
+    ],
+    "links": [
+      {
+        "text": "Search Knowledge Base",
+        "url": "http://localhost:3000/resources/help"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources__featured_articles_playbooks__05",
+    "route": "/resources",
+    "url": "http://localhost:3000/resources",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Featured Articles & Playbooks",
+    "parent_section": "WorkFlowHub Resource Hub",
+    "content": "Featured Articles & Playbooks\n\nHandpicked reading for engineering leaders and scrum masters\n\nView all → (http://localhost:3000/resources/blog)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Featured Articles & Playbooks",
+        "level": 2,
+        "selector": "#featured-resources div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Handpicked reading for engineering leaders and scrum masters",
+        "selector": "#featured-resources div > p"
+      },
+      {
+        "type": "link",
+        "text": "View all →",
+        "url": "http://localhost:3000/resources/blog",
+        "selector": "#featured-resources div > a"
+      }
+    ],
+    "selectors": [
+      "#featured-resources div > h2",
+      "#featured-resources div > p",
+      "#featured-resources div > a"
+    ],
+    "links": [
+      {
+        "text": "View all →",
+        "url": "http://localhost:3000/resources/blog"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources__how_high_velocity_engineering_teams__06",
+    "route": "/resources",
+    "url": "http://localhost:3000/resources",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "How High-Velocity Engineering Teams Scale Asynchronous Project Workflows",
+    "parent_section": "Featured Articles & Playbooks",
+    "content": "Engineering\n\n6 min read\n\nHow High-Velocity Engineering Teams Scale Asynchronous Project Workflows\n\nHow High-Velocity Engineering Teams Scale Asynchronous Project Workflows (http://localhost:3000/resources/blog#scaling-async-engineering-teams)\n\nWhy eliminating recurring status meetings and adopting structured project dashboards increases code throughput by 40%.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "Engineering",
+        "selector": "#featured-resources div > span"
+      },
+      {
+        "type": "span",
+        "text": "6 min read",
+        "selector": "#featured-resources div > span"
+      },
+      {
+        "type": "heading",
+        "text": "How High-Velocity Engineering Teams Scale Asynchronous Project Workflows",
+        "level": 3,
+        "selector": "#featured-resources article > h3"
+      },
+      {
+        "type": "link",
+        "text": "How High-Velocity Engineering Teams Scale Asynchronous Project Workflows",
+        "url": "http://localhost:3000/resources/blog#scaling-async-engineering-teams",
+        "selector": "#featured-resources h3 > a"
+      },
+      {
+        "type": "paragraph",
+        "text": "Why eliminating recurring status meetings and adopting structured project dashboards increases code throughput by 40%.",
+        "selector": "#featured-resources article > p"
+      }
+    ],
+    "selectors": [
+      "#featured-resources div > span",
+      "#featured-resources article > h3",
+      "#featured-resources h3 > a",
+      "#featured-resources article > p"
+    ],
+    "links": [
+      {
+        "text": "How High-Velocity Engineering Teams Scale Asynchronous Project Workflows",
+        "url": "http://localhost:3000/resources/blog#scaling-async-engineering-teams"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources__mastering_design_tokens_seamless_sy__07",
+    "route": "/resources",
+    "url": "http://localhost:3000/resources",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Mastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile",
+    "parent_section": "Featured Articles & Playbooks",
+    "content": "Product\n\n8 min read\n\nMastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile\n\nMastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile (http://localhost:3000/resources/blog#mastering-design-tokens-multiplatform)\n\nA comprehensive guide to managing design tokens across platforms without manual translation or styling drift.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "Product",
+        "selector": "#featured-resources div > span"
+      },
+      {
+        "type": "span",
+        "text": "8 min read",
+        "selector": "#featured-resources div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Mastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile",
+        "level": 3,
+        "selector": "#featured-resources article > h3"
+      },
+      {
+        "type": "link",
+        "text": "Mastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile",
+        "url": "http://localhost:3000/resources/blog#mastering-design-tokens-multiplatform",
+        "selector": "#featured-resources h3 > a"
+      },
+      {
+        "type": "paragraph",
+        "text": "A comprehensive guide to managing design tokens across platforms without manual translation or styling drift.",
+        "selector": "#featured-resources article > p"
+      }
+    ],
+    "selectors": [
+      "#featured-resources div > span",
+      "#featured-resources article > h3",
+      "#featured-resources h3 > a",
+      "#featured-resources article > p"
+    ],
+    "links": [
+      {
+        "text": "Mastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile",
+        "url": "http://localhost:3000/resources/blog#mastering-design-tokens-multiplatform"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources__the_truth_about_sprint_velocity_met__08",
+    "route": "/resources",
+    "url": "http://localhost:3000/resources",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "The Truth About Sprint Velocity: Metrics That Actually Predict Delivery",
+    "parent_section": "Featured Articles & Playbooks",
+    "content": "Agile\n\n7 min read\n\nThe Truth About Sprint Velocity: Metrics That Actually Predict Delivery\n\nThe Truth About Sprint Velocity: Metrics That Actually Predict Delivery (http://localhost:3000/resources/blog#agile-sprint-velocity-metrics-guide)\n\nStop gaming story points. Here are the 4 health metrics that accurately predict on-time software releases.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "Agile",
+        "selector": "#featured-resources div > span"
+      },
+      {
+        "type": "span",
+        "text": "7 min read",
+        "selector": "#featured-resources div > span"
+      },
+      {
+        "type": "heading",
+        "text": "The Truth About Sprint Velocity: Metrics That Actually Predict Delivery",
+        "level": 3,
+        "selector": "#featured-resources article > h3"
+      },
+      {
+        "type": "link",
+        "text": "The Truth About Sprint Velocity: Metrics That Actually Predict Delivery",
+        "url": "http://localhost:3000/resources/blog#agile-sprint-velocity-metrics-guide",
+        "selector": "#featured-resources h3 > a"
+      },
+      {
+        "type": "paragraph",
+        "text": "Stop gaming story points. Here are the 4 health metrics that accurately predict on-time software releases.",
+        "selector": "#featured-resources article > p"
+      }
+    ],
+    "selectors": [
+      "#featured-resources div > span",
+      "#featured-resources article > h3",
+      "#featured-resources h3 > a",
+      "#featured-resources article > p"
+    ],
+    "links": [
+      {
+        "text": "The Truth About Sprint Velocity: Metrics That Actually Predict Delivery",
+        "url": "http://localhost:3000/resources/blog#agile-sprint-velocity-metrics-guide"
+      }
+    ]
+  }
+]

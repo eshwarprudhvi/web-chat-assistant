@@ -1,0 +1,424 @@
+{
+  "url": "http://localhost:3000/about",
+  "route": "/about",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "elements": [
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "type": "link",
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "type": "link",
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "type": "span",
+      "text": "OUR MISSION & PURPOSE",
+      "selector": "#mission section > span"
+    },
+    {
+      "type": "heading",
+      "text": "Empowering teams to build the future without friction",
+      "level": 1,
+      "selector": "#mission section > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "WorkFlowHub was founded with a singular conviction: modern engineering and product teams spend too much time navigating fragmented software and too little time building high-leverage products. We unify task execution, architecture documentation, design files, and team telemetry into an intuitive, ultra-fast workspace.",
+      "selector": "#mission section > p"
+    },
+    {
+      "type": "span",
+      "text": "OPERATING PRINCIPLES",
+      "selector": "#company-values div > span"
+    },
+    {
+      "type": "heading",
+      "text": "The Values That Drive Us",
+      "level": 2,
+      "selector": "#company-values div > h2"
+    },
+    {
+      "type": "heading",
+      "text": "Radical Transparency",
+      "level": 3,
+      "selector": "#company-values div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "We believe projects thrive when objectives, progress, sprint metrics, and roadblocks are accessible to everyone in real time.",
+      "selector": "#company-values div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Obsessive Craft",
+      "level": 3,
+      "selector": "#company-values div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Every pixel, micro-interaction, keyboard shortcut, and milliseconds of latency matter. We engineer tools that feel joyous to use.",
+      "selector": "#company-values div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Human-Centered Velocity",
+      "level": 3,
+      "selector": "#company-values div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "High speed should not lead to developer burnout. We protect sustainable pace with healthy WIP limits and automated rituals.",
+      "selector": "#company-values div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Uncompromising Security",
+      "level": 3,
+      "selector": "#company-values div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Protecting our customers' intellectual property, code roadmaps, and confidential files is fundamental to every line of code we write.",
+      "selector": "#company-values div > p"
+    },
+    {
+      "type": "span",
+      "text": "THE BUILDERS",
+      "selector": "#leadership-team div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Leadership & Team",
+      "level": 2,
+      "selector": "#leadership-team div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Meet the engineers, designers, and operators powering WorkFlowHub.",
+      "selector": "#leadership-team div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Alex Morgan",
+      "level": 3,
+      "selector": "#leadership-team div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Leading agile engineering initiatives, digital transformation sprints, and cross-functional design sprints at WorkFlowHub.",
+      "selector": "#leadership-team div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Sarah Chen",
+      "level": 3,
+      "selector": "#leadership-team div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Specialist in modern React ecosystems, micro-frontends, accessible UI systems, and design tokens.",
+      "selector": "#leadership-team div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Marcus Brody",
+      "level": 3,
+      "selector": "#leadership-team div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Distributed systems builder, Kubernetes operator developer, and event-driven architecture enthusiast.",
+      "selector": "#leadership-team div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Elena Rostova",
+      "level": 3,
+      "selector": "#leadership-team div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Crafting delightful, human-centered UI/UX design systems and design ops frameworks for enterprise software.",
+      "selector": "#leadership-team div > p"
+    },
+    {
+      "type": "heading",
+      "text": "David Kim",
+      "level": 3,
+      "selector": "#leadership-team div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Obsessed with high-availability pipelines, multi-region failovers, terraform automation, and observability.",
+      "selector": "#leadership-team div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Rachel Patel",
+      "level": 3,
+      "selector": "#leadership-team div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "End-to-end test automation specialist, Playwright advocate, and continuous integration gatekeeper.",
+      "selector": "#leadership-team div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Liam Johnson",
+      "level": 3,
+      "selector": "#leadership-team div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Facilitating high-trust sprint rituals, removing blockers, and leveling up team delivery cadence.",
+      "selector": "#leadership-team div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Maya Lin",
+      "level": 3,
+      "selector": "#leadership-team div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Driving SaaS product adoption, user lifecycle retention, data-driven customer funnels, and product launches.",
+      "selector": "#leadership-team div > p"
+    },
+    {
+      "type": "link",
+      "text": "View Full Team Directory in Workspace →",
+      "url": "http://localhost:3000/app/team",
+      "selector": "#leadership-team div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Global Headquarters & Hubs",
+      "level": 2,
+      "selector": "#global-offices div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Operating globally with distributed engineering hubs.",
+      "selector": "#global-offices div > p"
+    },
+    {
+      "type": "heading",
+      "text": "San Francisco (HQ)",
+      "level": 3,
+      "selector": "#global-offices div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "450 Mission Street, Suite 1400 San Francisco, CA 94105 United States",
+      "selector": "#global-offices div > p"
+    },
+    {
+      "type": "heading",
+      "text": "New York Hub",
+      "level": 3,
+      "selector": "#global-offices div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "114 5th Avenue, 8th Floor New York, NY 10011 United States",
+      "selector": "#global-offices div > p"
+    },
+    {
+      "type": "heading",
+      "text": "London Office",
+      "level": 3,
+      "selector": "#global-offices div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "25 Bank Street, Canary Wharf London E14 5JP United Kingdom",
+      "selector": "#global-offices div > p"
+    },
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "paragraph",
+      "text": "The unified project management, task tracking, and team collaboration workspace designed for modern engineering and product teams.",
+      "selector": "#public-footer div > p"
+    },
+    {
+      "type": "heading",
+      "text": "PRODUCT",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "heading",
+      "text": "RESOURCES",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "heading",
+      "text": "COMPANY",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "span",
+      "text": "99.99% System SLA Uptime",
+      "selector": "#public-footer div > span"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "link",
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "button",
+      "text": "Ask AI",
+      "selector": "#root div > button"
+    }
+  ],
+  "content": "WorkFlowHub\n\nFeatures\n\nPricing\n\nResources\n\nAbout\n\nContact\n\nSign In\n\nGet Started\n\nOUR MISSION & PURPOSE\n\nEmpowering teams to build the future without friction\n\nWorkFlowHub was founded with a singular conviction: modern engineering and product teams spend too much time navigating fragmented software and too little time building high-leverage products. We unify task execution, architecture documentation, design files, and team telemetry into an intuitive, ultra-fast workspace.\n\nOPERATING PRINCIPLES\n\nThe Values That Drive Us\n\nRadical Transparency\n\nWe believe projects thrive when objectives, progress, sprint metrics, and roadblocks are accessible to everyone in real time.\n\nObsessive Craft\n\nEvery pixel, micro-interaction, keyboard shortcut, and milliseconds of latency matter. We engineer tools that feel joyous to use.\n\nHuman-Centered Velocity\n\nHigh speed should not lead to developer burnout. We protect sustainable pace with healthy WIP limits and automated rituals.\n\nUncompromising Security\n\nProtecting our customers' intellectual property, code roadmaps, and confidential files is fundamental to every line of code we write.\n\nTHE BUILDERS\n\nLeadership & Team\n\nMeet the engineers, designers, and operators powering WorkFlowHub.\n\nAlex Morgan\n\nLeading agile engineering initiatives, digital transformation sprints, and cross-functional design sprints at WorkFlowHub.\n\nSarah Chen\n\nSpecialist in modern React ecosystems, micro-frontends, accessible UI systems, and design tokens.\n\nMarcus Brody\n\nDistributed systems builder, Kubernetes operator developer, and event-driven architecture enthusiast.\n\nElena Rostova\n\nCrafting delightful, human-centered UI/UX design systems and design ops frameworks for enterprise software.\n\nDavid Kim\n\nObsessed with high-availability pipelines, multi-region failovers, terraform automation, and observability.\n\nRachel Patel\n\nEnd-to-end test automation specialist, Playwright advocate, and continuous integration gatekeeper.\n\nLiam Johnson\n\nFacilitating high-trust sprint rituals, removing blockers, and leveling up team delivery cadence.\n\nMaya Lin\n\nDriving SaaS product adoption, user lifecycle retention, data-driven customer funnels, and product launches.\n\nView Full Team Directory in Workspace →\n\nGlobal Headquarters & Hubs\n\nOperating globally with distributed engineering hubs.\n\nSan Francisco (HQ)\n\n450 Mission Street, Suite 1400 San Francisco, CA 94105 United States\n\nNew York Hub\n\n114 5th Avenue, 8th Floor New York, NY 10011 United States\n\nLondon Office\n\n25 Bank Street, Canary Wharf London E14 5JP United Kingdom\n\nWorkFlowHub\n\nThe unified project management, task tracking, and team collaboration workspace designed for modern engineering and product teams.\n\nPRODUCT\n\nCore Features\n\nPricing Plans\n\nInteractive Workspace\n\nIntegrations\n\nEnterprise Security\n\nRESOURCES\n\nResource Hub\n\nEngineering Blog\n\nImplementation Guides\n\nHelp & Documentation\n\nFrequently Asked Questions\n\nCOMPANY\n\nAbout WorkFlowHub\n\nLeadership & Team\n\nContact Sales & Support\n\nSign In\n\nCreate Account\n\n99.99% System SLA Uptime\n\nPrivacy Policy\n\nTerms of Service\n\nAsk AI"
+}

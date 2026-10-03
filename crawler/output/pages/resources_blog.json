@@ -1,0 +1,371 @@
+{
+  "url": "http://localhost:3000/resources/blog",
+  "route": "/resources/blog",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "elements": [
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "type": "link",
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "type": "link",
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "type": "link",
+      "text": "App",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#blog-page-root nav > a"
+    },
+    {
+      "type": "link",
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#blog-page-root nav > a"
+    },
+    {
+      "type": "span",
+      "text": "Blog",
+      "selector": "#blog-page-root nav > span"
+    },
+    {
+      "type": "heading",
+      "text": "WorkFlowHub Engineering & Product Blog",
+      "level": 1,
+      "selector": "#blog-page-root header > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Deep-dives, architecture blueprints, agile ceremonies, and team scaling lessons from the creators of WorkFlowHub.",
+      "selector": "#blog-page-root header > p"
+    },
+    {
+      "type": "button",
+      "text": "All",
+      "selector": "#blog-categories div > button"
+    },
+    {
+      "type": "button",
+      "text": "Engineering",
+      "selector": "#blog-categories div > button"
+    },
+    {
+      "type": "button",
+      "text": "Product",
+      "selector": "#blog-categories div > button"
+    },
+    {
+      "type": "button",
+      "text": "Agile",
+      "selector": "#blog-categories div > button"
+    },
+    {
+      "type": "span",
+      "text": "Engineering",
+      "selector": "#scaling-async-engineering-teams div > span"
+    },
+    {
+      "type": "span",
+      "text": "6 min read",
+      "selector": "#scaling-async-engineering-teams div > span"
+    },
+    {
+      "type": "span",
+      "text": "September 22, 2026",
+      "selector": "#scaling-async-engineering-teams div > span"
+    },
+    {
+      "type": "heading",
+      "text": "How High-Velocity Engineering Teams Scale Asynchronous Project Workflows",
+      "level": 2,
+      "selector": "#scaling-async-engineering-teams article > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Why eliminating recurring status meetings and adopting structured project dashboards increases code throughput by 40%.",
+      "selector": "#scaling-async-engineering-teams article > p"
+    },
+    {
+      "type": "button",
+      "text": "Read Full Story",
+      "selector": "#scaling-async-engineering-teams div > button"
+    },
+    {
+      "type": "span",
+      "text": "Product",
+      "selector": "#mastering-design-tokens-multiplatform div > span"
+    },
+    {
+      "type": "span",
+      "text": "8 min read",
+      "selector": "#mastering-design-tokens-multiplatform div > span"
+    },
+    {
+      "type": "span",
+      "text": "September 14, 2026",
+      "selector": "#mastering-design-tokens-multiplatform div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Mastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile",
+      "level": 2,
+      "selector": "#mastering-design-tokens-multiplatform article > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "A comprehensive guide to managing design tokens across platforms without manual translation or styling drift.",
+      "selector": "#mastering-design-tokens-multiplatform article > p"
+    },
+    {
+      "type": "button",
+      "text": "Read Full Story",
+      "selector": "#mastering-design-tokens-multiplatform div > button"
+    },
+    {
+      "type": "span",
+      "text": "Agile",
+      "selector": "#agile-sprint-velocity-metrics-guide div > span"
+    },
+    {
+      "type": "span",
+      "text": "7 min read",
+      "selector": "#agile-sprint-velocity-metrics-guide div > span"
+    },
+    {
+      "type": "span",
+      "text": "September 05, 2026",
+      "selector": "#agile-sprint-velocity-metrics-guide div > span"
+    },
+    {
+      "type": "heading",
+      "text": "The Truth About Sprint Velocity: Metrics That Actually Predict Delivery",
+      "level": 2,
+      "selector": "#agile-sprint-velocity-metrics-guide article > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Stop gaming story points. Here are the 4 health metrics that accurately predict on-time software releases.",
+      "selector": "#agile-sprint-velocity-metrics-guide article > p"
+    },
+    {
+      "type": "button",
+      "text": "Read Full Story",
+      "selector": "#agile-sprint-velocity-metrics-guide div > button"
+    },
+    {
+      "type": "span",
+      "text": "Engineering",
+      "selector": "#zero-downtime-cloud-migration-playbook div > span"
+    },
+    {
+      "type": "span",
+      "text": "11 min read",
+      "selector": "#zero-downtime-cloud-migration-playbook div > span"
+    },
+    {
+      "type": "span",
+      "text": "August 28, 2026",
+      "selector": "#zero-downtime-cloud-migration-playbook div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Zero-Downtime Multi-Cloud Migration Playbook: Lessons from 10M Requests/Day",
+      "level": 2,
+      "selector": "#zero-downtime-cloud-migration-playbook article > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "How our infrastructure team migrated multi-terabyte production databases with zero customer disruption.",
+      "selector": "#zero-downtime-cloud-migration-playbook article > p"
+    },
+    {
+      "type": "button",
+      "text": "Read Full Story",
+      "selector": "#zero-downtime-cloud-migration-playbook div > button"
+    },
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "paragraph",
+      "text": "The unified project management, task tracking, and team collaboration workspace designed for modern engineering and product teams.",
+      "selector": "#public-footer div > p"
+    },
+    {
+      "type": "heading",
+      "text": "PRODUCT",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "heading",
+      "text": "RESOURCES",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "heading",
+      "text": "COMPANY",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "span",
+      "text": "99.99% System SLA Uptime",
+      "selector": "#public-footer div > span"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "link",
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "button",
+      "text": "Ask AI",
+      "selector": "#root div > button"
+    }
+  ],
+  "content": "WorkFlowHub\n\nFeatures\n\nPricing\n\nResources\n\nAbout\n\nContact\n\nSign In\n\nGet Started\n\nApp\n\nResources\n\nBlog\n\nWorkFlowHub Engineering & Product Blog\n\nDeep-dives, architecture blueprints, agile ceremonies, and team scaling lessons from the creators of WorkFlowHub.\n\nAll\n\nEngineering\n\nProduct\n\nAgile\n\nEngineering\n\n6 min read\n\nSeptember 22, 2026\n\nHow High-Velocity Engineering Teams Scale Asynchronous Project Workflows\n\nWhy eliminating recurring status meetings and adopting structured project dashboards increases code throughput by 40%.\n\nRead Full Story\n\nProduct\n\n8 min read\n\nSeptember 14, 2026\n\nMastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile\n\nA comprehensive guide to managing design tokens across platforms without manual translation or styling drift.\n\nRead Full Story\n\nAgile\n\n7 min read\n\nSeptember 05, 2026\n\nThe Truth About Sprint Velocity: Metrics That Actually Predict Delivery\n\nStop gaming story points. Here are the 4 health metrics that accurately predict on-time software releases.\n\nRead Full Story\n\nEngineering\n\n11 min read\n\nAugust 28, 2026\n\nZero-Downtime Multi-Cloud Migration Playbook: Lessons from 10M Requests/Day\n\nHow our infrastructure team migrated multi-terabyte production databases with zero customer disruption.\n\nRead Full Story\n\nWorkFlowHub\n\nThe unified project management, task tracking, and team collaboration workspace designed for modern engineering and product teams.\n\nPRODUCT\n\nCore Features\n\nPricing Plans\n\nInteractive Workspace\n\nIntegrations\n\nEnterprise Security\n\nRESOURCES\n\nResource Hub\n\nEngineering Blog\n\nImplementation Guides\n\nHelp & Documentation\n\nFrequently Asked Questions\n\nCOMPANY\n\nAbout WorkFlowHub\n\nLeadership & Team\n\nContact Sales & Support\n\nSign In\n\nCreate Account\n\n99.99% System SLA Uptime\n\nPrivacy Policy\n\nTerms of Service\n\nAsk AI"
+}

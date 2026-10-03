@@ -1,0 +1,292 @@
+{
+  "url": "http://localhost:3000/contact",
+  "route": "/contact",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "elements": [
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "type": "link",
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "type": "link",
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "type": "span",
+      "text": "WE'RE HERE TO HELP",
+      "selector": "#contact-page-root header > span"
+    },
+    {
+      "type": "heading",
+      "text": "Get in touch with the WorkFlowHub team",
+      "level": 1,
+      "selector": "#contact-page-root header > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Have a question about enterprise plans, custom integrations, or scheduling a product demo? We’d love to connect.",
+      "selector": "#contact-page-root header > p"
+    },
+    {
+      "type": "heading",
+      "text": "Direct Support Channels",
+      "level": 2,
+      "selector": "#support-channels div > h2"
+    },
+    {
+      "type": "heading",
+      "text": "Email Sales & Partnerships",
+      "level": 3,
+      "selector": "#support-channels div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "For contract pricing, procurement, and billing inquiries.",
+      "selector": "#support-channels div > p"
+    },
+    {
+      "type": "link",
+      "text": "sales@workflowhub.io",
+      "url": "mailto:sales@workflowhub.io",
+      "selector": "#support-channels div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Technical Support Helpdesk",
+      "level": 3,
+      "selector": "#support-channels div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Available 24/7 for Pro and Enterprise subscribers.",
+      "selector": "#support-channels div > p"
+    },
+    {
+      "type": "link",
+      "text": "support@workflowhub.io",
+      "url": "mailto:support@workflowhub.io",
+      "selector": "#support-channels div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Call Us Directly",
+      "level": 3,
+      "selector": "#support-channels div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Monday - Friday, 9:00 AM - 6:00 PM PST.",
+      "selector": "#support-channels div > p"
+    },
+    {
+      "type": "span",
+      "text": "+1 (800) 555-0199",
+      "selector": "#support-channels div > span"
+    },
+    {
+      "type": "span",
+      "text": "Response Time Commitment",
+      "selector": "#support-channels div > span"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our median response time for customer support tickets is under 18 minutes for Enterprise clients and within 2 hours for standard inquiries.",
+      "selector": "#support-channels div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Send Us a Message",
+      "level": 2,
+      "selector": "#contact-form form > h2"
+    },
+    {
+      "type": "button",
+      "text": "Submit Inquiry",
+      "selector": "#contact-form form > button"
+    },
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "paragraph",
+      "text": "The unified project management, task tracking, and team collaboration workspace designed for modern engineering and product teams.",
+      "selector": "#public-footer div > p"
+    },
+    {
+      "type": "heading",
+      "text": "PRODUCT",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "heading",
+      "text": "RESOURCES",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "heading",
+      "text": "COMPANY",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "span",
+      "text": "99.99% System SLA Uptime",
+      "selector": "#public-footer div > span"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "link",
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "button",
+      "text": "Ask AI",
+      "selector": "#root div > button"
+    }
+  ],
+  "content": "WorkFlowHub\n\nFeatures\n\nPricing\n\nResources\n\nAbout\n\nContact\n\nSign In\n\nGet Started\n\nWE'RE HERE TO HELP\n\nGet in touch with the WorkFlowHub team\n\nHave a question about enterprise plans, custom integrations, or scheduling a product demo? We’d love to connect.\n\nDirect Support Channels\n\nEmail Sales & Partnerships\n\nFor contract pricing, procurement, and billing inquiries.\n\nsales@workflowhub.io\n\nTechnical Support Helpdesk\n\nAvailable 24/7 for Pro and Enterprise subscribers.\n\nsupport@workflowhub.io\n\nCall Us Directly\n\nMonday - Friday, 9:00 AM - 6:00 PM PST.\n\n+1 (800) 555-0199\n\nResponse Time Commitment\n\nOur median response time for customer support tickets is under 18 minutes for Enterprise clients and within 2 hours for standard inquiries.\n\nSend Us a Message\n\nSubmit Inquiry\n\nWorkFlowHub\n\nThe unified project management, task tracking, and team collaboration workspace designed for modern engineering and product teams.\n\nPRODUCT\n\nCore Features\n\nPricing Plans\n\nInteractive Workspace\n\nIntegrations\n\nEnterprise Security\n\nRESOURCES\n\nResource Hub\n\nEngineering Blog\n\nImplementation Guides\n\nHelp & Documentation\n\nFrequently Asked Questions\n\nCOMPANY\n\nAbout WorkFlowHub\n\nLeadership & Team\n\nContact Sales & Support\n\nSign In\n\nCreate Account\n\n99.99% System SLA Uptime\n\nPrivacy Policy\n\nTerms of Service\n\nAsk AI"
+}

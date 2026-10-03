@@ -1,0 +1,893 @@
+[
+  {
+    "chunk_id": "home__orchestrate_complex_projects_with_e__01",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Orchestrate complex projects with effortless velocity.",
+    "parent_section": null,
+    "content": "Introducing WorkFlowHub 3.0 • Built for High-Velocity Teams\n\nOrchestrate complex projects with effortless velocity.\n\nThe modern project management and team collaboration platform. Replace fragmented tools with one fast, unified workspace for tasks, roadmaps, documentation, and real-time reports.\n\nStart Free Trial (http://localhost:3000/signup)\n\nExplore Live Demo (http://localhost:3000/app/dashboard)\n\nhttps://workflowhub.io/app/projects/website-redesign\n\nWebsite Redesign",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "Introducing WorkFlowHub 3.0 • Built for High-Velocity Teams",
+        "selector": "#hero div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Orchestrate complex projects with effortless velocity.",
+        "level": 1,
+        "selector": "#hero div > h1"
+      },
+      {
+        "type": "paragraph",
+        "text": "The modern project management and team collaboration platform. Replace fragmented tools with one fast, unified workspace for tasks, roadmaps, documentation, and real-time reports.",
+        "selector": "#hero div > p"
+      },
+      {
+        "type": "link",
+        "text": "Start Free Trial",
+        "url": "http://localhost:3000/signup",
+        "selector": "#hero-get-started-btn",
+        "element_id": "hero-get-started-btn"
+      },
+      {
+        "type": "link",
+        "text": "Explore Live Demo",
+        "url": "http://localhost:3000/app/dashboard",
+        "selector": "#hero-live-demo-btn",
+        "element_id": "hero-live-demo-btn"
+      },
+      {
+        "type": "span",
+        "text": "https://workflowhub.io/app/projects/website-redesign",
+        "selector": "#product-overview div > span"
+      },
+      {
+        "type": "span",
+        "text": "Website Redesign",
+        "selector": "#product-overview div > span"
+      }
+    ],
+    "selectors": [
+      "#hero div > span",
+      "#hero div > h1",
+      "#hero div > p",
+      "#hero-get-started-btn",
+      "#hero-live-demo-btn",
+      "#product-overview div > span"
+    ],
+    "links": [
+      {
+        "text": "Start Free Trial",
+        "url": "http://localhost:3000/signup"
+      },
+      {
+        "text": "Explore Live Demo",
+        "url": "http://localhost:3000/app/dashboard"
+      }
+    ]
+  },
+  {
+    "chunk_id": "home__website_redesign_sprint_4__02",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Website Redesign Sprint 4",
+    "parent_section": "Orchestrate complex projects with effortless velocity.",
+    "content": "Mobile Application v2.0\n\nBrand Identity & Design System\n\nWebsite Redesign Sprint 4\n\nProject Manager: Alex Morgan • Due Nov 15, 2026",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "Mobile Application v2.0",
+        "selector": "#product-overview div > span"
+      },
+      {
+        "type": "span",
+        "text": "Brand Identity & Design System",
+        "selector": "#product-overview div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Website Redesign Sprint 4",
+        "level": 3,
+        "selector": "#product-overview div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Project Manager: Alex Morgan • Due Nov 15, 2026",
+        "selector": "#product-overview div > p"
+      }
+    ],
+    "selectors": [
+      "#product-overview div > span",
+      "#product-overview div > h3",
+      "#product-overview div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__built_for_how_modern_teams_actually__03",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Built for how modern teams actually work",
+    "parent_section": "Orchestrate complex projects with effortless velocity.",
+    "content": "68% Completed\n\nENTERPRISE GRADE ENGINE\n\nBuilt for how modern teams actually work\n\nEverything your team needs to plan, track, and ship high-impact deliverables without context-switching.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "68% Completed",
+        "selector": "#product-overview div > span"
+      },
+      {
+        "type": "span",
+        "text": "ENTERPRISE GRADE ENGINE",
+        "selector": "#features-overview div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Built for how modern teams actually work",
+        "level": 2,
+        "selector": "#features-overview div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Everything your team needs to plan, track, and ship high-impact deliverables without context-switching.",
+        "selector": "#features-overview div > p"
+      }
+    ],
+    "selectors": [
+      "#product-overview div > span",
+      "#features-overview div > span",
+      "#features-overview div > h2",
+      "#features-overview div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__dynamic_kanban_timeline_boards__04",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Dynamic Kanban & Timeline Boards",
+    "parent_section": "Built for how modern teams actually work",
+    "content": "Dynamic Kanban & Timeline Boards\n\nVisualize task workflows with customizable sprint columns, work-in-progress (WIP) caps, and drag-and-drop prioritization.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Dynamic Kanban & Timeline Boards",
+        "level": 3,
+        "selector": "#feature-kanban article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Visualize task workflows with customizable sprint columns, work-in-progress (WIP) caps, and drag-and-drop prioritization.",
+        "selector": "#feature-kanban article > p"
+      }
+    ],
+    "selectors": [
+      "#feature-kanban article > h3",
+      "#feature-kanban article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__cross_functional_team_collaboration__05",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Cross-Functional Team Collaboration",
+    "parent_section": "Built for how modern teams actually work",
+    "content": "Cross-Functional Team Collaboration\n\nReal-time messaging channels, threaded task discussions, team directories, and role-based access control.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Cross-Functional Team Collaboration",
+        "level": 3,
+        "selector": "#feature-collaboration article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Real-time messaging channels, threaded task discussions, team directories, and role-based access control.",
+        "selector": "#feature-collaboration article > p"
+      }
+    ],
+    "selectors": [
+      "#feature-collaboration article > h3",
+      "#feature-collaboration article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__real_time_productivity_telemetry__06",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Real-Time Productivity Telemetry",
+    "parent_section": "Built for how modern teams actually work",
+    "content": "Real-Time Productivity Telemetry\n\nAutomated sprint velocity tracking, burndown projections, completed hours breakdown, and project health indicators.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Real-Time Productivity Telemetry",
+        "level": 3,
+        "selector": "#feature-analytics article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Automated sprint velocity tracking, burndown projections, completed hours breakdown, and project health indicators.",
+        "selector": "#feature-analytics article > p"
+      }
+    ],
+    "selectors": [
+      "#feature-analytics article > h3",
+      "#feature-analytics article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__workflow_automation_triggers__07",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Workflow Automation Triggers",
+    "parent_section": "Built for how modern teams actually work",
+    "content": "Workflow Automation Triggers\n\nAutomate routine status transitions, SLA breach alerts, reviewer assignments, and GitHub pull request synchronization.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Workflow Automation Triggers",
+        "level": 3,
+        "selector": "#feature-automation article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Automate routine status transitions, SLA breach alerts, reviewer assignments, and GitHub pull request synchronization.",
+        "selector": "#feature-automation article > p"
+      }
+    ],
+    "selectors": [
+      "#feature-automation article > h3",
+      "#feature-automation article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__centralized_project_file_repositori__08",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Centralized Project File Repositories",
+    "parent_section": "Built for how modern teams actually work",
+    "content": "Centralized Project File Repositories\n\nStore design mockups, specification PDFs, and data spreadsheets directly inside each project space with instant previewing.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Centralized Project File Repositories",
+        "level": 3,
+        "selector": "#feature-assets article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Store design mockups, specification PDFs, and data spreadsheets directly inside each project space with instant previewing.",
+        "selector": "#feature-assets article > p"
+      }
+    ],
+    "selectors": [
+      "#feature-assets article > h3",
+      "#feature-assets article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__enterprise_security_soc_2_complianc__09",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Enterprise Security & SOC-2 Compliance",
+    "parent_section": "Built for how modern teams actually work",
+    "content": "Enterprise Security & SOC-2 Compliance\n\nEnforce two-factor authentication (2FA), active session auditing, granular workspace roles, and SAML 2.0 single sign-on.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Enterprise Security & SOC-2 Compliance",
+        "level": 3,
+        "selector": "#feature-security article > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Enforce two-factor authentication (2FA), active session auditing, granular workspace roles, and SAML 2.0 single sign-on.",
+        "selector": "#feature-security article > p"
+      }
+    ],
+    "selectors": [
+      "#feature-security article > h3",
+      "#feature-security article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__how_workflowhub_powers_team_alignme__10",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "How WorkFlowHub powers team alignment",
+    "parent_section": "Orchestrate complex projects with effortless velocity.",
+    "content": "SEAMLESS ONBOARDING\n\nHow WorkFlowHub powers team alignment\n\nThree straightforward steps to streamline execution across your organization.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "SEAMLESS ONBOARDING",
+        "selector": "#how-it-works div > span"
+      },
+      {
+        "type": "heading",
+        "text": "How WorkFlowHub powers team alignment",
+        "level": 2,
+        "selector": "#how-it-works div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three straightforward steps to streamline execution across your organization.",
+        "selector": "#how-it-works div > p"
+      }
+    ],
+    "selectors": [
+      "#how-it-works div > span",
+      "#how-it-works div > h2",
+      "#how-it-works div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__create_workspace_projects__11",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Create Workspace & Projects",
+    "parent_section": "How WorkFlowHub powers team alignment",
+    "content": "Create Workspace & Projects\n\nSet up dedicated project spaces, assign project managers, define budgets, and configure sprint milestones.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Create Workspace & Projects",
+        "level": 3,
+        "selector": "#step-1 div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Set up dedicated project spaces, assign project managers, define budgets, and configure sprint milestones.",
+        "selector": "#step-1 div > p"
+      }
+    ],
+    "selectors": [
+      "#step-1 div > h3",
+      "#step-1 div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__assign_tasks_collaborate__12",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Assign Tasks & Collaborate",
+    "parent_section": "How WorkFlowHub powers team alignment",
+    "content": "Assign Tasks & Collaborate\n\nBreak deliverables down into actionable tasks, assign owners, set deadlines, and attach design files.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Assign Tasks & Collaborate",
+        "level": 3,
+        "selector": "#step-2 div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Break deliverables down into actionable tasks, assign owners, set deadlines, and attach design files.",
+        "selector": "#step-2 div > p"
+      }
+    ],
+    "selectors": [
+      "#step-2 div > h3",
+      "#step-2 div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__track_velocity_deliver__13",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Track Velocity & Deliver",
+    "parent_section": "How WorkFlowHub powers team alignment",
+    "content": "Track Velocity & Deliver\n\nMonitor sprint burndown and real-time team productivity reports to eliminate bottlenecks and hit deadlines.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Track Velocity & Deliver",
+        "level": 3,
+        "selector": "#step-3 div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Monitor sprint burndown and real-time team productivity reports to eliminate bottlenecks and hit deadlines.",
+        "selector": "#step-3 div > p"
+      }
+    ],
+    "selectors": [
+      "#step-3 div > h3",
+      "#step-3 div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__trusted_by_engineering_leaders_worl__14",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Trusted by engineering leaders worldwide",
+    "parent_section": "Orchestrate complex projects with effortless velocity.",
+    "content": "CUSTOMER STORIES\n\nTrusted by engineering leaders worldwide\n\n\"WorkFlowHub replaced four disjointed tools for our 85-person engineering department. The deep linking to specific project tasks and files alone saved us hours of hunting every week.\"\n\n\"The productivity and sprint burndown reporting gives our executive board complete visibility without micromanaging developers. It's the cleanest UI we've ever used.\"",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "CUSTOMER STORIES",
+        "selector": "#testimonials div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Trusted by engineering leaders worldwide",
+        "level": 2,
+        "selector": "#testimonials div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "\"WorkFlowHub replaced four disjointed tools for our 85-person engineering department. The deep linking to specific project tasks and files alone saved us hours of hunting every week.\"",
+        "selector": "#testimonials article > p"
+      },
+      {
+        "type": "paragraph",
+        "text": "\"The productivity and sprint burndown reporting gives our executive board complete visibility without micromanaging developers. It's the cleanest UI we've ever used.\"",
+        "selector": "#testimonials article > p"
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Design ops and frontend alignment has never been this smooth. Centralizing our Figma specs right next to task boards cut our rework by over 35% in our first two quarters.\"",
+        "selector": "#testimonials article > p"
+      }
+    ],
+    "selectors": [
+      "#testimonials div > span",
+      "#testimonials div > h2",
+      "#testimonials article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__trusted_by_engineering_leaders_worl__15",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Trusted by engineering leaders worldwide",
+    "parent_section": "Orchestrate complex projects with effortless velocity.",
+    "content": "\"Design ops and frontend alignment has never been this smooth. Centralizing our Figma specs right next to task boards cut our rework by over 35% in our first two quarters.\"",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "CUSTOMER STORIES",
+        "selector": "#testimonials div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Trusted by engineering leaders worldwide",
+        "level": 2,
+        "selector": "#testimonials div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "\"WorkFlowHub replaced four disjointed tools for our 85-person engineering department. The deep linking to specific project tasks and files alone saved us hours of hunting every week.\"",
+        "selector": "#testimonials article > p"
+      },
+      {
+        "type": "paragraph",
+        "text": "\"The productivity and sprint burndown reporting gives our executive board complete visibility without micromanaging developers. It's the cleanest UI we've ever used.\"",
+        "selector": "#testimonials article > p"
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Design ops and frontend alignment has never been this smooth. Centralizing our Figma specs right next to task boards cut our rework by over 35% in our first two quarters.\"",
+        "selector": "#testimonials article > p"
+      }
+    ],
+    "selectors": [
+      "#testimonials div > span",
+      "#testimonials div > h2",
+      "#testimonials article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__plans_that_scale_with_your_team__16",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Plans that scale with your team",
+    "parent_section": "Orchestrate complex projects with effortless velocity.",
+    "content": "TRANSPARENT PRICING\n\nPlans that scale with your team\n\nStart free for up to 5 members, then upgrade when your team grows.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "TRANSPARENT PRICING",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Plans that scale with your team",
+        "level": 2,
+        "selector": "#pricing-preview div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Start free for up to 5 members, then upgrade when your team grows.",
+        "selector": "#pricing-preview div > p"
+      }
+    ],
+    "selectors": [
+      "#pricing-preview div > span",
+      "#pricing-preview div > h2",
+      "#pricing-preview div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__starter__17",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Starter",
+    "parent_section": "Plans that scale with your team",
+    "content": "Starter\n\nFor small teams and side projects\n\n$\n\n0\n\n/ forever\n\n• Up to 5 team members\n\n• 3 active projects\n\n• Standard Kanban boards\n\n• Community support\n\nGet Started Free (http://localhost:3000/signup)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Starter",
+        "level": 3,
+        "selector": "#pricing-preview div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "For small teams and side projects",
+        "selector": "#pricing-preview div > p"
+      },
+      {
+        "type": "span",
+        "text": "$",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "span",
+        "text": "0",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "span",
+        "text": "/ forever",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "list_item",
+        "text": "Up to 5 team members",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "3 active projects",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Standard Kanban boards",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Community support",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "link",
+        "text": "Get Started Free",
+        "url": "http://localhost:3000/signup",
+        "selector": "#pricing-preview div > a"
+      }
+    ],
+    "selectors": [
+      "#pricing-preview div > h3",
+      "#pricing-preview div > p",
+      "#pricing-preview div > span",
+      "#pricing-preview ul > li",
+      "#pricing-preview div > a"
+    ],
+    "links": [
+      {
+        "text": "Get Started Free",
+        "url": "http://localhost:3000/signup"
+      }
+    ]
+  },
+  {
+    "chunk_id": "home__pro_team__18",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Pro Team",
+    "parent_section": "Plans that scale with your team",
+    "content": "MOST POPULAR\n\nPro Team\n\nFor growing businesses and fast delivery\n\n$\n\n19\n\n/ user / mo\n\n• Unlimited team members & projects\n\n• Advanced Gantt & Sprint Planning\n\n• Real-time productivity analytics\n\n• Centralized project file storage (100GB)\n\n• Priority email & chat support\n\nStart 14-Day Free Trial (http://localhost:3000/signup)",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "MOST POPULAR",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Pro Team",
+        "level": 3,
+        "selector": "#pricing-preview div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "For growing businesses and fast delivery",
+        "selector": "#pricing-preview div > p"
+      },
+      {
+        "type": "span",
+        "text": "$",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "span",
+        "text": "19",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "span",
+        "text": "/ user / mo",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "list_item",
+        "text": "Unlimited team members & projects",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Advanced Gantt & Sprint Planning",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Real-time productivity analytics",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Centralized project file storage (100GB)",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Priority email & chat support",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "link",
+        "text": "Start 14-Day Free Trial",
+        "url": "http://localhost:3000/signup",
+        "selector": "#pricing-preview div > a"
+      }
+    ],
+    "selectors": [
+      "#pricing-preview div > span",
+      "#pricing-preview div > h3",
+      "#pricing-preview div > p",
+      "#pricing-preview ul > li",
+      "#pricing-preview div > a"
+    ],
+    "links": [
+      {
+        "text": "Start 14-Day Free Trial",
+        "url": "http://localhost:3000/signup"
+      }
+    ]
+  },
+  {
+    "chunk_id": "home__enterprise__19",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Enterprise",
+    "parent_section": "Plans that scale with your team",
+    "content": "Enterprise\n\nFor large scale organizations requiring compliance\n\n$\n\n39\n\n/ user / mo\n\n• Everything in Pro\n\n• SAML 2.0 SSO (Okta, Azure, Ping)\n\n• Custom SLA & dedicated account manager\n\n• Immutable audit logs & SOC-2 compliance\n\nContact Sales (http://localhost:3000/contact)\n\nView Full Feature Comparison Matrix → (http://localhost:3000/pricing)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Enterprise",
+        "level": 3,
+        "selector": "#pricing-preview div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "For large scale organizations requiring compliance",
+        "selector": "#pricing-preview div > p"
+      },
+      {
+        "type": "span",
+        "text": "$",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "span",
+        "text": "39",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "span",
+        "text": "/ user / mo",
+        "selector": "#pricing-preview div > span"
+      },
+      {
+        "type": "list_item",
+        "text": "Everything in Pro",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "SAML 2.0 SSO (Okta, Azure, Ping)",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Custom SLA & dedicated account manager",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "list_item",
+        "text": "Immutable audit logs & SOC-2 compliance",
+        "selector": "#pricing-preview ul > li"
+      },
+      {
+        "type": "link",
+        "text": "Contact Sales",
+        "url": "http://localhost:3000/contact",
+        "selector": "#pricing-preview div > a"
+      },
+      {
+        "type": "link",
+        "text": "View Full Feature Comparison Matrix →",
+        "url": "http://localhost:3000/pricing",
+        "selector": "#pricing-preview div > a"
+      }
+    ],
+    "selectors": [
+      "#pricing-preview div > h3",
+      "#pricing-preview div > p",
+      "#pricing-preview div > span",
+      "#pricing-preview ul > li",
+      "#pricing-preview div > a"
+    ],
+    "links": [
+      {
+        "text": "Contact Sales",
+        "url": "http://localhost:3000/contact"
+      },
+      {
+        "text": "View Full Feature Comparison Matrix →",
+        "url": "http://localhost:3000/pricing"
+      }
+    ]
+  },
+  {
+    "chunk_id": "home__frequently_asked_questions__20",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Frequently Asked Questions",
+    "parent_section": "Orchestrate complex projects with effortless velocity.",
+    "content": "GOT QUESTIONS?\n\nFrequently Asked Questions\n\nWhat is WorkFlowHub and who is it designed for?\n\nCan I test WorkFlowHub without setting up a backend server?\n\nHow does WorkFlowHub handle deep project navigation?\n\nDoes WorkFlowHub support enterprise single sign-on (SSO)?\n\nCan we migrate existing data from Jira, Asana, or Trello?",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "GOT QUESTIONS?",
+        "selector": "#faq div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions",
+        "level": 2,
+        "selector": "#faq div > h2"
+      },
+      {
+        "type": "button",
+        "text": "What is WorkFlowHub and who is it designed for?",
+        "selector": "#faq div > button"
+      },
+      {
+        "type": "button",
+        "text": "Can I test WorkFlowHub without setting up a backend server?",
+        "selector": "#faq div > button"
+      },
+      {
+        "type": "button",
+        "text": "How does WorkFlowHub handle deep project navigation?",
+        "selector": "#faq div > button"
+      },
+      {
+        "type": "button",
+        "text": "Does WorkFlowHub support enterprise single sign-on (SSO)?",
+        "selector": "#faq div > button"
+      },
+      {
+        "type": "button",
+        "text": "Can we migrate existing data from Jira, Asana, or Trello?",
+        "selector": "#faq div > button"
+      }
+    ],
+    "selectors": [
+      "#faq div > span",
+      "#faq div > h2",
+      "#faq div > button"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "home__ready_to_elevate_your_teams_velocit__21",
+    "route": "/",
+    "url": "http://localhost:3000/",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Ready to elevate your team's velocity?",
+    "parent_section": "Orchestrate complex projects with effortless velocity.",
+    "content": "Ready to elevate your team's velocity?\n\nJoin thousands of product and engineering teams delivering high-impact projects on time with WorkFlowHub.\n\nCreate Free Workspace (http://localhost:3000/signup)\n\nLaunch Interactive Demo (http://localhost:3000/app/dashboard)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Ready to elevate your team's velocity?",
+        "level": 2,
+        "selector": "#cta div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Join thousands of product and engineering teams delivering high-impact projects on time with WorkFlowHub.",
+        "selector": "#cta div > p"
+      },
+      {
+        "type": "link",
+        "text": "Create Free Workspace",
+        "url": "http://localhost:3000/signup",
+        "selector": "#cta div > a"
+      },
+      {
+        "type": "link",
+        "text": "Launch Interactive Demo",
+        "url": "http://localhost:3000/app/dashboard",
+        "selector": "#cta div > a"
+      }
+    ],
+    "selectors": [
+      "#cta div > h2",
+      "#cta div > p",
+      "#cta div > a"
+    ],
+    "links": [
+      {
+        "text": "Create Free Workspace",
+        "url": "http://localhost:3000/signup"
+      },
+      {
+        "text": "Launch Interactive Demo",
+        "url": "http://localhost:3000/app/dashboard"
+      }
+    ]
+  }
+]

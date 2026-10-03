@@ -1,0 +1,596 @@
+{
+  "url": "http://localhost:3000/resources/help",
+  "route": "/resources/help",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "elements": [
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "type": "link",
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "type": "link",
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "type": "link",
+      "text": "App",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#help-center-root nav > a"
+    },
+    {
+      "type": "link",
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#help-center-root nav > a"
+    },
+    {
+      "type": "span",
+      "text": "Help Center",
+      "selector": "#help-center-root nav > span"
+    },
+    {
+      "type": "heading",
+      "text": "WorkFlowHub Documentation & Help Center",
+      "level": 1,
+      "selector": "#help-center-root header > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Find answers to common navigation, sprint tracking, credential management, and billing questions.",
+      "selector": "#help-center-root header > p"
+    },
+    {
+      "type": "heading",
+      "text": "Instant Navigation Directory",
+      "level": 2,
+      "selector": "#instant-navigation-guide div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Direct deep-links to frequently visited destination pages across the application.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I see all my projects?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Go to the Projects catalog at /app/projects.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "View All Projects",
+      "url": "http://localhost:3000/app/projects",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I change my password?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Open Security Settings at /app/settings/security.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Change Password",
+      "url": "http://localhost:3000/app/settings/security#change-password",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "How do I update my notification preferences?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Manage email and in-app alerts at /app/settings/notifications.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Notification Settings",
+      "url": "http://localhost:3000/app/settings/notifications",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I see my team members?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Browse all company colleagues at /app/team.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Team Directory",
+      "url": "http://localhost:3000/app/team",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I find the productivity report?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Inspect sprint burndown and member velocity at /app/reports/productivity.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Productivity Report",
+      "url": "http://localhost:3000/app/reports/productivity",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "How do I see tasks for the Website Redesign project?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Navigate to the dedicated task board at /app/projects/website-redesign/tasks.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Website Redesign Tasks",
+      "url": "http://localhost:3000/app/projects/website-redesign/tasks",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where are project files stored?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Access all design mockups and documentation at /app/projects/website-redesign/files.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Website Redesign Files",
+      "url": "http://localhost:3000/app/projects/website-redesign/files",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I check my billing information?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Review subscription tier, invoices, and payment methods at /app/billing.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Billing & Invoices",
+      "url": "http://localhost:3000/app/billing",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "How do I update my profile?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Update your avatar, role, title, and contact details at /app/settings/profile.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Edit Profile",
+      "url": "http://localhost:3000/app/settings/profile",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I see upcoming deadlines?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "View the interactive sprint calendar at /app/calendar.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Deadlines Calendar",
+      "url": "http://localhost:3000/app/calendar",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I find the project manager?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "The project manager is highlighted on the project overview page at /app/projects/website-redesign.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Project Manager Section",
+      "url": "http://localhost:3000/app/projects/website-redesign#project-manager",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I view completed tasks?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "View completed deliverables on the task center at /app/tasks.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Completed Tasks",
+      "url": "http://localhost:3000/app/tasks",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Projects & Tasks Management",
+      "level": 2,
+      "selector": "#cat-projects div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Everything you need to know about creating, editing, and archiving projects and sprint boards.",
+      "selector": "#cat-projects div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I see all my projects?",
+      "level": 3,
+      "selector": "#projects-list article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "All active and completed projects are listed on the main Projects dashboard at /app/projects with status filters and search.",
+      "selector": "#projects-list article > p"
+    },
+    {
+      "type": "heading",
+      "text": "How do I view tasks for a specific project?",
+      "level": 3,
+      "selector": "#project-tasks article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Navigate to any project overview and click the Tasks tab, or directly access /app/projects/:projectId/tasks.",
+      "selector": "#project-tasks article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I find the project manager?",
+      "level": 3,
+      "selector": "#project-manager article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "The project manager is highlighted at the top of every project overview page and under the project team tab.",
+      "selector": "#project-manager article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where are project files and attachments stored?",
+      "level": 3,
+      "selector": "#project-files article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each project has a dedicated files tab at /app/projects/:projectId/files where team members can upload, search, and download assets.",
+      "selector": "#project-files article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Account & Profile Settings",
+      "level": 2,
+      "selector": "#cat-account div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Managing your personal profile, credentials, password reset, and organization preferences.",
+      "selector": "#cat-account div > p"
+    },
+    {
+      "type": "heading",
+      "text": "How do I update my profile information?",
+      "level": 3,
+      "selector": "#update-profile article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Edit your full name, avatar, job title, bio, and contact phone number at /app/settings/profile.",
+      "selector": "#update-profile article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I change my password?",
+      "level": 3,
+      "selector": "#change-password article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Password change and credential updates are located under the Security settings page at /app/settings/security.",
+      "selector": "#change-password article > p"
+    },
+    {
+      "type": "heading",
+      "text": "How do I update my notification preferences?",
+      "level": 3,
+      "selector": "#notifications article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Customize email digests, desktop alerts, and event triggers at /app/settings/notifications.",
+      "selector": "#notifications article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Reports & Analytics",
+      "level": 2,
+      "selector": "#cat-reports div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Analyzing team velocity, task completion timelines, budget utilization, and productivity insights.",
+      "selector": "#cat-reports div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I find the productivity report?",
+      "level": 3,
+      "selector": "#productivity-report article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Executive team productivity metrics, completed hours, and member throughput can be found at /app/reports/productivity.",
+      "selector": "#productivity-report article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I check project health and delivery status?",
+      "level": 3,
+      "selector": "#project-health article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comprehensive project health indicators, budgets, and milestone delivery rates are at /app/reports/project.",
+      "selector": "#project-health article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Billing & Subscriptions",
+      "level": 2,
+      "selector": "#cat-billing div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Managing company invoices, updating credit cards, seat expansion, and plan upgrades.",
+      "selector": "#cat-billing div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I check my billing information and invoices?",
+      "level": 3,
+      "selector": "#billing-info article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Subscription tier, payment method, renewal date, and downloadable invoice receipts are located at /app/billing.",
+      "selector": "#billing-info article > p"
+    },
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "paragraph",
+      "text": "The unified project management, task tracking, and team collaboration workspace designed for modern engineering and product teams.",
+      "selector": "#public-footer div > p"
+    },
+    {
+      "type": "heading",
+      "text": "PRODUCT",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "heading",
+      "text": "RESOURCES",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "heading",
+      "text": "COMPANY",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "span",
+      "text": "99.99% System SLA Uptime",
+      "selector": "#public-footer div > span"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "link",
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "button",
+      "text": "Ask AI",
+      "selector": "#root div > button"
+    }
+  ],
+  "content": "WorkFlowHub\n\nFeatures\n\nPricing\n\nResources\n\nAbout\n\nContact\n\nSign In\n\nGet Started\n\nApp\n\nResources\n\nHelp Center\n\nWorkFlowHub Documentation & Help Center\n\nFind answers to common navigation, sprint tracking, credential management, and billing questions.\n\nInstant Navigation Directory\n\nDirect deep-links to frequently visited destination pages across the application.\n\nWhere can I see all my projects?\n\nGo to the Projects catalog at /app/projects.\n\nView All Projects\n\nWhere can I change my password?\n\nOpen Security Settings at /app/settings/security.\n\nChange Password\n\nHow do I update my notification preferences?\n\nManage email and in-app alerts at /app/settings/notifications.\n\nNotification Settings\n\nWhere can I see my team members?\n\nBrowse all company colleagues at /app/team.\n\nTeam Directory\n\nWhere can I find the productivity report?\n\nInspect sprint burndown and member velocity at /app/reports/productivity.\n\nProductivity Report\n\nHow do I see tasks for the Website Redesign project?\n\nNavigate to the dedicated task board at /app/projects/website-redesign/tasks.\n\nWebsite Redesign Tasks\n\nWhere are project files stored?\n\nAccess all design mockups and documentation at /app/projects/website-redesign/files.\n\nWebsite Redesign Files\n\nWhere can I check my billing information?\n\nReview subscription tier, invoices, and payment methods at /app/billing.\n\nBilling & Invoices\n\nHow do I update my profile?\n\nUpdate your avatar, role, title, and contact details at /app/settings/profile.\n\nEdit Profile\n\nWhere can I see upcoming deadlines?\n\nView the interactive sprint calendar at /app/calendar.\n\nDeadlines Calendar\n\nWhere can I find the project manager?\n\nThe project manager is highlighted on the project overview page at /app/projects/website-redesign.\n\nProject Manager Section\n\nWhere can I view completed tasks?\n\nView completed deliverables on the task center at /app/tasks.\n\nCompleted Tasks\n\nProjects & Tasks Management\n\nEverything you need to know about creating, editing, and archiving projects and sprint boards.\n\nWhere can I see all my projects?\n\nAll active and completed projects are listed on the main Projects dashboard at /app/projects with status filters and search.\n\nHow do I view tasks for a specific project?\n\nNavigate to any project overview and click the Tasks tab, or directly access /app/projects/:projectId/tasks.\n\nWhere can I find the project manager?\n\nThe project manager is highlighted at the top of every project overview page and under the project team tab.\n\nWhere are project files and attachments stored?\n\nEach project has a dedicated files tab at /app/projects/:projectId/files where team members can upload, search, and download assets.\n\nAccount & Profile Settings\n\nManaging your personal profile, credentials, password reset, and organization preferences.\n\nHow do I update my profile information?\n\nEdit your full name, avatar, job title, bio, and contact phone number at /app/settings/profile.\n\nWhere can I change my password?\n\nPassword change and credential updates are located under the Security settings page at /app/settings/security.\n\nHow do I update my notification preferences?\n\nCustomize email digests, desktop alerts, and event triggers at /app/settings/notifications.\n\nReports & Analytics\n\nAnalyzing team velocity, task completion timelines, budget utilization, and productivity insights.\n\nWhere can I find the productivity report?\n\nExecutive team productivity metrics, completed hours, and member throughput can be found at /app/reports/productivity.\n\nWhere can I check project health and delivery status?\n\nComprehensive project health indicators, budgets, and milestone delivery rates are at /app/reports/project.\n\nBilling & Subscriptions\n\nManaging company invoices, updating credit cards, seat expansion, and plan upgrades.\n\nWhere can I check my billing information and invoices?\n\nSubscription tier, payment method, renewal date, and downloadable invoice receipts are located at /app/billing.\n\nWorkFlowHub\n\nThe unified project management, task tracking, and team collaboration workspace designed for modern engineering and product teams.\n\nPRODUCT\n\nCore Features\n\nPricing Plans\n\nInteractive Workspace\n\nIntegrations\n\nEnterprise Security\n\nRESOURCES\n\nResource Hub\n\nEngineering Blog\n\nImplementation Guides\n\nHelp & Documentation\n\nFrequently Asked Questions\n\nCOMPANY\n\nAbout WorkFlowHub\n\nLeadership & Team\n\nContact Sales & Support\n\nSign In\n\nCreate Account\n\n99.99% System SLA Uptime\n\nPrivacy Policy\n\nTerms of Service\n\nAsk AI"
+}

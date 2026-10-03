@@ -1,0 +1,526 @@
+[
+  {
+    "chunk_id": "resources_guides__workflowhub_implementation_guides__01",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "WorkFlowHub Implementation Guides",
+    "parent_section": null,
+    "content": "WorkFlowHub Implementation Guides\n\nPractical step-by-step playbooks for setting up sprint boards, managing project assets, and enforcing SOC2 security.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "WorkFlowHub Implementation Guides",
+        "level": 1,
+        "selector": "#guides-page-root header > h1"
+      },
+      {
+        "type": "paragraph",
+        "text": "Practical step-by-step playbooks for setting up sprint boards, managing project assets, and enforcing SOC2 security.",
+        "selector": "#guides-page-root header > p"
+      }
+    ],
+    "selectors": [
+      "#guides-page-root header > h1",
+      "#guides-page-root header > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__workflowhub_quickstart_from_signup__02",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "WorkFlowHub Quickstart: From Signup to First Sprint in 10 Minutes",
+    "parent_section": "WorkFlowHub Implementation Guides",
+    "content": "Beginner Level\n\n10 min read\n\nWorkFlowHub Quickstart: From Signup to First Sprint in 10 Minutes\n\nLearn how to set up your team workspace, invite collaborators, create your first project, and configure automated task boards.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "Beginner Level",
+        "selector": "#getting-started-with-workflowhub div > span"
+      },
+      {
+        "type": "span",
+        "text": "10 min read",
+        "selector": "#getting-started-with-workflowhub div > span"
+      },
+      {
+        "type": "heading",
+        "text": "WorkFlowHub Quickstart: From Signup to First Sprint in 10 Minutes",
+        "level": 2,
+        "selector": "#getting-started-with-workflowhub article > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Learn how to set up your team workspace, invite collaborators, create your first project, and configure automated task boards.",
+        "selector": "#getting-started-with-workflowhub article > p"
+      }
+    ],
+    "selectors": [
+      "#getting-started-with-workflowhub div > span",
+      "#getting-started-with-workflowhub article > h2",
+      "#getting-started-with-workflowhub article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__1_setting_up_your_workspace_organiz__03",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "1. Setting up your Workspace & Organization",
+    "parent_section": "WorkFlowHub Quickstart: From Signup to First Sprint in 10 Minutes",
+    "content": "1. Setting up your Workspace & Organization\n\nNavigate to Workspace Settings to choose your company URL, configure default timezone, and upload brand logos for white-labeled client portals.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "1. Setting up your Workspace & Organization",
+        "level": 3,
+        "selector": "#getting-started-with-workflowhub div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Navigate to Workspace Settings to choose your company URL, configure default timezone, and upload brand logos for white-labeled client portals.",
+        "selector": "#getting-started-with-workflowhub div > p"
+      }
+    ],
+    "selectors": [
+      "#getting-started-with-workflowhub div > h3",
+      "#getting-started-with-workflowhub div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__2_creating_projects_and_sprints__04",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "2. Creating Projects and Sprints",
+    "parent_section": "WorkFlowHub Quickstart: From Signup to First Sprint in 10 Minutes",
+    "content": "2. Creating Projects and Sprints\n\nCreate projects under /app/projects. Assign a designated Project Manager, set target budget and due dates, and configure Kanban stages.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "2. Creating Projects and Sprints",
+        "level": 3,
+        "selector": "#getting-started-with-workflowhub div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Create projects under /app/projects. Assign a designated Project Manager, set target budget and due dates, and configure Kanban stages.",
+        "selector": "#getting-started-with-workflowhub div > p"
+      }
+    ],
+    "selectors": [
+      "#getting-started-with-workflowhub div > h3",
+      "#getting-started-with-workflowhub div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__3_inviting_members_role_based_permi__05",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "3. Inviting Members & Role-Based Permissions",
+    "parent_section": "WorkFlowHub Quickstart: From Signup to First Sprint in 10 Minutes",
+    "content": "3. Inviting Members & Role-Based Permissions\n\nHead to the Team Directory to invite coworkers via email. Assign roles such as Admin, Member, or Guest with granular project access controls.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "3. Inviting Members & Role-Based Permissions",
+        "level": 3,
+        "selector": "#getting-started-with-workflowhub div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Head to the Team Directory to invite coworkers via email. Assign roles such as Admin, Member, or Guest with granular project access controls.",
+        "selector": "#getting-started-with-workflowhub div > p"
+      }
+    ],
+    "selectors": [
+      "#getting-started-with-workflowhub div > h3",
+      "#getting-started-with-workflowhub div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__4_tracking_tasks_and_submitting_rev__06",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "4. Tracking Tasks and Submitting Reviews",
+    "parent_section": "WorkFlowHub Quickstart: From Signup to First Sprint in 10 Minutes",
+    "content": "4. Tracking Tasks and Submitting Reviews\n\nTasks support markdown descriptions, sub-checklists, priority tags (Urgent, High, Medium, Low), and direct file attachments up to 100MB.\n\nApply in Workspace → (http://localhost:3000/app/dashboard)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "4. Tracking Tasks and Submitting Reviews",
+        "level": 3,
+        "selector": "#getting-started-with-workflowhub div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tasks support markdown descriptions, sub-checklists, priority tags (Urgent, High, Medium, Low), and direct file attachments up to 100MB.",
+        "selector": "#getting-started-with-workflowhub div > p"
+      },
+      {
+        "type": "link",
+        "text": "Apply in Workspace →",
+        "url": "http://localhost:3000/app/dashboard",
+        "selector": "#getting-started-with-workflowhub div > a"
+      }
+    ],
+    "selectors": [
+      "#getting-started-with-workflowhub div > h3",
+      "#getting-started-with-workflowhub div > p",
+      "#getting-started-with-workflowhub div > a"
+    ],
+    "links": [
+      {
+        "text": "Apply in Workspace →",
+        "url": "http://localhost:3000/app/dashboard"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_guides__agile_sprint_planning_backlog_groom__07",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Agile Sprint Planning & Backlog Grooming with WorkFlowHub",
+    "parent_section": "WorkFlowHub Implementation Guides",
+    "content": "Intermediate Level\n\n15 min read\n\nAgile Sprint Planning & Backlog Grooming with WorkFlowHub\n\nStructure two-week sprints, run asynchronous standups, estimate story points, and monitor real-time burndown charts.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "Intermediate Level",
+        "selector": "#agile-sprint-planning-masterclass div > span"
+      },
+      {
+        "type": "span",
+        "text": "15 min read",
+        "selector": "#agile-sprint-planning-masterclass div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Agile Sprint Planning & Backlog Grooming with WorkFlowHub",
+        "level": 2,
+        "selector": "#agile-sprint-planning-masterclass article > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Structure two-week sprints, run asynchronous standups, estimate story points, and monitor real-time burndown charts.",
+        "selector": "#agile-sprint-planning-masterclass article > p"
+      }
+    ],
+    "selectors": [
+      "#agile-sprint-planning-masterclass div > span",
+      "#agile-sprint-planning-masterclass article > h2",
+      "#agile-sprint-planning-masterclass article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__1_backlog_grooming_and_priority_mat__08",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "1. Backlog Grooming and Priority Matrix",
+    "parent_section": "Agile Sprint Planning & Backlog Grooming with WorkFlowHub",
+    "content": "1. Backlog Grooming and Priority Matrix\n\nOrganize backlog items into Epics. Filter tasks by priority and tag backlog issues ready for sprint refinement.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "1. Backlog Grooming and Priority Matrix",
+        "level": 3,
+        "selector": "#agile-sprint-planning-masterclass div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Organize backlog items into Epics. Filter tasks by priority and tag backlog issues ready for sprint refinement.",
+        "selector": "#agile-sprint-planning-masterclass div > p"
+      }
+    ],
+    "selectors": [
+      "#agile-sprint-planning-masterclass div > h3",
+      "#agile-sprint-planning-masterclass div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__2_setting_capacity_and_wip_limits__09",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "2. Setting Capacity and WIP Limits",
+    "parent_section": "Agile Sprint Planning & Backlog Grooming with WorkFlowHub",
+    "content": "2. Setting Capacity and WIP Limits\n\nPrevent developer burnout by establishing hard WIP (Work in Progress) limits per column on your Kanban board.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "2. Setting Capacity and WIP Limits",
+        "level": 3,
+        "selector": "#agile-sprint-planning-masterclass div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prevent developer burnout by establishing hard WIP (Work in Progress) limits per column on your Kanban board.",
+        "selector": "#agile-sprint-planning-masterclass div > p"
+      }
+    ],
+    "selectors": [
+      "#agile-sprint-planning-masterclass div > h3",
+      "#agile-sprint-planning-masterclass div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__3_monitoring_burndown_and_productiv__10",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "3. Monitoring Burndown and Productivity Reports",
+    "parent_section": "Agile Sprint Planning & Backlog Grooming with WorkFlowHub",
+    "content": "3. Monitoring Burndown and Productivity Reports\n\nVisit the Productivity Report page under /app/reports/productivity to inspect daily burn-rate, completed hours, and blocked task alerts.\n\nApply in Workspace → (http://localhost:3000/app/dashboard)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "3. Monitoring Burndown and Productivity Reports",
+        "level": 3,
+        "selector": "#agile-sprint-planning-masterclass div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Visit the Productivity Report page under /app/reports/productivity to inspect daily burn-rate, completed hours, and blocked task alerts.",
+        "selector": "#agile-sprint-planning-masterclass div > p"
+      },
+      {
+        "type": "link",
+        "text": "Apply in Workspace →",
+        "url": "http://localhost:3000/app/dashboard",
+        "selector": "#agile-sprint-planning-masterclass div > a"
+      }
+    ],
+    "selectors": [
+      "#agile-sprint-planning-masterclass div > h3",
+      "#agile-sprint-planning-masterclass div > p",
+      "#agile-sprint-planning-masterclass div > a"
+    ],
+    "links": [
+      {
+        "text": "Apply in Workspace →",
+        "url": "http://localhost:3000/app/dashboard"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_guides__centralized_asset_management_storin__11",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Centralized Asset Management: Storing and Versioning Project Files",
+    "parent_section": "WorkFlowHub Implementation Guides",
+    "content": "Beginner Level\n\n8 min read\n\nCentralized Asset Management: Storing and Versioning Project Files\n\nLearn how to attach design mockups, specification documents, and spreadsheets directly to project workspaces.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "Beginner Level",
+        "selector": "#managing-project-files-and-assets div > span"
+      },
+      {
+        "type": "span",
+        "text": "8 min read",
+        "selector": "#managing-project-files-and-assets div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Centralized Asset Management: Storing and Versioning Project Files",
+        "level": 2,
+        "selector": "#managing-project-files-and-assets article > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Learn how to attach design mockups, specification documents, and spreadsheets directly to project workspaces.",
+        "selector": "#managing-project-files-and-assets article > p"
+      }
+    ],
+    "selectors": [
+      "#managing-project-files-and-assets div > span",
+      "#managing-project-files-and-assets article > h2",
+      "#managing-project-files-and-assets article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__1_navigating_project_files__12",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "1. Navigating Project Files",
+    "parent_section": "Centralized Asset Management: Storing and Versioning Project Files",
+    "content": "1. Navigating Project Files\n\nEach project contains a dedicated Files repository accessible at /app/projects/:projectId/files. All project assets are indexed and searchable.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "1. Navigating Project Files",
+        "level": 3,
+        "selector": "#managing-project-files-and-assets div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Each project contains a dedicated Files repository accessible at /app/projects/:projectId/files. All project assets are indexed and searchable.",
+        "selector": "#managing-project-files-and-assets div > p"
+      }
+    ],
+    "selectors": [
+      "#managing-project-files-and-assets div > h3",
+      "#managing-project-files-and-assets div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__2_file_previews_and_version_history__13",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "2. File Previews and Version History",
+    "parent_section": "Centralized Asset Management: Storing and Versioning Project Files",
+    "content": "2. File Previews and Version History\n\nPreview Figma designs, PDF documents, and spreadsheets natively inside the browser without downloading third-party software.\n\nApply in Workspace → (http://localhost:3000/app/dashboard)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "2. File Previews and Version History",
+        "level": 3,
+        "selector": "#managing-project-files-and-assets div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Preview Figma designs, PDF documents, and spreadsheets natively inside the browser without downloading third-party software.",
+        "selector": "#managing-project-files-and-assets div > p"
+      },
+      {
+        "type": "link",
+        "text": "Apply in Workspace →",
+        "url": "http://localhost:3000/app/dashboard",
+        "selector": "#managing-project-files-and-assets div > a"
+      }
+    ],
+    "selectors": [
+      "#managing-project-files-and-assets div > h3",
+      "#managing-project-files-and-assets div > p",
+      "#managing-project-files-and-assets div > a"
+    ],
+    "links": [
+      {
+        "text": "Apply in Workspace →",
+        "url": "http://localhost:3000/app/dashboard"
+      }
+    ]
+  },
+  {
+    "chunk_id": "resources_guides__enterprise_security_2fa_and_audit_l__14",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Enterprise Security, 2FA, and Audit Log Compliance",
+    "parent_section": "WorkFlowHub Implementation Guides",
+    "content": "Advanced Level\n\n12 min read\n\nEnterprise Security, 2FA, and Audit Log Compliance\n\nConfigure mandatory Two-Factor Authentication, manage active employee sessions, and download compliance audit trails.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "Advanced Level",
+        "selector": "#enterprise-security-and-compliance div > span"
+      },
+      {
+        "type": "span",
+        "text": "12 min read",
+        "selector": "#enterprise-security-and-compliance div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Enterprise Security, 2FA, and Audit Log Compliance",
+        "level": 2,
+        "selector": "#enterprise-security-and-compliance article > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Configure mandatory Two-Factor Authentication, manage active employee sessions, and download compliance audit trails.",
+        "selector": "#enterprise-security-and-compliance article > p"
+      }
+    ],
+    "selectors": [
+      "#enterprise-security-and-compliance div > span",
+      "#enterprise-security-and-compliance article > h2",
+      "#enterprise-security-and-compliance article > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__1_two_factor_authentication_2fa_set__15",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "1. Two-Factor Authentication (2FA) Setup",
+    "parent_section": "Enterprise Security, 2FA, and Audit Log Compliance",
+    "content": "1. Two-Factor Authentication (2FA) Setup\n\nUsers can enforce TOTP authenticator app verification from /app/settings/security to protect against compromised credentials.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "1. Two-Factor Authentication (2FA) Setup",
+        "level": 3,
+        "selector": "#enterprise-security-and-compliance div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Users can enforce TOTP authenticator app verification from /app/settings/security to protect against compromised credentials.",
+        "selector": "#enterprise-security-and-compliance div > p"
+      }
+    ],
+    "selectors": [
+      "#enterprise-security-and-compliance div > h3",
+      "#enterprise-security-and-compliance div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "resources_guides__2_managing_active_login_sessions__16",
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "2. Managing Active Login Sessions",
+    "parent_section": "Enterprise Security, 2FA, and Audit Log Compliance",
+    "content": "2. Managing Active Login Sessions\n\nInspect current logged-in browser sessions, geographic IP locations, and terminate unauthorized active sessions instantly.\n\nApply in Workspace → (http://localhost:3000/app/dashboard)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "2. Managing Active Login Sessions",
+        "level": 3,
+        "selector": "#enterprise-security-and-compliance div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inspect current logged-in browser sessions, geographic IP locations, and terminate unauthorized active sessions instantly.",
+        "selector": "#enterprise-security-and-compliance div > p"
+      },
+      {
+        "type": "link",
+        "text": "Apply in Workspace →",
+        "url": "http://localhost:3000/app/dashboard",
+        "selector": "#enterprise-security-and-compliance div > a"
+      }
+    ],
+    "selectors": [
+      "#enterprise-security-and-compliance div > h3",
+      "#enterprise-security-and-compliance div > p",
+      "#enterprise-security-and-compliance div > a"
+    ],
+    "links": [
+      {
+        "text": "Apply in Workspace →",
+        "url": "http://localhost:3000/app/dashboard"
+      }
+    ]
+  }
+]

@@ -1,0 +1,367 @@
+{
+  "url": "http://localhost:3000/resources",
+  "route": "/resources",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "elements": [
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "type": "link",
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "type": "link",
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "type": "link",
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "type": "span",
+      "text": "KNOWLEDGE CENTER",
+      "selector": "#resources-hub-root header > span"
+    },
+    {
+      "type": "heading",
+      "text": "WorkFlowHub Resource Hub",
+      "level": 1,
+      "selector": "#resources-hub-root header > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Explore guides, technical deep-dives, video tutorials, and API documentation to help your team succeed.",
+      "selector": "#resources-hub-root header > p"
+    },
+    {
+      "type": "heading",
+      "text": "Engineering & Agile Blog",
+      "level": 2,
+      "selector": "#resource-categories div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Articles on agile sprint planning, design tokens, async engineering workflows, and multi-cloud scaling.",
+      "selector": "#resource-categories div > p"
+    },
+    {
+      "type": "link",
+      "text": "Browse Blog Posts (4)",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#link-resource-blog",
+      "element_id": "link-resource-blog"
+    },
+    {
+      "type": "heading",
+      "text": "Implementation Guides",
+      "level": 2,
+      "selector": "#resource-categories div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Step-by-step masterclasses on sprint rituals, asset versioning, and enterprise 2FA compliance.",
+      "selector": "#resource-categories div > p"
+    },
+    {
+      "type": "link",
+      "text": "View All Guides (4)",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#link-resource-guides",
+      "element_id": "link-resource-guides"
+    },
+    {
+      "type": "heading",
+      "text": "Help Center & Knowledge Base",
+      "level": 2,
+      "selector": "#resource-categories div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Frequently asked questions, troubleshooting tips, navigation assistance, and account settings guides.",
+      "selector": "#resource-categories div > p"
+    },
+    {
+      "type": "link",
+      "text": "Search Knowledge Base",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#link-resource-help",
+      "element_id": "link-resource-help"
+    },
+    {
+      "type": "heading",
+      "text": "Featured Articles & Playbooks",
+      "level": 2,
+      "selector": "#featured-resources div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Handpicked reading for engineering leaders and scrum masters",
+      "selector": "#featured-resources div > p"
+    },
+    {
+      "type": "link",
+      "text": "View all →",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#featured-resources div > a"
+    },
+    {
+      "type": "span",
+      "text": "Engineering",
+      "selector": "#featured-resources div > span"
+    },
+    {
+      "type": "span",
+      "text": "6 min read",
+      "selector": "#featured-resources div > span"
+    },
+    {
+      "type": "heading",
+      "text": "How High-Velocity Engineering Teams Scale Asynchronous Project Workflows",
+      "level": 3,
+      "selector": "#featured-resources article > h3"
+    },
+    {
+      "type": "link",
+      "text": "How High-Velocity Engineering Teams Scale Asynchronous Project Workflows",
+      "url": "http://localhost:3000/resources/blog#scaling-async-engineering-teams",
+      "selector": "#featured-resources h3 > a"
+    },
+    {
+      "type": "paragraph",
+      "text": "Why eliminating recurring status meetings and adopting structured project dashboards increases code throughput by 40%.",
+      "selector": "#featured-resources article > p"
+    },
+    {
+      "type": "span",
+      "text": "Product",
+      "selector": "#featured-resources div > span"
+    },
+    {
+      "type": "span",
+      "text": "8 min read",
+      "selector": "#featured-resources div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Mastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile",
+      "level": 3,
+      "selector": "#featured-resources article > h3"
+    },
+    {
+      "type": "link",
+      "text": "Mastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile",
+      "url": "http://localhost:3000/resources/blog#mastering-design-tokens-multiplatform",
+      "selector": "#featured-resources h3 > a"
+    },
+    {
+      "type": "paragraph",
+      "text": "A comprehensive guide to managing design tokens across platforms without manual translation or styling drift.",
+      "selector": "#featured-resources article > p"
+    },
+    {
+      "type": "span",
+      "text": "Agile",
+      "selector": "#featured-resources div > span"
+    },
+    {
+      "type": "span",
+      "text": "7 min read",
+      "selector": "#featured-resources div > span"
+    },
+    {
+      "type": "heading",
+      "text": "The Truth About Sprint Velocity: Metrics That Actually Predict Delivery",
+      "level": 3,
+      "selector": "#featured-resources article > h3"
+    },
+    {
+      "type": "link",
+      "text": "The Truth About Sprint Velocity: Metrics That Actually Predict Delivery",
+      "url": "http://localhost:3000/resources/blog#agile-sprint-velocity-metrics-guide",
+      "selector": "#featured-resources h3 > a"
+    },
+    {
+      "type": "paragraph",
+      "text": "Stop gaming story points. Here are the 4 health metrics that accurately predict on-time software releases.",
+      "selector": "#featured-resources article > p"
+    },
+    {
+      "type": "link",
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "paragraph",
+      "text": "The unified project management, task tracking, and team collaboration workspace designed for modern engineering and product teams.",
+      "selector": "#public-footer div > p"
+    },
+    {
+      "type": "heading",
+      "text": "PRODUCT",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "heading",
+      "text": "RESOURCES",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "heading",
+      "text": "COMPANY",
+      "level": 4,
+      "selector": "#public-footer div > h4"
+    },
+    {
+      "type": "link",
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "link",
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "type": "span",
+      "text": "99.99% System SLA Uptime",
+      "selector": "#public-footer div > span"
+    },
+    {
+      "type": "link",
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "link",
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "type": "button",
+      "text": "Ask AI",
+      "selector": "#root div > button"
+    }
+  ],
+  "content": "WorkFlowHub\n\nFeatures\n\nPricing\n\nResources\n\nAbout\n\nContact\n\nSign In\n\nGet Started\n\nKNOWLEDGE CENTER\n\nWorkFlowHub Resource Hub\n\nExplore guides, technical deep-dives, video tutorials, and API documentation to help your team succeed.\n\nEngineering & Agile Blog\n\nArticles on agile sprint planning, design tokens, async engineering workflows, and multi-cloud scaling.\n\nBrowse Blog Posts (4)\n\nImplementation Guides\n\nStep-by-step masterclasses on sprint rituals, asset versioning, and enterprise 2FA compliance.\n\nView All Guides (4)\n\nHelp Center & Knowledge Base\n\nFrequently asked questions, troubleshooting tips, navigation assistance, and account settings guides.\n\nSearch Knowledge Base\n\nFeatured Articles & Playbooks\n\nHandpicked reading for engineering leaders and scrum masters\n\nView all →\n\nEngineering\n\n6 min read\n\nHow High-Velocity Engineering Teams Scale Asynchronous Project Workflows\n\nHow High-Velocity Engineering Teams Scale Asynchronous Project Workflows\n\nWhy eliminating recurring status meetings and adopting structured project dashboards increases code throughput by 40%.\n\nProduct\n\n8 min read\n\nMastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile\n\nMastering Design Tokens: Seamless Sync Between Figma, Web, and Mobile\n\nA comprehensive guide to managing design tokens across platforms without manual translation or styling drift.\n\nAgile\n\n7 min read\n\nThe Truth About Sprint Velocity: Metrics That Actually Predict Delivery\n\nThe Truth About Sprint Velocity: Metrics That Actually Predict Delivery\n\nStop gaming story points. Here are the 4 health metrics that accurately predict on-time software releases.\n\nWorkFlowHub\n\nThe unified project management, task tracking, and team collaboration workspace designed for modern engineering and product teams.\n\nPRODUCT\n\nCore Features\n\nPricing Plans\n\nInteractive Workspace\n\nIntegrations\n\nEnterprise Security\n\nRESOURCES\n\nResource Hub\n\nEngineering Blog\n\nImplementation Guides\n\nHelp & Documentation\n\nFrequently Asked Questions\n\nCOMPANY\n\nAbout WorkFlowHub\n\nLeadership & Team\n\nContact Sales & Support\n\nSign In\n\nCreate Account\n\n99.99% System SLA Uptime\n\nPrivacy Policy\n\nTerms of Service\n\nAsk AI"
+}

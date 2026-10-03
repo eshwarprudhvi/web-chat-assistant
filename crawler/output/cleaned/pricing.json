@@ -1,0 +1,529 @@
+{
+  "url": "http://localhost:3000/pricing",
+  "route": "/pricing",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "content": [
+    {
+      "type": "span",
+      "text": "FLEXIBLE & PREDICTABLE",
+      "selector": "#pricing-page-root header > span"
+    },
+    {
+      "type": "heading",
+      "text": "Predictable pricing for high-performing teams",
+      "level": 1,
+      "selector": "#pricing-page-root header > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose the plan that suits your team. No hidden fees, instant activation, and hassle-free cancellation.",
+      "selector": "#pricing-page-root header > p"
+    },
+    {
+      "type": "span",
+      "text": "Monthly Billing",
+      "selector": "#billing-options div > span"
+    },
+    {
+      "type": "span",
+      "text": "Annual Billing",
+      "selector": "#billing-options div > span"
+    },
+    {
+      "type": "span",
+      "text": "Save 20%",
+      "selector": "#billing-options div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Starter",
+      "level": 2,
+      "selector": "#pricing-tiers div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ideal for early-stage teams or small internal tools projects.",
+      "selector": "#pricing-tiers div > p"
+    },
+    {
+      "type": "span",
+      "text": "$",
+      "selector": "#pricing-tiers div > span"
+    },
+    {
+      "type": "span",
+      "text": "0",
+      "selector": "#pricing-tiers div > span"
+    },
+    {
+      "type": "span",
+      "text": "/ forever",
+      "selector": "#pricing-tiers div > span"
+    },
+    {
+      "type": "link",
+      "text": "Get Started Free",
+      "url": "http://localhost:3000/signup",
+      "selector": "#pricing-tiers div > a"
+    },
+    {
+      "type": "list_item",
+      "text": "Up to 5 team members",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "3 active projects",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Standard Kanban task boards",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "1 GB file attachment storage",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Community support forums",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Basic activity stream",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Advanced Gantt & Sprint Planning",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Real-time productivity analytics",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "SAML 2.0 Single Sign-On",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Dedicated account manager",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "span",
+      "text": "RECOMMENDED",
+      "selector": "#pricing-tiers div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Pro",
+      "level": 2,
+      "selector": "#pricing-tiers div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Engineered for high-velocity teams needing velocity analytics and sprint management.",
+      "selector": "#pricing-tiers div > p"
+    },
+    {
+      "type": "span",
+      "text": "$",
+      "selector": "#pricing-tiers div > span"
+    },
+    {
+      "type": "span",
+      "text": "15",
+      "selector": "#pricing-tiers div > span"
+    },
+    {
+      "type": "span",
+      "text": "/ user / month",
+      "selector": "#pricing-tiers div > span"
+    },
+    {
+      "type": "link",
+      "text": "Start 14-Day Free Trial",
+      "url": "http://localhost:3000/signup",
+      "selector": "#pricing-tiers div > a"
+    },
+    {
+      "type": "list_item",
+      "text": "Unlimited team members",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Unlimited active projects",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Kanban, Gantt & Calendar views",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "50 GB file storage",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Productivity & velocity reporting",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Cross-project task filters",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Priority email & chat support",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Custom workflow triggers",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "SAML 2.0 Single Sign-On",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Dedicated account manager",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "heading",
+      "text": "Enterprise",
+      "level": 2,
+      "selector": "#pricing-tiers div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tailored for large organizations requiring SOC-2 compliance, SAML SSO, and bespoke SLAs.",
+      "selector": "#pricing-tiers div > p"
+    },
+    {
+      "type": "span",
+      "text": "$",
+      "selector": "#pricing-tiers div > span"
+    },
+    {
+      "type": "span",
+      "text": "31",
+      "selector": "#pricing-tiers div > span"
+    },
+    {
+      "type": "span",
+      "text": "/ user / month",
+      "selector": "#pricing-tiers div > span"
+    },
+    {
+      "type": "link",
+      "text": "Contact Enterprise Sales",
+      "url": "http://localhost:3000/contact",
+      "selector": "#pricing-tiers div > a"
+    },
+    {
+      "type": "list_item",
+      "text": "Everything in Pro",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Unlimited file storage & bandwidth",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "SAML 2.0 SSO (Okta, Azure, Ping)",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "SCIM automated user provisioning",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "SOC-2 Type II audit report access",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Immutable compliance audit logging",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "99.99% uptime guarantee SLA",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Dedicated Technical Account Manager",
+      "selector": "#pricing-tiers ul > li"
+    },
+    {
+      "type": "heading",
+      "text": "Complete Feature Comparison",
+      "level": 2,
+      "selector": "#feature-comparison-matrix div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Detailed breakdown of all tier entitlements",
+      "selector": "#feature-comparison-matrix div > p"
+    },
+    {
+      "type": "span",
+      "text": "3 projects",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "Unlimited",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "Unlimited",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "5 members",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "Unlimited",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "Unlimited",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "1 GB",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "50 GB",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "Unlimited",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "99.0%",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "99.5%",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "span",
+      "text": "99.99%",
+      "selector": "#feature-comparison-matrix td > span"
+    },
+    {
+      "type": "heading",
+      "text": "Billing & Subscription FAQs",
+      "level": 2,
+      "selector": "#pricing-faq div > h2"
+    },
+    {
+      "type": "heading",
+      "text": "Can I switch plans later?",
+      "level": 3,
+      "selector": "#pricing-faq div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes, you can upgrade or downgrade anytime under Billing Settings. Unused time will automatically be prorated.",
+      "selector": "#pricing-faq div > p"
+    },
+    {
+      "type": "link",
+      "text": "Billing Settings",
+      "url": "http://localhost:3000/app/billing",
+      "selector": "#pricing-faq p > a"
+    },
+    {
+      "type": "heading",
+      "text": "What payment methods are supported?",
+      "level": 3,
+      "selector": "#pricing-faq div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "We accept all major credit cards (Visa, MasterCard, American Express) via Stripe, as well as ACH and wire transfers for Enterprise contracts.",
+      "selector": "#pricing-faq div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Do you offer non-profit or educational discounts?",
+      "level": 3,
+      "selector": "#pricing-faq div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Yes! Accredited educational institutions and 501(c)(3) non-profits receive an additional 30% discount. Contact our support team for details.",
+      "selector": "#pricing-faq div > p"
+    }
+  ],
+  "navigation": [
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    }
+  ]
+}

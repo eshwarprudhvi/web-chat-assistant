@@ -1,0 +1,104 @@
+[
+  {
+    "chunk_id": "login__overview__01",
+    "route": "/login",
+    "url": "http://localhost:3000/login",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Overview",
+    "parent_section": null,
+    "content": "WorkFlowHub (http://localhost:3000/)",
+    "source_elements": [
+      {
+        "type": "link",
+        "text": "WorkFlowHub",
+        "url": "http://localhost:3000/",
+        "selector": "#login-container div > a"
+      }
+    ],
+    "selectors": [
+      "#login-container div > a"
+    ],
+    "links": [
+      {
+        "text": "WorkFlowHub",
+        "url": "http://localhost:3000/"
+      }
+    ]
+  },
+  {
+    "chunk_id": "login__welcome_back__02",
+    "route": "/login",
+    "url": "http://localhost:3000/login",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Welcome back",
+    "parent_section": null,
+    "content": "Welcome back\n\nSign in to access your projects, tasks, and team workspace.\n\nPre-Configured Demo Account\n\nClick below for instant 1-click access as Alex Morgan (Lead Project Manager) with active sprint projects.\n\n1-Click Demo Sign In\n\nForgot password? (http://localhost:3000/resources/help#change-password)\n\nSign In with Credentials\n\nSign up for free (http://localhost:3000/signup)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Welcome back",
+        "level": 1,
+        "selector": "#login-container div > h1"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sign in to access your projects, tasks, and team workspace.",
+        "selector": "#login-container div > p"
+      },
+      {
+        "type": "span",
+        "text": "Pre-Configured Demo Account",
+        "selector": "#demo-account-info div > span"
+      },
+      {
+        "type": "paragraph",
+        "text": "Click below for instant 1-click access as Alex Morgan (Lead Project Manager) with active sprint projects.",
+        "selector": "#demo-account-info div > p"
+      },
+      {
+        "type": "button",
+        "text": "1-Click Demo Sign In",
+        "selector": "#demo-login-btn",
+        "element_id": "demo-login-btn"
+      },
+      {
+        "type": "link",
+        "text": "Forgot password?",
+        "url": "http://localhost:3000/resources/help#change-password",
+        "selector": "#login-form div > a"
+      },
+      {
+        "type": "button",
+        "text": "Sign In with Credentials",
+        "selector": "#submit-login-btn",
+        "element_id": "submit-login-btn"
+      },
+      {
+        "type": "link",
+        "text": "Sign up for free",
+        "url": "http://localhost:3000/signup",
+        "selector": "#login-container div > a"
+      }
+    ],
+    "selectors": [
+      "#login-container div > h1",
+      "#login-container div > p",
+      "#demo-account-info div > span",
+      "#demo-account-info div > p",
+      "#demo-login-btn",
+      "#login-form div > a",
+      "#submit-login-btn",
+      "#login-container div > a"
+    ],
+    "links": [
+      {
+        "text": "Forgot password?",
+        "url": "http://localhost:3000/resources/help#change-password"
+      },
+      {
+        "text": "Sign up for free",
+        "url": "http://localhost:3000/signup"
+      }
+    ]
+  }
+]

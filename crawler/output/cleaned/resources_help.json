@@ -1,0 +1,535 @@
+{
+  "url": "http://localhost:3000/resources/help",
+  "route": "/resources/help",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "content": [
+    {
+      "type": "heading",
+      "text": "WorkFlowHub Documentation & Help Center",
+      "level": 1,
+      "selector": "#help-center-root header > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Find answers to common navigation, sprint tracking, credential management, and billing questions.",
+      "selector": "#help-center-root header > p"
+    },
+    {
+      "type": "heading",
+      "text": "Instant Navigation Directory",
+      "level": 2,
+      "selector": "#instant-navigation-guide div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Direct deep-links to frequently visited destination pages across the application.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I see all my projects?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Go to the Projects catalog at /app/projects.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "View All Projects",
+      "url": "http://localhost:3000/app/projects",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I change my password?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Open Security Settings at /app/settings/security.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Change Password",
+      "url": "http://localhost:3000/app/settings/security#change-password",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "How do I update my notification preferences?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Manage email and in-app alerts at /app/settings/notifications.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Notification Settings",
+      "url": "http://localhost:3000/app/settings/notifications",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I see my team members?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Browse all company colleagues at /app/team.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Team Directory",
+      "url": "http://localhost:3000/app/team",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I find the productivity report?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Inspect sprint burndown and member velocity at /app/reports/productivity.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Productivity Report",
+      "url": "http://localhost:3000/app/reports/productivity",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "How do I see tasks for the Website Redesign project?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Navigate to the dedicated task board at /app/projects/website-redesign/tasks.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Website Redesign Tasks",
+      "url": "http://localhost:3000/app/projects/website-redesign/tasks",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where are project files stored?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Access all design mockups and documentation at /app/projects/website-redesign/files.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Website Redesign Files",
+      "url": "http://localhost:3000/app/projects/website-redesign/files",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I check my billing information?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Review subscription tier, invoices, and payment methods at /app/billing.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Billing & Invoices",
+      "url": "http://localhost:3000/app/billing",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "How do I update my profile?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Update your avatar, role, title, and contact details at /app/settings/profile.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Edit Profile",
+      "url": "http://localhost:3000/app/settings/profile",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I see upcoming deadlines?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "View the interactive sprint calendar at /app/calendar.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Deadlines Calendar",
+      "url": "http://localhost:3000/app/calendar",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I find the project manager?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "The project manager is highlighted on the project overview page at /app/projects/website-redesign.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Project Manager Section",
+      "url": "http://localhost:3000/app/projects/website-redesign#project-manager",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I view completed tasks?",
+      "level": 3,
+      "selector": "#instant-navigation-guide div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "View completed deliverables on the task center at /app/tasks.",
+      "selector": "#instant-navigation-guide div > p"
+    },
+    {
+      "type": "link",
+      "text": "Completed Tasks",
+      "url": "http://localhost:3000/app/tasks",
+      "selector": "#instant-navigation-guide div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Projects & Tasks Management",
+      "level": 2,
+      "selector": "#cat-projects div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Everything you need to know about creating, editing, and archiving projects and sprint boards.",
+      "selector": "#cat-projects div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I see all my projects?",
+      "level": 3,
+      "selector": "#projects-list article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "All active and completed projects are listed on the main Projects dashboard at /app/projects with status filters and search.",
+      "selector": "#projects-list article > p"
+    },
+    {
+      "type": "heading",
+      "text": "How do I view tasks for a specific project?",
+      "level": 3,
+      "selector": "#project-tasks article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Navigate to any project overview and click the Tasks tab, or directly access /app/projects/:projectId/tasks.",
+      "selector": "#project-tasks article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I find the project manager?",
+      "level": 3,
+      "selector": "#project-manager article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "The project manager is highlighted at the top of every project overview page and under the project team tab.",
+      "selector": "#project-manager article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where are project files and attachments stored?",
+      "level": 3,
+      "selector": "#project-files article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each project has a dedicated files tab at /app/projects/:projectId/files where team members can upload, search, and download assets.",
+      "selector": "#project-files article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Account & Profile Settings",
+      "level": 2,
+      "selector": "#cat-account div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Managing your personal profile, credentials, password reset, and organization preferences.",
+      "selector": "#cat-account div > p"
+    },
+    {
+      "type": "heading",
+      "text": "How do I update my profile information?",
+      "level": 3,
+      "selector": "#update-profile article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Edit your full name, avatar, job title, bio, and contact phone number at /app/settings/profile.",
+      "selector": "#update-profile article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I change my password?",
+      "level": 3,
+      "selector": "#change-password article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Password change and credential updates are located under the Security settings page at /app/settings/security.",
+      "selector": "#change-password article > p"
+    },
+    {
+      "type": "heading",
+      "text": "How do I update my notification preferences?",
+      "level": 3,
+      "selector": "#notifications article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Customize email digests, desktop alerts, and event triggers at /app/settings/notifications.",
+      "selector": "#notifications article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Reports & Analytics",
+      "level": 2,
+      "selector": "#cat-reports div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Analyzing team velocity, task completion timelines, budget utilization, and productivity insights.",
+      "selector": "#cat-reports div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I find the productivity report?",
+      "level": 3,
+      "selector": "#productivity-report article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Executive team productivity metrics, completed hours, and member throughput can be found at /app/reports/productivity.",
+      "selector": "#productivity-report article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I check project health and delivery status?",
+      "level": 3,
+      "selector": "#project-health article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comprehensive project health indicators, budgets, and milestone delivery rates are at /app/reports/project.",
+      "selector": "#project-health article > p"
+    },
+    {
+      "type": "heading",
+      "text": "Billing & Subscriptions",
+      "level": 2,
+      "selector": "#cat-billing div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Managing company invoices, updating credit cards, seat expansion, and plan upgrades.",
+      "selector": "#cat-billing div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Where can I check my billing information and invoices?",
+      "level": 3,
+      "selector": "#billing-info article > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Subscription tier, payment method, renewal date, and downloadable invoice receipts are located at /app/billing.",
+      "selector": "#billing-info article > p"
+    }
+  ],
+  "navigation": [
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "text": "App",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#help-center-root nav > a"
+    },
+    {
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#help-center-root nav > a"
+    },
+    {
+      "text": "Help Center",
+      "selector": "#help-center-root nav > span"
+    },
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    }
+  ]
+}

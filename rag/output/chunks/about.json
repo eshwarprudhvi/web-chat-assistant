@@ -1,0 +1,539 @@
+[
+  {
+    "chunk_id": "about__empowering_teams_to_build_the_futur__01",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Empowering teams to build the future without friction",
+    "parent_section": null,
+    "content": "OUR MISSION & PURPOSE\n\nEmpowering teams to build the future without friction\n\nWorkFlowHub was founded with a singular conviction: modern engineering and product teams spend too much time navigating fragmented software and too little time building high-leverage products. We unify task execution, architecture documentation, design files, and team telemetry into an intuitive, ultra-fast workspace.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "OUR MISSION & PURPOSE",
+        "selector": "#mission section > span"
+      },
+      {
+        "type": "heading",
+        "text": "Empowering teams to build the future without friction",
+        "level": 1,
+        "selector": "#mission section > h1"
+      },
+      {
+        "type": "paragraph",
+        "text": "WorkFlowHub was founded with a singular conviction: modern engineering and product teams spend too much time navigating fragmented software and too little time building high-leverage products. We unify task execution, architecture documentation, design files, and team telemetry into an intuitive, ultra-fast workspace.",
+        "selector": "#mission section > p"
+      }
+    ],
+    "selectors": [
+      "#mission section > span",
+      "#mission section > h1",
+      "#mission section > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__the_values_that_drive_us__02",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "The Values That Drive Us",
+    "parent_section": "Empowering teams to build the future without friction",
+    "content": "OPERATING PRINCIPLES\n\nThe Values That Drive Us",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "OPERATING PRINCIPLES",
+        "selector": "#company-values div > span"
+      },
+      {
+        "type": "heading",
+        "text": "The Values That Drive Us",
+        "level": 2,
+        "selector": "#company-values div > h2"
+      }
+    ],
+    "selectors": [
+      "#company-values div > span",
+      "#company-values div > h2"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__radical_transparency__03",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Radical Transparency",
+    "parent_section": "The Values That Drive Us",
+    "content": "Radical Transparency\n\nWe believe projects thrive when objectives, progress, sprint metrics, and roadblocks are accessible to everyone in real time.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Radical Transparency",
+        "level": 3,
+        "selector": "#company-values div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "We believe projects thrive when objectives, progress, sprint metrics, and roadblocks are accessible to everyone in real time.",
+        "selector": "#company-values div > p"
+      }
+    ],
+    "selectors": [
+      "#company-values div > h3",
+      "#company-values div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__obsessive_craft__04",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Obsessive Craft",
+    "parent_section": "The Values That Drive Us",
+    "content": "Obsessive Craft\n\nEvery pixel, micro-interaction, keyboard shortcut, and milliseconds of latency matter. We engineer tools that feel joyous to use.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Obsessive Craft",
+        "level": 3,
+        "selector": "#company-values div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Every pixel, micro-interaction, keyboard shortcut, and milliseconds of latency matter. We engineer tools that feel joyous to use.",
+        "selector": "#company-values div > p"
+      }
+    ],
+    "selectors": [
+      "#company-values div > h3",
+      "#company-values div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__human_centered_velocity__05",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Human-Centered Velocity",
+    "parent_section": "The Values That Drive Us",
+    "content": "Human-Centered Velocity\n\nHigh speed should not lead to developer burnout. We protect sustainable pace with healthy WIP limits and automated rituals.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Human-Centered Velocity",
+        "level": 3,
+        "selector": "#company-values div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "High speed should not lead to developer burnout. We protect sustainable pace with healthy WIP limits and automated rituals.",
+        "selector": "#company-values div > p"
+      }
+    ],
+    "selectors": [
+      "#company-values div > h3",
+      "#company-values div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__uncompromising_security__06",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Uncompromising Security",
+    "parent_section": "The Values That Drive Us",
+    "content": "Uncompromising Security\n\nProtecting our customers' intellectual property, code roadmaps, and confidential files is fundamental to every line of code we write.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Uncompromising Security",
+        "level": 3,
+        "selector": "#company-values div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Protecting our customers' intellectual property, code roadmaps, and confidential files is fundamental to every line of code we write.",
+        "selector": "#company-values div > p"
+      }
+    ],
+    "selectors": [
+      "#company-values div > h3",
+      "#company-values div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__leadership_team__07",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Leadership & Team",
+    "parent_section": "Empowering teams to build the future without friction",
+    "content": "THE BUILDERS\n\nLeadership & Team\n\nMeet the engineers, designers, and operators powering WorkFlowHub.",
+    "source_elements": [
+      {
+        "type": "span",
+        "text": "THE BUILDERS",
+        "selector": "#leadership-team div > span"
+      },
+      {
+        "type": "heading",
+        "text": "Leadership & Team",
+        "level": 2,
+        "selector": "#leadership-team div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Meet the engineers, designers, and operators powering WorkFlowHub.",
+        "selector": "#leadership-team div > p"
+      }
+    ],
+    "selectors": [
+      "#leadership-team div > span",
+      "#leadership-team div > h2",
+      "#leadership-team div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__alex_morgan__08",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Alex Morgan",
+    "parent_section": "Leadership & Team",
+    "content": "Alex Morgan\n\nLeading agile engineering initiatives, digital transformation sprints, and cross-functional design sprints at WorkFlowHub.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Alex Morgan",
+        "level": 3,
+        "selector": "#leadership-team div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Leading agile engineering initiatives, digital transformation sprints, and cross-functional design sprints at WorkFlowHub.",
+        "selector": "#leadership-team div > p"
+      }
+    ],
+    "selectors": [
+      "#leadership-team div > h3",
+      "#leadership-team div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__sarah_chen__09",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Sarah Chen",
+    "parent_section": "Leadership & Team",
+    "content": "Sarah Chen\n\nSpecialist in modern React ecosystems, micro-frontends, accessible UI systems, and design tokens.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Sarah Chen",
+        "level": 3,
+        "selector": "#leadership-team div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Specialist in modern React ecosystems, micro-frontends, accessible UI systems, and design tokens.",
+        "selector": "#leadership-team div > p"
+      }
+    ],
+    "selectors": [
+      "#leadership-team div > h3",
+      "#leadership-team div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__marcus_brody__10",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Marcus Brody",
+    "parent_section": "Leadership & Team",
+    "content": "Marcus Brody\n\nDistributed systems builder, Kubernetes operator developer, and event-driven architecture enthusiast.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Marcus Brody",
+        "level": 3,
+        "selector": "#leadership-team div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Distributed systems builder, Kubernetes operator developer, and event-driven architecture enthusiast.",
+        "selector": "#leadership-team div > p"
+      }
+    ],
+    "selectors": [
+      "#leadership-team div > h3",
+      "#leadership-team div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__elena_rostova__11",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Elena Rostova",
+    "parent_section": "Leadership & Team",
+    "content": "Elena Rostova\n\nCrafting delightful, human-centered UI/UX design systems and design ops frameworks for enterprise software.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Elena Rostova",
+        "level": 3,
+        "selector": "#leadership-team div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Crafting delightful, human-centered UI/UX design systems and design ops frameworks for enterprise software.",
+        "selector": "#leadership-team div > p"
+      }
+    ],
+    "selectors": [
+      "#leadership-team div > h3",
+      "#leadership-team div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__david_kim__12",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "David Kim",
+    "parent_section": "Leadership & Team",
+    "content": "David Kim\n\nObsessed with high-availability pipelines, multi-region failovers, terraform automation, and observability.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "David Kim",
+        "level": 3,
+        "selector": "#leadership-team div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Obsessed with high-availability pipelines, multi-region failovers, terraform automation, and observability.",
+        "selector": "#leadership-team div > p"
+      }
+    ],
+    "selectors": [
+      "#leadership-team div > h3",
+      "#leadership-team div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__rachel_patel__13",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Rachel Patel",
+    "parent_section": "Leadership & Team",
+    "content": "Rachel Patel\n\nEnd-to-end test automation specialist, Playwright advocate, and continuous integration gatekeeper.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Rachel Patel",
+        "level": 3,
+        "selector": "#leadership-team div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "End-to-end test automation specialist, Playwright advocate, and continuous integration gatekeeper.",
+        "selector": "#leadership-team div > p"
+      }
+    ],
+    "selectors": [
+      "#leadership-team div > h3",
+      "#leadership-team div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__liam_johnson__14",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Liam Johnson",
+    "parent_section": "Leadership & Team",
+    "content": "Liam Johnson\n\nFacilitating high-trust sprint rituals, removing blockers, and leveling up team delivery cadence.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Liam Johnson",
+        "level": 3,
+        "selector": "#leadership-team div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Facilitating high-trust sprint rituals, removing blockers, and leveling up team delivery cadence.",
+        "selector": "#leadership-team div > p"
+      }
+    ],
+    "selectors": [
+      "#leadership-team div > h3",
+      "#leadership-team div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__maya_lin__15",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Maya Lin",
+    "parent_section": "Leadership & Team",
+    "content": "Maya Lin\n\nDriving SaaS product adoption, user lifecycle retention, data-driven customer funnels, and product launches.\n\nView Full Team Directory in Workspace → (http://localhost:3000/app/team)",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Maya Lin",
+        "level": 3,
+        "selector": "#leadership-team div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "Driving SaaS product adoption, user lifecycle retention, data-driven customer funnels, and product launches.",
+        "selector": "#leadership-team div > p"
+      },
+      {
+        "type": "link",
+        "text": "View Full Team Directory in Workspace →",
+        "url": "http://localhost:3000/app/team",
+        "selector": "#leadership-team div > a"
+      }
+    ],
+    "selectors": [
+      "#leadership-team div > h3",
+      "#leadership-team div > p",
+      "#leadership-team div > a"
+    ],
+    "links": [
+      {
+        "text": "View Full Team Directory in Workspace →",
+        "url": "http://localhost:3000/app/team"
+      }
+    ]
+  },
+  {
+    "chunk_id": "about__global_headquarters_hubs__16",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "Global Headquarters & Hubs",
+    "parent_section": "Empowering teams to build the future without friction",
+    "content": "Global Headquarters & Hubs\n\nOperating globally with distributed engineering hubs.",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "Global Headquarters & Hubs",
+        "level": 2,
+        "selector": "#global-offices div > h2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Operating globally with distributed engineering hubs.",
+        "selector": "#global-offices div > p"
+      }
+    ],
+    "selectors": [
+      "#global-offices div > h2",
+      "#global-offices div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__san_francisco_hq__17",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "San Francisco (HQ)",
+    "parent_section": "Global Headquarters & Hubs",
+    "content": "San Francisco (HQ)\n\n450 Mission Street, Suite 1400 San Francisco, CA 94105 United States",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "San Francisco (HQ)",
+        "level": 3,
+        "selector": "#global-offices div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "450 Mission Street, Suite 1400 San Francisco, CA 94105 United States",
+        "selector": "#global-offices div > p"
+      }
+    ],
+    "selectors": [
+      "#global-offices div > h3",
+      "#global-offices div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__new_york_hub__18",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "New York Hub",
+    "parent_section": "Global Headquarters & Hubs",
+    "content": "New York Hub\n\n114 5th Avenue, 8th Floor New York, NY 10011 United States",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "New York Hub",
+        "level": 3,
+        "selector": "#global-offices div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "114 5th Avenue, 8th Floor New York, NY 10011 United States",
+        "selector": "#global-offices div > p"
+      }
+    ],
+    "selectors": [
+      "#global-offices div > h3",
+      "#global-offices div > p"
+    ],
+    "links": []
+  },
+  {
+    "chunk_id": "about__london_office__19",
+    "route": "/about",
+    "url": "http://localhost:3000/about",
+    "page_title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+    "section_title": "London Office",
+    "parent_section": "Global Headquarters & Hubs",
+    "content": "London Office\n\n25 Bank Street, Canary Wharf London E14 5JP United Kingdom",
+    "source_elements": [
+      {
+        "type": "heading",
+        "text": "London Office",
+        "level": 3,
+        "selector": "#global-offices div > h3"
+      },
+      {
+        "type": "paragraph",
+        "text": "25 Bank Street, Canary Wharf London E14 5JP United Kingdom",
+        "selector": "#global-offices div > p"
+      }
+    ],
+    "selectors": [
+      "#global-offices div > h3",
+      "#global-offices div > p"
+    ],
+    "links": []
+  }
+]

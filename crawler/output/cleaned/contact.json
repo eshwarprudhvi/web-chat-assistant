@@ -1,0 +1,234 @@
+{
+  "url": "http://localhost:3000/contact",
+  "route": "/contact",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "content": [
+    {
+      "type": "span",
+      "text": "WE'RE HERE TO HELP",
+      "selector": "#contact-page-root header > span"
+    },
+    {
+      "type": "heading",
+      "text": "Get in touch with the WorkFlowHub team",
+      "level": 1,
+      "selector": "#contact-page-root header > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Have a question about enterprise plans, custom integrations, or scheduling a product demo? We’d love to connect.",
+      "selector": "#contact-page-root header > p"
+    },
+    {
+      "type": "heading",
+      "text": "Direct Support Channels",
+      "level": 2,
+      "selector": "#support-channels div > h2"
+    },
+    {
+      "type": "heading",
+      "text": "Email Sales & Partnerships",
+      "level": 3,
+      "selector": "#support-channels div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "For contract pricing, procurement, and billing inquiries.",
+      "selector": "#support-channels div > p"
+    },
+    {
+      "type": "link",
+      "text": "sales@workflowhub.io",
+      "url": "mailto:sales@workflowhub.io",
+      "selector": "#support-channels div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Technical Support Helpdesk",
+      "level": 3,
+      "selector": "#support-channels div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Available 24/7 for Pro and Enterprise subscribers.",
+      "selector": "#support-channels div > p"
+    },
+    {
+      "type": "link",
+      "text": "support@workflowhub.io",
+      "url": "mailto:support@workflowhub.io",
+      "selector": "#support-channels div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Call Us Directly",
+      "level": 3,
+      "selector": "#support-channels div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Monday - Friday, 9:00 AM - 6:00 PM PST.",
+      "selector": "#support-channels div > p"
+    },
+    {
+      "type": "span",
+      "text": "+1 (800) 555-0199",
+      "selector": "#support-channels div > span"
+    },
+    {
+      "type": "span",
+      "text": "Response Time Commitment",
+      "selector": "#support-channels div > span"
+    },
+    {
+      "type": "paragraph",
+      "text": "Our median response time for customer support tickets is under 18 minutes for Enterprise clients and within 2 hours for standard inquiries.",
+      "selector": "#support-channels div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Send Us a Message",
+      "level": 2,
+      "selector": "#contact-form form > h2"
+    },
+    {
+      "type": "button",
+      "text": "Submit Inquiry",
+      "selector": "#contact-form form > button"
+    }
+  ],
+  "navigation": [
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    }
+  ]
+}

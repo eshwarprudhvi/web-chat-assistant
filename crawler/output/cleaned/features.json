@@ -1,0 +1,407 @@
+{
+  "url": "http://localhost:3000/features",
+  "route": "/features",
+  "title": "WorkFlowHub | Modern Project Management & Team Collaboration Platform",
+  "content": [
+    {
+      "type": "span",
+      "text": "COMPREHENSIVE PLATFORM CAPABILITIES",
+      "selector": "#features-page-root header > span"
+    },
+    {
+      "type": "heading",
+      "text": "Built for velocity, engineered for scale",
+      "level": 1,
+      "selector": "#features-page-root header > h1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Explore how WorkFlowHub provides end-to-end tooling across sprint management, asset repositories, executive analytics, and compliance.",
+      "selector": "#features-page-root header > p"
+    },
+    {
+      "type": "heading",
+      "text": "Dynamic Kanban & Sprint Planning",
+      "level": 2,
+      "selector": "#kanban-workflows div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Structure multi-week sprints, balance workloads with real-time WIP limits, and prioritize tasks with custom tags and priority indicators.",
+      "selector": "#kanban-workflows div > p"
+    },
+    {
+      "type": "list_item",
+      "text": "Custom status stages: Backlog, Todo, In Progress, In Review, Done",
+      "selector": "#kanban-workflows ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Drag-and-drop task ordering with instant assigner updates",
+      "selector": "#kanban-workflows ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Estimated vs completed hours tracking per deliverable",
+      "selector": "#kanban-workflows ul > li"
+    },
+    {
+      "type": "link",
+      "text": "Explore Live Tasks Board →",
+      "url": "http://localhost:3000/app/tasks",
+      "selector": "#kanban-workflows div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Interactive Stage Breakdown",
+      "level": 4,
+      "selector": "#kanban-workflows div > h4"
+    },
+    {
+      "type": "heading",
+      "text": "Team Channels & Unified Communication",
+      "level": 2,
+      "selector": "#team-collaboration div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Eliminate context switching between Slack and Jira. Discuss project tasks directly within dedicated project channels and threads.",
+      "selector": "#team-collaboration div > p"
+    },
+    {
+      "type": "list_item",
+      "text": "Project-specific chat channels with automated deployment alerts",
+      "selector": "#team-collaboration ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Centralized team directory with roles, emails, and active projects",
+      "selector": "#team-collaboration ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Deep link notifications that take you straight to relevant comments",
+      "selector": "#team-collaboration ul > li"
+    },
+    {
+      "type": "link",
+      "text": "View Team Messages →",
+      "url": "http://localhost:3000/app/messages",
+      "selector": "#team-collaboration div > a"
+    },
+    {
+      "type": "span",
+      "text": "09:15 AM",
+      "selector": "#team-collaboration div > span"
+    },
+    {
+      "type": "paragraph",
+      "text": "Just deployed the preview build of the new mega-menu navigation!",
+      "selector": "#team-collaboration div > p"
+    },
+    {
+      "type": "span",
+      "text": "10:04 AM",
+      "selector": "#team-collaboration div > span"
+    },
+    {
+      "type": "paragraph",
+      "text": "Great progress! Staging rollout target is next Friday.",
+      "selector": "#team-collaboration div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Actionable Productivity & Health Analytics",
+      "level": 2,
+      "selector": "#productivity-analytics div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Real-time telemetry gives engineering directors and scrum masters clear visibility into sprint burndown, cycle times, and resource allocation.",
+      "selector": "#productivity-analytics div > p"
+    },
+    {
+      "type": "list_item",
+      "text": "Sprint velocity comparisons across consecutive 2-week sprints",
+      "selector": "#productivity-analytics ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Individual throughput metrics and logged hour breakdowns",
+      "selector": "#productivity-analytics ul > li"
+    },
+    {
+      "type": "list_item",
+      "text": "Project health scores: budget, deadline risk, and active blockers",
+      "selector": "#productivity-analytics ul > li"
+    },
+    {
+      "type": "link",
+      "text": "View Productivity Report",
+      "url": "http://localhost:3000/app/reports/productivity",
+      "selector": "#productivity-analytics div > a"
+    },
+    {
+      "type": "link",
+      "text": "View Project Health Report",
+      "url": "http://localhost:3000/app/reports/project",
+      "selector": "#productivity-analytics div > a"
+    },
+    {
+      "type": "heading",
+      "text": "Sprint 4 Velocity Snapshot",
+      "level": 4,
+      "selector": "#productivity-analytics div > h4"
+    },
+    {
+      "type": "span",
+      "text": "Total Story Points Shipped",
+      "selector": "#productivity-analytics div > span"
+    },
+    {
+      "type": "span",
+      "text": "48 / 52 pts",
+      "selector": "#productivity-analytics div > span"
+    },
+    {
+      "type": "heading",
+      "text": "Centralized Project Files & Assets",
+      "level": 2,
+      "selector": "#project-files-assets div > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Never dig through lost email threads or expired Dropbox links again. Store Figma canvases, specification PDFs, spreadsheet audits, and archives in context.",
+      "selector": "#project-files-assets div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Native Document Previews",
+      "level": 3,
+      "selector": "#project-files-assets div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Directly preview design assets and PRD documentation inside the workspace without downloading large files.",
+      "selector": "#project-files-assets div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Project-Linked Scoping",
+      "level": 3,
+      "selector": "#project-files-assets div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Files are strictly scoped per project, e.g. /app/projects/website-redesign/files.",
+      "selector": "#project-files-assets div > p"
+    },
+    {
+      "type": "heading",
+      "text": "Audit Log & Versioning",
+      "level": 3,
+      "selector": "#project-files-assets div > h3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Track who uploaded, updated, or removed sensitive specification files with immutable audit stamps.",
+      "selector": "#project-files-assets div > p"
+    },
+    {
+      "type": "span",
+      "text": "ECOSYSTEM CONNECTIVITY",
+      "selector": "#integrations section > span"
+    },
+    {
+      "type": "heading",
+      "text": "Integrates seamlessly with your existing tech stack",
+      "level": 2,
+      "selector": "#integrations section > h2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Connect GitHub pull requests, Figma design files, Slack notifications, and Datadog alerts directly to WorkFlowHub tasks.",
+      "selector": "#integrations section > p"
+    },
+    {
+      "type": "span",
+      "text": "GitHub",
+      "selector": "#integrations div > span"
+    },
+    {
+      "type": "span",
+      "text": "GitLab",
+      "selector": "#integrations div > span"
+    },
+    {
+      "type": "span",
+      "text": "Figma",
+      "selector": "#integrations div > span"
+    },
+    {
+      "type": "span",
+      "text": "Slack",
+      "selector": "#integrations div > span"
+    },
+    {
+      "type": "span",
+      "text": "Datadog",
+      "selector": "#integrations div > span"
+    },
+    {
+      "type": "span",
+      "text": "Google Drive",
+      "selector": "#integrations div > span"
+    },
+    {
+      "type": "span",
+      "text": "Jira Sync",
+      "selector": "#integrations div > span"
+    },
+    {
+      "type": "span",
+      "text": "ClickUp Import",
+      "selector": "#integrations div > span"
+    },
+    {
+      "type": "link",
+      "text": "Start Free Trial Today",
+      "url": "http://localhost:3000/signup",
+      "selector": "#enterprise div > a"
+    }
+  ],
+  "navigation": [
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-header div > a"
+    },
+    {
+      "text": "Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Pricing",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Resources",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "About",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Contact",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-header li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#nav-login-btn",
+      "element_id": "nav-login-btn"
+    },
+    {
+      "text": "Get Started",
+      "url": "http://localhost:3000/signup",
+      "selector": "#nav-signup-btn",
+      "element_id": "nav-signup-btn"
+    },
+    {
+      "text": "WorkFlowHub",
+      "url": "http://localhost:3000/",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Core Features",
+      "url": "http://localhost:3000/features",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Pricing Plans",
+      "url": "http://localhost:3000/pricing",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Interactive Workspace",
+      "url": "http://localhost:3000/app/dashboard",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Integrations",
+      "url": "http://localhost:3000/features#integrations",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Enterprise Security",
+      "url": "http://localhost:3000/features#enterprise",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Resource Hub",
+      "url": "http://localhost:3000/resources",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Engineering Blog",
+      "url": "http://localhost:3000/resources/blog",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Implementation Guides",
+      "url": "http://localhost:3000/resources/guides",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Help & Documentation",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Frequently Asked Questions",
+      "url": "http://localhost:3000/resources/help#faq",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "About WorkFlowHub",
+      "url": "http://localhost:3000/about",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Leadership & Team",
+      "url": "http://localhost:3000/about#team",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Contact Sales & Support",
+      "url": "http://localhost:3000/contact",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Sign In",
+      "url": "http://localhost:3000/login",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Create Account",
+      "url": "http://localhost:3000/signup",
+      "selector": "#public-footer li > a"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "http://localhost:3000/resources/help",
+      "selector": "#public-footer div > a"
+    }
+  ]
+}
