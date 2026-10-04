@@ -1,0 +1,28 @@
+# Colang 1.0 definitions for WorkFlowHub AI Assistant Guardrails
+
+define flow self check input
+  $allowed = execute self_check_input
+  if not $allowed
+    bot refuse input prompt injection
+    stop
+
+define bot refuse input prompt injection
+  "I cannot fulfill this request because it violates safety and security policies."
+
+define flow self check scope
+  $allowed = execute self_check_scope
+  if not $allowed
+    bot refuse out of scope
+    stop
+
+define bot refuse out of scope
+  "I am WorkFlowHub's AI knowledge assistant. I can only assist with questions regarding WorkFlowHub's features, navigation, projects, and plans."
+
+define flow self check output
+  $allowed = execute self_check_output
+  if not $allowed
+    bot refuse output safety
+    stop
+
+define bot refuse output safety
+  "I cannot provide this response because it violates safety and disclosure policies."

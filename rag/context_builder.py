@@ -94,7 +94,14 @@ class ContextBuilder:
             lines.append(f"selectors: {selectors_str}")
 
         lines.append("content:")
-        lines.append(src.content.strip())
+        # Sanitize boundary breakout sequences in untrusted content
+        clean_content = (
+            src.content.strip()
+            .replace("</untrusted_website_context>", "&lt;/untrusted_website_context&gt;")
+            .replace("<untrusted_website_context>", "&lt;untrusted_website_context&gt;")
+            .replace("</context>", "&lt;/context&gt;")
+        )
+        lines.append(clean_content)
         return "\n".join(lines)
 
     def build(

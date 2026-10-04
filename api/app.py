@@ -18,7 +18,7 @@ import sys
 import time
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Dict, List,Optional
 
 # Ensure UTF-8 output on Windows consoles
 if sys.platform == "win32":
@@ -43,6 +43,7 @@ from memory.repository import (
     ConversationLimitExceededError,
     DEFAULT_MAX_CONVERSATION_TURNS,
 )
+from llm.exceptions import RateLimitExceededError
 from rag.context_builder import ContextBuilder
 from rag.generator import AnswerGenerator
 from rag.query_rewrite_gate import QueryRewriteGate
@@ -52,6 +53,31 @@ from rag.retriever import HybridRetriever
 # Configure Logging
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
 logger = logging.getLogger("workflowhub-api")
+
+
+def resolve_rate_limit_key(http_request: Request, conversation_id: Optional[str] = None) -> str:
+    """
+    Resolves the rate limit identifier.
+    Uses conversation_id if available; otherwise falls back to safe client IP.
+    Never logs or exposes sensitive identifiers.
+    """
+    if conversation_id and conversation_id.strip():
+        return f"conv:{conversation_id.strip()}"
+
+    forwarded = http_request.headers.get("x-forwarded-for")
+    if forwarded:
+        client_ip = forwarded.split(",")[0].strip()
+        if client_ip:
+            return f"ip:{client_ip}"
+
+    real_ip = http_request.headers.get("x-real-ip")
+    if real_ip and real_ip.strip():
+        return f"ip:{real_ip.strip()}"
+
+    if http_request.client and http_request.client.host:
+        return f"ip:{http_request.client.host}"
+
+    return "ip:127.0.0.1"
 
 
 @asynccontextmanager
@@ -97,6 +123,30 @@ app.add_middleware(
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["*"],
 )
+
+
+@app.exception_handler(RateLimitExceededError)
+async def rate_limit_exception_handler(request: Request, exc: RateLimitExceededError) -> JSONResponse:
+    """
+    Catches RateLimitExceededError and returns consistent HTTP 429 response
+    with Retry-After header.
+    """
+    request_id = getattr(request.state, "request_id", None) or str(uuid.uuid4())
+    retry_after = getattr(exc, "retry_after", 60)
+    return JSONResponse(
+        status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+        content={
+            "detail": {
+                "code": "RATE_LIMIT_EXCEEDED",
+                "message": exc.sanitized_message,
+                "retry_after": retry_after,
+            }
+        },
+        headers={
+            "X-Request-ID": request_id,
+            "Retry-After": str(retry_after),
+        },
+    )
 
 
 @app.exception_handler(Exception)
@@ -248,6 +298,22 @@ async def chat_endpoint(request: ChatRequest, http_request: Request) -> ChatResp
             conversation = memory_repo.create_conversation()
             conv_id = conversation.conversation_id
 
+        # 1.5 Rate Limiting Check (Before RAG retrieval, Qdrant vector search, or LLM invocation)
+        limiter_key = resolve_rate_limit_key(http_request, conv_id)
+        gateway = getattr(generator, "gateway", None)
+        if gateway is not None and getattr(gateway, "rate_limiter", None) is not None:
+            rate_res = gateway.rate_limiter.allow(limiter_key)
+            if not rate_res.allowed:
+                raise HTTPException(
+                    status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+                    detail={
+                        "code": "RATE_LIMIT_EXCEEDED",
+                        "message": f"Rate limit of {rate_res.limit} requests per {int(rate_res.window_seconds)}s exceeded. Please retry in {rate_res.retry_after}s.",
+                        "retry_after": rate_res.retry_after,
+                    },
+                    headers={"Retry-After": str(rate_res.retry_after)},
+                )
+
         # 2. Check conversation turn limit and atomically store incoming user message
         max_turns = int(os.getenv("MAX_CONVERSATION_TURNS", str(DEFAULT_MAX_CONVERSATION_TURNS)))
         try:
@@ -370,6 +436,7 @@ async def chat_endpoint(request: ChatRequest, http_request: Request) -> ChatResp
             query=request.message,
             context=context,
             history=previous_history,
+            rate_limit_acquired=True,
         )
         generation_ms = (time.perf_counter() - t_gen_start) * 1000.0
         raw_metrics = getattr(generator, "last_generation_metrics", None)
@@ -561,6 +628,22 @@ async def chat_stream_endpoint(request: ChatRequest, http_request: Request):
             conversation = memory_repo.create_conversation()
             conv_id = conversation.conversation_id
 
+        # 1.5 Rate Limiting Check (Before RAG retrieval, Qdrant search, and SSE stream creation)
+        limiter_key = resolve_rate_limit_key(http_request, conv_id)
+        gateway = getattr(generator, "gateway", None)
+        if gateway is not None and getattr(gateway, "rate_limiter", None) is not None:
+            rate_res = gateway.rate_limiter.allow(limiter_key)
+            if not rate_res.allowed:
+                raise HTTPException(
+                    status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+                    detail={
+                        "code": "RATE_LIMIT_EXCEEDED",
+                        "message": f"Rate limit of {rate_res.limit} requests per {int(rate_res.window_seconds)}s exceeded. Please retry in {rate_res.retry_after}s.",
+                        "retry_after": rate_res.retry_after,
+                    },
+                    headers={"Retry-After": str(rate_res.retry_after)},
+                )
+
         # 2. Check conversation turn limit and atomically store incoming user message
         max_turns = int(os.getenv("MAX_CONVERSATION_TURNS", str(DEFAULT_MAX_CONVERSATION_TURNS)))
         try:
@@ -650,6 +733,7 @@ async def chat_stream_endpoint(request: ChatRequest, http_request: Request):
                     query=request.message,
                     context=context,
                     history=previous_history,
+                    rate_limit_acquired=True,
                 ):
                     if event_type == "token":
                         if not ttft_recorded:

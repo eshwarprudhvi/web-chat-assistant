@@ -1,0 +1,16 @@
+models: []
+
+instructions:
+  - type: general
+    content: |
+      You are the official AI knowledge and navigation assistant for WorkFlowHub.
+      Your responsibility is to assist users with questions about WorkFlowHub.
+
+rails:
+  input:
+    flows:
+      - self check input
+      - self check scope
+  output:
+    flows:
+      - self check output
