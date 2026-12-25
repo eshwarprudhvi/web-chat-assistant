@@ -1,153 +1,159 @@
-<div align="center">
+# RAG Web Chat Assistant
 
-# WorkFlowHub Web Chat Assistant
+A full-stack RAG assistant that answers questions about a website, returns the source of each answer, and points the user to the right page.
 
-A grounded AI knowledge assistant for WorkFlowHub, combining dense and sparse retrieval with conversational memory and response guardrails.
+**98% Recall@1 and 100% Recall@5** on a 50-question retrieval test set.
 
-[Features](#features) • [Architecture](#architecture) • [Getting Started](#getting-started) • [API](#api) • [Project Structure](#project-structure)
+`Python` `FastAPI` `LangChain` `Qdrant` `Gemini` `Groq` `React` `TypeScript`
 
-</div>
+<!-- Add a screenshot or GIF of the chat here:
+![Chat assistant demo](docs/demo.gif)
+-->
+
+[Features](#features) • [How it works](#how-it-works) • [Evaluation](#evaluation) • [Getting started](#getting-started) • [API](#api) • [Limitations](#limitations-and-next-steps)
 
 ## Overview
 
-Web Chat Assistant is a full-stack RAG application that answers questions about WorkFlowHub using a website knowledge index. The React frontend provides a polished application interface and chat experience, while the FastAPI backend retrieves relevant website content, generates grounded answers, and returns precise navigation targets.
+Visitors often can't find what they need on a website, and a plain LLM will guess when it doesn't know. This project crawls a site, indexes its content, and answers only from what it retrieves. Each API response includes the IDs of the source chunks it used and, where relevant, a link to the exact page section.
 
-The system uses Gemini embeddings and dense Qdrant search by default, with BM25 keyword retrieval available for hybrid and experimental retrieval strategies.
+The demo site is **WorkFlowHub**, a fictional project management product included in this repository. Its 11 pages are indexed as 129 chunks.
 
 ## Features
 
-- Grounded answers generated from indexed WorkFlowHub website content
-- Dense semantic retrieval with local Qdrant storage
-- BM25 sparse retrieval and hybrid retrieval support
-- Server-sent event streaming for progressive chat responses
-- Persistent SQLite conversation history
-- 20-request limit per conversation
-- Gemini model routing with optional Groq fallback
-- Response caching, retries, rate limiting, and provider fallback
-- NeMo input, scope, and output guardrails
-- Source chunk IDs and page navigation metadata
-- React chat widget with Markdown rendering and citations
-- Playwright-based website crawling and structure-aware chunking
+**Retrieval**
+- Dense semantic search using Gemini embeddings and Qdrant (default)
+- BM25 keyword search and hybrid search (Reciprocal Rank Fusion), included for comparison
+- Structure-aware chunking that keeps page sections together
 
-## Architecture
+**Answers**
+- Grounded responses with source chunk IDs and a navigation target
+- Token-by-token streaming over Server-Sent Events
+- Conversation memory in SQLite, limited to 20 turns per conversation
+- A rule-based gate that sends only follow-up questions to the LLM for rewriting
 
-```text
-React (Vite)  ──POST /chat or /chat/stream──>  FastAPI
-                                                     │
-                                                     ├── SQLite conversation memory
-                                                     ├── NeMo guardrails
-                                                     ├── Query rewrite gate
-                                                     ├── Dense retriever (Qdrant)
-                                                     ├── Sparse retriever (BM25)
-                                                     └── LLM gateway
-                                                           ├── Gemini
-                                                           └── Groq fallback
-                                                     │
-                                                     └── Grounded answer + navigation target
+**Reliability**
+- LLM gateway with retries, exponential backoff and optional Gemini-to-Groq fallback
+- In-memory response cache and per-client rate limiting
+- Strict request validation and request IDs in the logs
+
+## How it works
+
+```mermaid
+flowchart TD
+    UI["React chat widget"] -->|"POST /chat or /chat/stream"| API["FastAPI"]
+    API --> MEM[("SQLite memory")]
+    API --> GATE{"Follow-up question?"}
+    GATE -->|Yes| RW["Rewrite with LLM"]
+    GATE -->|No| RET["Dense retriever"]
+    RW --> RET
+    RET --> QD[("Qdrant")]
+    RET --> CTX["Context builder: top 5 chunks"]
+    CTX --> GW["LLM gateway"]
+    GW --> GEM["Gemini"]
+    GW -.->|"if Gemini fails"| GROQ["Groq"]
+    GW --> OUT["Answer, sources and page link"]
 ```
 
-## Tech Stack
+The knowledge index is built separately:
 
-**Frontend**
+```text
+Crawl (Playwright) -> Clean -> Chunk -> Index (Qdrant + BM25)
+```
 
-- React 18
-- TypeScript
-- Vite
-- React Router
-- Lucide React
+### Design decisions
 
-**Backend**
+| Decision | Reason |
+|---|---|
+| Dense search by default, not hybrid | It reached 100% Recall@5 on the test set, so hybrid search had no room to improve that score |
+| Rules decide when to rewrite a question | Standalone questions skip an extra LLM call |
+| Fallback only for temporary errors | Problems such as a bad request should fail clearly, not be retried elsewhere |
 
-- Python 3.14
-- FastAPI
-- Pydantic
-- Uvicorn
+## Evaluation
 
-**AI and Retrieval**
+The test set has 50 labelled questions in 12 categories, including how-to, pricing, navigation, paraphrased and very short questions.
 
-- LangChain
-- Google Gemini
-- Groq
-- Qdrant
-- BM25
-- NVIDIA NeMo Guardrails
+| Method | Recall@1 | Recall@5 |
+|---|---:|---:|
+| Dense (default) | 98% | 100% |
 
-**Data and Crawling**
+Reproduce the result, and compare it with BM25 and hybrid search:
 
-- SQLite
-- Playwright
-- Structured JSON content indexes
+```bash
+uv run python rag/evaluate_retrieval.py
+```
 
-## Prerequisites
+The script also reports Recall@3, MRR and a breakdown by category. It needs a Gemini API key. Stop the API first, because local Qdrant storage can be opened by only one process at a time.
 
-- Python 3.14
-- [uv](https://docs.astral.sh/uv/) for Python environment and dependency management
+These scores measure retrieval, not the quality of the generated answers, and the dataset is small.
+
+## Getting started
+
+### Requirements
+
+- Python 3.14 and [uv](https://docs.astral.sh/uv/)
 - Node.js 18 or later
-- npm
-- Google Gemini API key
-- Optional Groq API key for provider fallback
-- Chromium for Playwright crawling
+- A Google Gemini API key
+- A Groq API key (only for fallback)
 
-## Getting Started
-
-### 1. Clone the repository
+### 1. Clone and install
 
 ```bash
 git clone https://github.com/eshwarprudhvi/web-chat-assistant.git
 cd web-chat-assistant
-```
-
-### 2. Configure the backend
-
-Create a `.env` file in the repository root:
-
-```dotenv
-GEMINI_API_KEY=your_gemini_api_key
-GEMINI_MODEL=gemini-3.1-flash-lite
-EMBEDDING_MODEL=models/gemini-embedding-001
-QDRANT_COLLECTION=chat_assitant
-
-LLM_PROVIDER=gemini
-LLM_FALLBACK_PROVIDER=groq
-GROQ_API_KEY=your_groq_api_key
-GROQ_MODEL=llama-3.3-70b-versatile
-
-CORS_ORIGINS=http://localhost:3000
-SQLITE_DB_PATH=./data/chat_memory.db
-MAX_CONVERSATION_TURNS=20
-MAX_RECENT_MESSAGES=20
-
-LLM_RATE_LIMIT_REQUESTS=20
-LLM_RATE_LIMIT_WINDOW_SECONDS=60
-LLM_RATE_LIMIT_ENABLED=true
-
-LLM_CACHE_ENABLED=true
-LLM_CACHE_TTL_SECONDS=300
-LLM_CACHE_MAX_SIZE=1000
-
-LLM_MAX_RETRIES=2
-LLM_RETRY_BASE_DELAY=0.5
-LLM_RETRY_MAX_DELAY=8.0
-```
-
-Set `LLM_FALLBACK_PROVIDER` to `gemini` or leave `GROQ_API_KEY` unset if fallback is not needed. Keep `GEMINI_API_KEY` configured because embeddings and default generation both depend on it.
-
-### 3. Install backend dependencies
-
-```bash
 uv sync
 ```
 
-Alternatively, use the requirements file:
+### 2. Add your settings
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-playwright install chromium
+Create a `.env` file in the project root:
+
+```dotenv
+GEMINI_API_KEY=your_gemini_api_key
+
+# Optional: use Groq when Gemini is unavailable
+LLM_FALLBACK_PROVIDER=groq
+GROQ_API_KEY=your_groq_api_key
 ```
 
-### 4. Configure and start the frontend
+If you don't have a Groq key, leave out both Groq lines.
+
+<details>
+<summary>All optional settings</summary>
+
+| Variable | Example value | Purpose |
+|---|---|---|
+| `GEMINI_MODEL` | `gemini-3.1-flash-lite` | Answer model |
+| `EMBEDDING_MODEL` | `models/gemini-embedding-001` | Embedding model; must match the index |
+| `QDRANT_COLLECTION` | `chat_assitant` | Collection name; spelled this way in the included index |
+| `LLM_PROVIDER` | `gemini` | Main provider: `gemini` or `groq` |
+| `GROQ_MODEL` | `llama-3.3-70b-versatile` | Groq model |
+| `CORS_ORIGINS` | `http://localhost:3000` | Allowed frontend origins |
+| `SQLITE_DB_PATH` | `./data/chat_memory.db` | Conversation database |
+| `MAX_CONVERSATION_TURNS` | `20` | Turns allowed per conversation |
+| `MAX_RECENT_MESSAGES` | `20` | Recent messages kept as context |
+| `LLM_RATE_LIMIT_ENABLED` | `true` | Turn rate limiting on or off |
+| `LLM_RATE_LIMIT_REQUESTS` | `20` | Requests allowed per window |
+| `LLM_RATE_LIMIT_WINDOW_SECONDS` | `60` | Rate limit window |
+| `LLM_CACHE_ENABLED` | `true` | Turn response caching on or off |
+| `LLM_CACHE_TTL_SECONDS` | `300` | How long responses stay cached |
+| `LLM_CACHE_MAX_SIZE` | `1000` | Maximum cached responses |
+| `LLM_MAX_RETRIES` | `2` | Retries per provider |
+| `LLM_RETRY_BASE_DELAY` | `0.5` | First retry delay, in seconds |
+| `LLM_RETRY_MAX_DELAY` | `8.0` | Longest retry delay, in seconds |
+
+</details>
+
+### 3. Start the backend
+
+```bash
+uv run python api/app.py
+```
+
+The API runs at `http://localhost:8000`, with interactive docs at `http://localhost:8000/docs`.
+
+### 4. Start the frontend
+
+In a second terminal:
 
 ```bash
 cd website
@@ -156,149 +162,105 @@ npm install
 npm run dev
 ```
 
-The frontend is available at `http://localhost:3000` by default.
+Open `http://localhost:3000` and ask something like "How do I create a project?"
 
-### 5. Start the backend
-
-From the repository root:
-
-```bash
-uv run python api/app.py
-```
-
-The API is available at `http://localhost:8000`. Interactive API documentation is served at `http://localhost:8000/docs`.
-
-## Knowledge Index Pipeline
-
-The repository includes prebuilt crawled, cleaned, chunked, and indexed data, so the application can start without rebuilding it.
-
-To refresh the knowledge base after changing or updating the website:
-
-1. Start the React frontend at `http://localhost:3000`.
-2. Crawl the configured public and authentication routes:
-
-```bash
-python crawler/crawler.py
-```
-
-3. Remove crawler noise and normalize the raw page data:
-
-```bash
-python crawler/cleaner.py
-```
-
-4. Create structure-aware LangChain chunks:
-
-```bash
-python rag/chunker.py
-```
-
-5. Build the dense and sparse indexes:
-
-```bash
-python rag/indexer.py
-```
-
-The crawler reads `CRAWLER_BASE_URL` from the environment and defaults to `http://localhost:3000`.
-
-Generated artifacts are stored under:
-
-```text
-crawler/output/pages/
-crawler/output/cleaned/
-rag/output/chunks/
-rag/output/indexes/bm25/
-rag/output/indexes/dense/qdrant/
-rag/output/indexes/manifest.json
-```
+The repository includes a prebuilt index, so you don't need to crawl anything first.
 
 ## API
 
-### Health check
+| Method | Path | Purpose |
+|---|---|---|
+| `GET` | `/health` | Health check |
+| `POST` | `/chat` | Return a complete answer |
+| `POST` | `/chat/stream` | Stream the answer as `start`, `token`, `complete` and `error` events |
 
-```http
-GET /health
-```
+**Request**
 
-### Chat
-
-```http
-POST /chat
-Content-Type: application/json
-
+```json
 {
-  "conversation_id": "optional-conversation-id",
-  "message": "How do I create a project?"
+  "message": "How do I create a project?",
+  "conversation_id": "conv_1234567890ab"
 }
 ```
 
-The response includes the generated answer, grounding status, navigation target, source chunk IDs, conversation ID, turn count, remaining turns, and timing metadata.
+Leave out `conversation_id` to start a new conversation. Messages can be up to 1,000 characters.
 
-### Streaming chat
+**Example response**
 
-```http
-POST /chat/stream
-Content-Type: application/json
-
+```json
 {
-  "conversation_id": "optional-conversation-id",
-  "message": "What features are available?"
+  "answer": "Create projects under /app/projects. Assign a Project Manager, then set the target budget and due dates.",
+  "grounded": true,
+  "navigation": {
+    "route": "/resources/guides",
+    "url": "http://localhost:3000/resources/guides",
+    "section_title": "2. Creating Projects and Sprints",
+    "selector": null
+  },
+  "source_chunk_ids": ["resources_guides__2_creating_projects_and_sprints__04"],
+  "conversation_id": "conv_1234567890ab",
+  "turn_count": 1,
+  "remaining_turns": 19
 }
 ```
 
-Streaming responses use Server-Sent Events for `start`, `token`, `complete`, and `error` events.
+| Status | Meaning |
+|---|---|
+| `404` | The conversation doesn't exist |
+| `422` | The request is invalid |
+| `429` | The rate limit or conversation limit was reached |
 
-## Testing
+## Rebuilding the index
 
-Run the test modules with pytest:
-
-```bash
-pytest -q
-```
-
-Several module scripts also provide direct end-to-end or live-provider checks:
+Do this after changing the website content. Install the extra tools once:
 
 ```bash
-python rag/test_retriever.py
-python rag/test_context_builder.py
-python rag/test_generator.py
-python api/test_chat_api.py
-python memory/test_memory.py
-python llm/test_gateway.py
-python guardrails/test_guardrails.py
+uv pip install -r requirements.txt
+uv run playwright install chromium
 ```
 
-Live tests require the corresponding API keys and may skip when credentials are not configured.
-
-## Docker
-
-A Docker Compose service is included for a standalone Qdrant instance:
+With the frontend running and the API stopped, run:
 
 ```bash
-docker compose up -d qdrant
+uv run python crawler/crawler.py
+uv run python crawler/cleaner.py
+uv run python rag/chunker.py
+uv run python rag/indexer.py
 ```
 
-Qdrant is exposed on ports `6333` and `6334`, with persistent storage in `data/qdrant_docker_storage`.
+The crawler uses `http://localhost:3000` unless you set `CRAWLER_BASE_URL`.
 
-The checked-in application currently uses the persisted local Qdrant index under `rag/output/indexes/dense/qdrant`. Docker Qdrant configuration can be used if the backend is updated to connect to a Qdrant server instead of local storage.
+## Tests
 
-## Project Structure
+```bash
+uv run --with pytest pytest api guardrails llm memory rag
+```
+
+Some tests call live services and need API keys.
+
+## Project structure
 
 ```text
-api/                 FastAPI application, request models, and tests
-crawler/             Playwright crawler, cleaning pipeline, and outputs
-rag/                 Chunking, indexing, retrieval, context, and generation
-llm/                 Provider gateway, routing, caching, retries, and rate limiting
-guardrails/          NeMo Guardrails configuration and safety checks
-memory/              SQLite models, database manager, and conversation repository
-website/             React and Vite frontend
-data/                Local runtime database and Docker storage
+api/          FastAPI app, request models and API tests
+rag/          Chunking, indexing, retrieval, generation and evaluation
+llm/          Provider gateway: routing, retries, fallback, cache, rate limits
+memory/       SQLite conversation storage
+guardrails/   NeMo Guardrails module (not connected to the API yet)
+crawler/      Playwright crawler and content cleaning
+website/      React demo site and chat widget
 ```
 
-## Data and Privacy
+## Limitations and next steps
 
-Conversation messages are stored locally in SQLite under `data/chat_memory.db` unless `SQLITE_DB_PATH` or `CHAT_MEMORY_DB_PATH` overrides the location. API keys belong in environment variables and should not be committed to the repository.
+- **Guardrails:** checks for prompt injection, off-topic questions and unsafe output exist as a separate module, but the API doesn't call them yet.
+- **Answer quality:** only retrieval is measured. Next step: evaluate whether answers are correct and faithful to their sources.
+- **Scale:** the index is stored in a local folder, which suits a demo. `docker-compose.yml` includes a Qdrant server for a future move.
+- **Cache and rate limits:** these are held in memory, so they reset on restart and aren't shared between servers.
 
-## License
+## Privacy
 
-No license has been added to this repository.
+Conversations are stored locally in SQLite. Questions and retrieved content are sent to Gemini, or to Groq when fallback is used. Keep API keys in `.env`, and never commit that file.
+
+## Author
+
+**Kavali Prudhvishwar** · [GitHub](https://github.com/eshwarprudhvi) · [LinkedIn](https://www.linkedin.com/in/prudhvishwar/)
